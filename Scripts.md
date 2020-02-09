@@ -8,6 +8,7 @@ NextPVR will call certain scripts if they exist, to allow the user plugin their 
 | PostProcessing      | Called when a recording is completed  |
 | PostCancel | Called when a recording is cancelled |
 | PreStartup      | Called at startup before the recording service is started |
+| PreShutdown     | Called prior to shutting down the recording service |
 | UpdateEPG      | Called prior to processing the EPG  |
 | PostLoadEPG | Called after the EPG has been loaded, but before recurring recordings have been processed |
 | PostUpdateEPG | Called after the EPG update has been completed |
