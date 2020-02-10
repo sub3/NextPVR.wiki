@@ -1,6 +1,6 @@
 NextPVR supports several different tuner options. Many are supported on all Recording Service platforms, but some are not or have additional requirements. This table is a list of (known/expected) working tuner devices on the various platforms.
 
-# Generic Tuner Types
+# Supported Tuner Types By Platform
 
 | Tuner Type    |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
