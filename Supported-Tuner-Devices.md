@@ -67,6 +67,7 @@ NextPVR v5 added support for "Extras" devices. These devices basically execute a
 Extras should work in all NextPVR v5 platforms, but the format of the script file, arguments, file paths, etc. will vary depending upon the platform.
 
 Devices/feeds which work via Extras devices include:
+
 | Model   | 
 | ------------- |
 | Nexcomm R5000-HD ? |
