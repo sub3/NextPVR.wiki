@@ -6,12 +6,12 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | ------------- |-------------|-------------|-------------|-------------|
 | IPTV          |     Yes     |     Yes     |     Yes     |     Yes     |
 | [HDHomeRun](#silicondust-hdhomerun-network-tuners)     |     Yes     |     Yes     |     Yes     |     Yes     |
-| [DigitalTuners](#digital-tuners) (DVB-T, DVB-C, DVB-S, ATSC, QAM)          |     Yes     |     Yes     |     No     |     No&ast;     |
+| [DigitalTuners](#digital-tuners) (DVB-T, DVB-C, DVB-S, ATSC, QAM)          |     Yes     |     Yes     |     No     |     Yes&ast;     |
 | [SAT>IP](#satip-tuners) (DVB-S, DVB-C, DVB-T)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | [Capture Devices](#capture-devices)          |     Yes     |     Yes     |    Network only     |    Network only     |
 | [Extras](#extras)          |     Yes     |     Yes     |     Yes     |     Yes     |
 
-&ast; With Docker on some Linux versions, DVB-x/ATSC/QAM devices may work if drivers for the device are installed on the host Linux installation and "--device /dev/dvb" is added to the container start command.
+&ast; With Docker on some Linux versions, DVB/ATSC/QAM devices from the host can be shared with the docker container by adding "--device /dev/dvb" to the container start command.
 
 # SiliconDust HDHomeRun Network Tuners
 ### Notes about BDA Drivers on Windows, Linux Drivers, ATSC/QAM/HDHR device types, etc.
