@@ -22,8 +22,8 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | HDHR Connect Quatro (HDHR5-4US)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | HDHR Extend (HDTC-2US-M)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | HDHR Expand (HDHR3-4DC)          |     Yes     |     Yes     |     Yes     |     Yes     |
-| HDHR Dual 1st & 2nd Gen. (HDHR-US, HDHR-EU)          |     Yes (requires BDA drivers)    |     ??     |     No?     |     No?     |
-| HDHR Dual 3rd Gen. (HDHR3-US, HDHR3-EU, HDHR3-DT)          |     Yes (requires BDA drivers?)    |     ??     |     No ?    |   Yes ? [See special instructions](Install-Docker#running-nextpvr)     |
+| HDHR Dual 1st & 2nd Gen. (HDHR-US, HDHR-EU)          |     Yes ([requires BDA drivers](http://download.silicondust.com/hdhomerun/hdhomerun_windows.exe))    |     ??     |     No?     |     No?     |
+| HDHR Dual 3rd Gen. (HDHR3-US, HDHR3-EU, HDHR3-DT)          |     Yes ([requires BDA drivers?](http://download.silicondust.com/hdhomerun/hdhomerun_windows.exe))    |     Yes ?([requires HDHR Linux software](https://www.silicondust.com/support/linux/))     |     Yes ?([requires HDHR Mac software](http://download.silicondust.com/hdhomeru...un_mac.dmg))    |   Yes ? [See special instructions](Install-Docker#running-nextpvr)     |
 
 # Digital Tuners
 ### Notes about PCI/PCIe vs USB vs Network Devices
