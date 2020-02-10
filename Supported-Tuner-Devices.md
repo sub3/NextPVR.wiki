@@ -22,8 +22,8 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | HDHR Connect Quatro (HDHR5-4US)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | HDHR Extend (HDTC-2US-M)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | HDHR Expand (HDHR3-4DC)          |     Yes     |     Yes     |     Yes     |     Yes     |
-| HDHR Dual 1st & 2nd Gen. (HDHR-US, HDHR-EU)          |     Yes (requires BDA drivers)    |     ??     |     No     |     No     |
-| HDHR Dual 3rd Gen. (HDHR3-US, HDHR3-EU, HDHR3-DT)          |     Yes (requires BDA drivers?)    |     ??     |     No     |     No     |
+| HDHR Dual 1st & 2nd Gen. (HDHR-US, HDHR-EU)          |     Yes (requires BDA drivers)    |     ??     |     No?     |     No?     |
+| HDHR Dual 3rd Gen. (HDHR3-US, HDHR3-EU, HDHR3-DT)          |     Yes (requires BDA drivers?)    |     ??     |     No ?    |   Yes ? [See special instructions](Install-Docker#running-nextpvr)     |
 
 # Digital Tuners
 ### Notes about PCI/PCIe vs USB vs Network Devices
@@ -62,7 +62,7 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | TBS2603        |     Yes     |     Yes     |     Yes    |     Yes     |
 
 # Extras
-NextPVR v5 added support for "Extras" devices. These devices basically execute a script file which is responsible for outputting a transport stream (.ts) which NextPVR will then capture for a recording (or Live TV). These are considered advanced, but are also very powerful and can be a way to add support for additional harware, etc. More information can be found [here](Extras.md).
+NextPVR v5 added support for "Extras" devices. These devices basically execute a script file which is responsible for outputting a transport stream (.ts) which NextPVR will then capture for a recording (or Live TV). These are considered advanced, but are also very powerful and can be a way to add support for additional hardware, etc. More information can be found [here](Extras#).
 
 Extras should work in all NextPVR v5 platforms, but the format of the script file, arguments, file paths, etc. will vary depending upon the platform.
 
