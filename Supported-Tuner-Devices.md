@@ -13,8 +13,10 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 
 &ast; With Docker on some Linux versions, DVB/ATSC/QAM devices from the host can be shared with the docker container by adding "--device /dev/dvb" to the container start command.
 
-# SiliconDust HDHomeRun Network Tuners
-### Notes about BDA Drivers on Windows, Linux Drivers, ATSC/QAM/HDHR device types, etc.
+# Confirmed working
+While most devices should work, the following devices have been confirmed working by users of the NextPVR community
+
+### HDHomeRun Network Tuners
 
 | Model   |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
@@ -26,10 +28,12 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | HDHR Expand (HDHR3-4DC)          |     Yes ([requires BDA drivers?](http://download.silicondust.com/hdhomerun/hdhomerun_windows.exe))    |     Yes ?([requires HDHR Linux software](https://www.silicondust.com/support/linux/))     |     Yes ?([requires HDHR Mac software](http://download.silicondust.com/hdhomeru...un_mac.dmg))    |   Yes ? [See special instructions](Install-Docker#running-nextpvr)     |
 | HDHR Dual 3rd Gen. (HDHR3-US, HDHR3-EU, HDHR3-DT)          |     Yes ([requires BDA drivers?](http://download.silicondust.com/hdhomerun/hdhomerun_windows.exe))    |     Yes ?([requires HDHR Linux software](https://www.silicondust.com/support/linux/))     |     Yes ?([requires HDHR Mac software](http://download.silicondust.com/hdhomeru...un_mac.dmg))    |   Yes ? [See special instructions](Install-Docker#running-nextpvr)     |
 | HDHR Dual 1st & 2nd Gen. (HDHR-US, HDHR-EU)          |     Yes ([requires BDA drivers](http://download.silicondust.com/hdhomerun/hdhomerun_windows.exe))    |     ??     |     No?     |     No?     |
+| Hauppauge DCR2650          |     Yes ([requires BDA drivers](http://download.silicondust.com/hdhomerun/hdhomerun_windows.exe))    |     ??     |     No?     |     No?     |
+| Hauppauge DCR3250          |     Yes ([requires BDA drivers](http://download.silicondust.com/hdhomerun/hdhomerun_windows.exe))    |     ??     |     No?     |     No?     |
 
 
-# Digital Tuners
-### Notes about PCI/PCIe vs USB vs Network Devices
+
+### Digital Tuners
 
 | Model   |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
@@ -42,8 +46,7 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | WinTV HVR-2250         |     Yes     |     Yes     |     No     |     No     |
 | DVBSky S952        |     Yes     |     ??     |     No     |     No     |
 
-# SAT>IP Tuners
-### Notes about USB vs Network Devices?
+### SAT>IP Tuners
 
 | Model   |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
@@ -52,14 +55,21 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | Minisatip server        |     Yes     |     Yes     |     Yes    |     Yes     |
 
 
-# Capture Devices
-### Notes about USB vs Network Devices
+### HDMI Capture Devices
 
 | Model   |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
+| Hauppauge HD PVR        |     Yes     |     *Yes     |     No     |     No     |
 | Hauppauge HD PVR2        |     Yes     |     Yes     |     No     |     No     |
 | Hauppauge Colossus 2         |     Yes     |     Yes     |     No     |     No     |
 | Hauppauge HD PVR Rocket        |     Yes     |     Yes     |     No     |     No     |
+
+*Required the use of an Extras addon
+
+### HDMI Network Encoders
+
+| Model   |   Windows   |    Linux    |    Mac    |   Docker    |
+| ------------- |-------------|-------------|-------------|-------------|
 | URayCoder H.264 Encoder        |     Yes     |     Yes     |     Yes     |     Yes     |
 | URay UHE265-1L        |     Yes     |     Yes     |     Yes     |     Yes     |
 | TBS2603        |     Yes     |     Yes     |     Yes    |     Yes     |
