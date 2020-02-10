@@ -1,15 +1,15 @@
-NextPVR supports several different tuner options. Many are supported on all Recording Service platforms, but some are not or have additional requirements. This table is a list of (known) working tuner devices on the various platforms.
+NextPVR supports several different tuner options. Many are supported on all Recording Service platforms, but some are not or have additional requirements. This table is a list of (known/expected) working tuner devices on the various platforms.
 
-<H2>Generic Tuner Types</H2>
+# Generic Tuner Types
 
 | Tuner Type    |   Windows   |    Linux    |    MaxOS    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
 | IPTV          |     Yes     |     Yes     |     Yes     |     Yes     |
-| [HDHomeRun](xref:#silicondust-hdhomerun-network-tuners)     |     Yes     |     Yes     |     Yes     |     Yes     |
-| [DigitalTuners](xref:#digital-tuners) (DVB-T, DVB-C, DVB-S, ATSC, QAM)          |     Yes     |     Yes     |     No     |     No     |
-| SAT>IP (DVB-S, DVB-C, DVB-T)          |     Yes     |     Yes     |     Yes     |     Yes     |
-| [Capture Devices](xref:#capture-devices)          |     Yes     |     Yes     |    Network only     |    Network only     |
-| [Extras](xref:#extras)          |     Yes     |     Yes     |     Yes     |     Yes     |
+| [HDHomeRun](#silicondust-hdhomerun-network-tuners)     |     Yes     |     Yes     |     Yes     |     Yes     |
+| [DigitalTuners](#digital-tuners) (DVB-T, DVB-C, DVB-S, ATSC, QAM)          |     Yes     |     Yes     |     No     |     No     |
+| [SAT>IP](#satip-tuners) (DVB-S, DVB-C, DVB-T)          |     Yes     |     Yes     |     Yes     |     Yes     |
+| [Capture Devices](#capture-devices)          |     Yes     |     Yes     |    Network only     |    Network only     |
+| [Extras](#extras)          |     Yes     |     Yes     |     Yes     |     Yes     |
 
 # SiliconDust HDHomeRun Network Tuners
 ### Notes about BDA Drivers on Windows, Linux Drivers, ATSC/QAM/HDHR device types, etc.
@@ -17,25 +17,37 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | Model   |   Windows   |    Linux    |    MaxOS    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
 | HDHR Prime (HDHR3-CC)          |     Yes     |     Yes     |     Yes     |     Yes     |
-| HDHR Quatro (HDHR5-4US)          |     Yes     |     Yes     |     Yes     |     Yes     |
+| HDHR Connect (HDHR4-2US)          |     Yes     |     Yes     |     Yes     |     Yes     |
+| HDHR Connect DUO (HDHR5-2US)          |     Yes     |     Yes     |     Yes     |     Yes     |
+| HDHR Connect Quatro (HDHR5-4US)          |     Yes     |     Yes     |     Yes     |     Yes     |
+| HDHR Extend (HDTC-2US-M)          |     Yes     |     Yes     |     Yes     |     Yes     |
+| HDHR Expand (HDHR3-4DC)          |     Yes     |     Yes     |     Yes     |     Yes     |
+| HDHR Dual 1st & 2nd Gen. (HDHR-US, HDHR-EU)          |     Yes (requires BDA drivers)    |     ??     |     No     |     No     |
+| HDHR Dual 3rd Gen. (HDHR3-US, HDHR3-EU, HDHR3-DT)          |     Yes (requires BDA drivers?)    |     ??     |     No     |     No     |
 
 # Digital Tuners
-### Notes about USB vs Network Devices
+### Notes about PCI/PCIe vs USB vs Network Devices
 
 | Model   |   Windows   |    Linux    |    MaxOS    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
-| Hauppauge HD PVR2        |     Yes     |     Yes     |     No     |     No     |
-| Hauppauge Colossus 2         |     Yes     |     Yes     |     No     |     No     |
-| Hauppauge HD PVR Rocket        |     Yes     |     Yes     |     No     |     No     |
+| WinTV-dualHD        |     Yes     |     Yes     |     No     |     No     |
+| WinTV HVR-1800         |     Yes     |     Yes     |     No     |     No     |
+| WinTV HVR-1250/1270         |     Yes     |     Yes     |     No     |     No     |
+| WinTV HVR-1600         |     Yes     |     Yes     |     No     |     No     |
+| WinTV quadHD         |     Yes     |     Yes     |     No     |     No     |
+| WinTV HVR-1950 USB   |     Yes     |     Yes     |     No     |     No     |
+| WinTV HVR-2250         |     Yes     |     Yes     |     No     |     No     |
+| DVBSky S952        |     Yes     |     ??     |     No     |     No     |
 
 # SAT>IP Tuners
 ### Notes about USB vs Network Devices?
 
 | Model   |   Windows   |    Linux    |    MaxOS    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
-| Hauppauge HD PVR2        |     Yes     |     Yes     |     No     |     No     |
-| Hauppauge Colossus 2         |     Yes     |     Yes     |     No     |     No     |
-| Hauppauge HD PVR Rocket        |     Yes     |     Yes     |     No     |     No     |
+| DD Octopus NET S2/S        |     Yes     |     Yes     |     Yes     |    Yes     |
+| Telestar Digibit R1        |     Yes     |     Yes     |     Yes     |    Yes     |
+| Minisatip server        |     Yes     |     Yes     |     Yes    |     Yes     |
+
 
 # Capture Devices
 ### Notes about USB vs Network Devices
@@ -45,5 +57,18 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | Hauppauge HD PVR2        |     Yes     |     Yes     |     No     |     No     |
 | Hauppauge Colossus 2         |     Yes     |     Yes     |     No     |     No     |
 | Hauppauge HD PVR Rocket        |     Yes     |     Yes     |     No     |     No     |
+| URayCoder H.264 Encoder        |     Yes     |     Yes     |     Yes     |     Yes     |
+| URay UHE265-1L        |     Yes     |     Yes     |     Yes     |     Yes     |
+| TBS2603        |     Yes     |     Yes     |     Yes    |     Yes     |
 
-# Extras Tuners
+# Extras
+NextPVR v5 added support for "Extras" devices. These devices basically execute a script file which is responsible for outputting a transport stream (.ts) which NextPVR will then capture for a recording (or Live TV). These are considered advanced, but are also very powerful and can be a way to add support for additional harware, etc. More information can be found [here](Extras.md).
+
+Extras should work in all NextPVR v5 platforms, but the format of the script file, arguments, file paths, etc. will vary depending upon the platform.
+
+Devices/feeds which work via Extras devices include:
+| Model   | 
+| ------------- |
+| Nexcomm R5000-HD ? |
+| Ceton Infinitv4 ? |
+| FM Radio using Internet streaming and/or inexpensive USB tuners (on Windows/Linux)|
