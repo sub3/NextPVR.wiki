@@ -5,8 +5,8 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | Tuner Type    |   Windows   |    Linux    |    MaxOS    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
 | IPTV          |     Yes     |     Yes     |     Yes     |     Yes     |
-| [HDHomeRun](xref:#silicondust-hdhomerun-network-tuners)     |     Yes     |     Yes     |     Yes     |     Yes     |
-| [DigitalTuners](xref:#digital-tuners) (DVB-T, DVB-C, DVB-S, ATSC, QAM)          |     Yes     |     Yes     |     No     |     No     |
+| [HDHomeRun](#silicondust-hdhomerun-network-tuners)     |     Yes     |     Yes     |     Yes     |     Yes     |
+| [DigitalTuners](#digital-tuners) (DVB-T, DVB-C, DVB-S, ATSC, QAM)          |     Yes     |     Yes     |     No     |     No     |
 | SAT>IP (DVB-S, DVB-C, DVB-T)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | [Capture Devices](xref:#capture-devices)          |     Yes     |     Yes     |    Network only     |    Network only     |
 | [Extras](xref:#extras)          |     Yes     |     Yes     |     Yes     |     Yes     |
