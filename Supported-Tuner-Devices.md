@@ -2,19 +2,20 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 
 # Generic Tuner Types
 
-| Tuner Type    |   Windows   |    Linux    |    MaxOS    |   Docker    |
+| Tuner Type    |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
 | IPTV          |     Yes     |     Yes     |     Yes     |     Yes     |
 | [HDHomeRun](#silicondust-hdhomerun-network-tuners)     |     Yes     |     Yes     |     Yes     |     Yes     |
-| [DigitalTuners](#digital-tuners) (DVB-T, DVB-C, DVB-S, ATSC, QAM)          |     Yes     |     Yes     |     No     |     No     |
+| [DigitalTuners](#digital-tuners) (DVB-T, DVB-C, DVB-S, ATSC, QAM)          |     Yes     |     Yes     |     No     |     No&ast;     |
 | [SAT>IP](#satip-tuners) (DVB-S, DVB-C, DVB-T)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | [Capture Devices](#capture-devices)          |     Yes     |     Yes     |    Network only     |    Network only     |
 | [Extras](#extras)          |     Yes     |     Yes     |     Yes     |     Yes     |
+&ast; With Docker on some Linux versions, DVB-x/ATSC/QAM devices may work if drivers for the device are installed on the host Linux installation and "--device /dev/dvb" is added to the container start command.
 
 # SiliconDust HDHomeRun Network Tuners
 ### Notes about BDA Drivers on Windows, Linux Drivers, ATSC/QAM/HDHR device types, etc.
 
-| Model   |   Windows   |    Linux    |    MaxOS    |   Docker    |
+| Model   |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
 | HDHR Connect DUO (HDHR5-2US)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | HDHR Connect Quatro (HDHR5-4US)          |     Yes     |     Yes     |     Yes     |     Yes     |
@@ -29,7 +30,7 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 # Digital Tuners
 ### Notes about PCI/PCIe vs USB vs Network Devices
 
-| Model   |   Windows   |    Linux    |    MaxOS    |   Docker    |
+| Model   |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
 | WinTV-dualHD        |     Yes     |     Yes     |     No     |     No     |
 | WinTV HVR-1800         |     Yes     |     Yes     |     No     |     No     |
@@ -43,7 +44,7 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 # SAT>IP Tuners
 ### Notes about USB vs Network Devices?
 
-| Model   |   Windows   |    Linux    |    MaxOS    |   Docker    |
+| Model   |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
 | DD Octopus NET S2/S        |     Yes     |     Yes     |     Yes     |    Yes     |
 | Telestar Digibit R1        |     Yes     |     Yes     |     Yes     |    Yes     |
@@ -53,7 +54,7 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 # Capture Devices
 ### Notes about USB vs Network Devices
 
-| Model   |   Windows   |    Linux    |    MaxOS    |   Docker    |
+| Model   |   Windows   |    Linux    |    Mac    |   Docker    |
 | ------------- |-------------|-------------|-------------|-------------|
 | Hauppauge HD PVR2        |     Yes     |     Yes     |     No     |     No     |
 | Hauppauge Colossus 2         |     Yes     |     Yes     |     No     |     No     |
