@@ -10,6 +10,7 @@ NextPVR supports several different tuner options. Many are supported on all Reco
 | [SAT>IP](#satip-tuners) (DVB-S, DVB-C, DVB-T)          |     Yes     |     Yes     |     Yes     |     Yes     |
 | [Capture Devices](#capture-devices)          |     Yes     |     Yes     |    Network only     |    Network only     |
 | [Extras](#extras)          |     Yes     |     Yes     |     Yes     |     Yes     |
+
 &ast; With Docker on some Linux versions, DVB-x/ATSC/QAM devices may work if drivers for the device are installed on the host Linux installation and "--device /dev/dvb" is added to the container start command.
 
 # SiliconDust HDHomeRun Network Tuners
