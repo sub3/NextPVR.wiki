@@ -1,0 +1,1 @@
+NextPVR v5 added support for "Extras" devices. These devices basically execute a script file which is responsible for outputting a transport stream (.ts) which NextPVR will then capture for a recording (or Live TV). These are considered advanced, but are also very powerful and can be a way to add support for additional hardware, etc.
