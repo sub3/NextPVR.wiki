@@ -23,9 +23,9 @@ gadget related, it is the same as installing any program from an unknown source 
   - Close and uninstall any previous versions of the gadget that you may
     be running on the target PC (right click entry in Gadget Gallery and
     choose 'Uninstall').
-  - [Download](utilities/downloads/NPVRStatus.gadget.zip) the NextPVR Desktop Gadget
-  - Unzip the NPVRStatus.gadget.zip file into "%userprofile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets"
-    - This should create a folder "%userprofile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets\NPVRStatus.gadget"
+  - [Download](utilities/downloads/GadgetSetup.exe) the NextPVR Desktop Gadget installer
+  - Run GadgetSetup.exe
+    - This should install to "%userprofile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets\NextPVRStatus.gadget"
   - From the Sidebar option "Add Gadgets" select NextPVR
   - On the gadget click the wrench or right-click the gadget and choose 'Options'.
   - Enter the appropriate server IP,  port and PIN
