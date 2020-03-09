@@ -8,3 +8,7 @@ If for some reason your forget your password, and can't get back into your NextP
 These settings are found in the <WebServer> section. 
 
 This will reset your username to 'admin' and the password to 'password'.
+
+On Windows, the config.xml file can be found in C:\Users\Public\NPVR-data\config.xml
+
+On Linux, installed with the .deb file, the config.xml can be found in /var/opt/nextpvr. On manual linux installs, config.xml is usually found in ~/.NPVR-data.
