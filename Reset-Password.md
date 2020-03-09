@@ -5,7 +5,7 @@ If for some reason your forget your password, and can't get back into your NextP
     <Username>admin</Username>
     <Password>5f4dcc3b5aa765d61d8327deb882cf99</Password>
 
-These settings are found in the <WebServer> section. 
+These settings are found in the WebServer section. 
 
 This will reset your username to 'admin' and the password to 'password'.
 
