@@ -9,6 +9,7 @@
 
 ### Setting Up NextPVR
 * [Setup](Setup-Main)
+* [Reset Password](Reset-Password)
 
 ### Using NextPVR
 * [Web App](Using-Web-Application)
