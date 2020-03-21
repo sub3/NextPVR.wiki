@@ -7,12 +7,13 @@ Extras devices are basically a executable or script file which is responsible fo
 Extras devices are created by making an extras-*.xml file in the NextPVR data directory (for example C:\Users\Public\NPVR-data\extras-fm.xml). When NextPVR is started, it'll find these files in the data directory, and create devices for them, which can be see in the Settings->Devices screen.
 
 An example of the format is shown here:
-
+```xml
   <extras>
     <channel name="Aljazeera" service_type="12">
       <command>ffmpeg.exe</command>
       <args>-i http://aljazeera-eng-hd-live.hls.adaptive.level3.net/aljazeera/english2/index.m3u8 -vcodec copy -acodec copy -f mpegts - </args> 
     </channel>
   </extras>
+```
 
 When this Extras device it scanned, it'll create one channel, call Aljazeera, whose stream will be accessed by running ffmpeg with the arguments provided. 
