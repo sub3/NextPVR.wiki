@@ -9,14 +9,14 @@ Extras devices are created by making an extras-*.xml file in the NextPVR data di
 An example of the format is shown here:
 ```xml
   <extras>
-    <channel name="Aljazeera" service_type="12">
+    <channel name="Aljazeera">
       <command>ffmpeg.exe</command>
       <args>-i http://aljazeera-eng-hd-live.hls.adaptive.level3.net/aljazeera/english2/index.m3u8 -vcodec copy -acodec copy -f mpegts - </args> 
     </channel>
   </extras>
 ```
 
-When this Extras device it scanned, it'll create one channel, call Aljazeera, whose stream will be accessed by running ffmpeg with the arguments provided. Multiple channels can be included in a single extras xml file. 
+When this Extras device it scanned, it'll create one channel, call Aljazeera, whose stream will be accessed by running ffmpeg with the arguments provided. Multiple channels can be included in a single extras xml file.
 
 You can also use a templated channel, by providing the name {channel-name}. This will cause the application to ask you for a channel lineup (from your configured xmltv and schedules direct lineups), and will create one channel for each channel in the lineup. When passing the supplied arguments to the executable/script, it'll replace {channel} with the channel number, so that you can tell which channel number you should work providing.
 
