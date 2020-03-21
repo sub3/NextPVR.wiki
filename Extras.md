@@ -16,4 +16,17 @@ An example of the format is shown here:
   </extras>
 ```
 
-When this Extras device it scanned, it'll create one channel, call Aljazeera, whose stream will be accessed by running ffmpeg with the arguments provided. 
+When this Extras device it scanned, it'll create one channel, call Aljazeera, whose stream will be accessed by running ffmpeg with the arguments provided. Multiple channels can be included in a single extras xml file. 
+
+You can also use a templated channel, by providing the name {channel-name}. This will cause the application to ask you for a channel lineup (from your configured xmltv and schedules direct lineups), and will create one channel for each channel in the lineup. When passing the supplied arguments to the executable/script, it'll replace {channel} with the channel number, so that you can tell which channel number you should work providing.
+
+```xml
+  <extras>
+    <channel name="{channel-name}">
+      <command>ffmpeg.exe</command>
+      <args>{channel}</args> 
+    </channel>
+  </extras>
+```
+
+
