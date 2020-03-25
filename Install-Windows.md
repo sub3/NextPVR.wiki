@@ -15,3 +15,5 @@ The windows client, nextpvr.exe, is included in the 'client' subdirectory. At th
 ![nextpvr.exe](images/nextpvr.png)
 
 A tray app is also available, which can give you a visual indication of when the application is recording or idle. This can run using NPVRTray.exe.
+
+This page is under construction.
