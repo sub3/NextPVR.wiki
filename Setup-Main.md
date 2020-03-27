@@ -2,9 +2,20 @@ After installing NextPVR, you can access it viewing http://localhost:8866/index.
 
 ![Login Page](images/login.png)
 
-For initial setup, you'll need to head to the Settings page, by clicking on Settings at the right side of the top navigation bar.
+The steps to setup the NextPVR Server service ...
 
-![Settings Page](images/settings.png)
+1. Setup TV tuner devices and IPTV sources.
+2. Setup EPG Guide source.
+3. Configure default recording parameters.
+
+Click on Settings to go to the Settings page ...
+
+![Settings Page](images/first-settings.png)
+
+[Setup TV tuner device](setup-tuner)
+
+
+
 
 ### Where to from here?
 
