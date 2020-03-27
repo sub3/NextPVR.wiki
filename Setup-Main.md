@@ -14,8 +14,7 @@ Click on Settings to go to the Settings page ...
 
 [Setup TV tuner device](setup-tuner)
 
-
-
+[Setup EPG Guide](setup-epg)
 
 ### Where to from here?
 
