@@ -1,5 +1,5 @@
 ### Under Construction
-###EPG Guide Information
+### EPG Guide Information
 
 NextPVR can get EPG Guide information from ...
 
@@ -17,7 +17,7 @@ Click the spanner to setup a single channel ...
 
 ![setup-channel](images/setup-channel.png)
 
-Select the EPG Guide source for this chjannel ...
+Select the EPG Guide source for this channel ...
 
 ![select-epg-source](images/select-epg-source.png)
 
@@ -27,7 +27,7 @@ Select ...
 
 **Add Schedules Direct Lineup** to specify the user and password to use Schedules Direct.
 
-**Add XMLTV Lineup** to specify the location on your computer for a XNMLTV file.
+**Add XMLTV Lineup** to specify the location on your computer for a XMLTV file.
 
 
 
