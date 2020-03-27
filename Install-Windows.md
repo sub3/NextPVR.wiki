@@ -1,14 +1,27 @@
 ### The latest files can be downloaded from:
-The 64bit Windows build can be downloaded from:
-http://nextpvr.com/beta/windows/NPVR.zip
+The NextPVR Server service installer program is at  https://nextpvr.com/NPVRSetup.exe
 
-The 32bit Windows build can be downloaded from:
-http://nextpvr.com/beta/windows/NPVR.zip
+The NextPVR Server service runs in the background and connects to tuner devices and IPTV sources to obtain TV broadcasts.
 
+### The install process
 
-### To install and run on Windows
-copy binaries to directory like C:\Program Files\NPVR <br/>
-run NextPVRServer.exe
+The NextPVR Server installer process will ...
+
+Display the licence screen ...
+
+![licence](images/win-licence.jpg)
+
+Ask for an install location ...
+
+![Install-folder](images/win-install-location.jpg)
+
+Download the files for the NextPVR Server service ...
+
+![win-download.jpg](images/win-download.jpg)
+
+The last step in the installer is to display the NextPVR Server login in a web browser ...
+
+![login](images/setup-login.jpg)
 
 ### Windows Client
 The windows client, nextpvr.exe, is included in the 'client' subdirectory. At this stage it can only connect to NextPVR running on the same Windows machine.
