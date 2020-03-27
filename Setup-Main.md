@@ -28,16 +28,3 @@ Below is a picture of the Settings -> General page. Key settings here are the 'R
 
 ![General Page](images/general.png)
 
-### Example device (DVB-T)
-
-As mentioned above, clicking on a device in the Settings -> Devices page wll get settings page for that device. The exact settings for that device will vary depending on what device needs.  Below is an example of a DVB-T device. Initially the device is empty, with no channels. 
-
-![DVB-T Page](images/dvbt-1.png)
-
-Clicking the Scan Channels button will show a popup window for scanning the device. In this specific case, I chose my local region and hit the 'Scan Channel' button to start the scan. 
-
-![DVB-T Scan](images/dvbt-scan.png)
-
-At the end of the scan, the channels found are listed, and I can hit 'Save' to store these channels.
-
-![DVB-T Scan Complete](images/dvbt-scan-complete.png)
