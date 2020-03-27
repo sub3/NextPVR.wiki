@@ -9,19 +9,19 @@ The NextPVR Server installer process will ...
 
 Display the licence screen ...
 
-![licence](images/win-licence.jpg)
+![licence](images/win-licence.png)
 
 Ask for an install location ...
 
-![Install-folder](images/win-install-location.jpg)
+![Install-folder](images/win-install-location.png)
 
 Download the files for the NextPVR Server service ...
 
-![win-download.jpg](images/win-download.jpg)
+![win-download](images/win-download.png)
 
 The last step in the installer is to display the NextPVR Server login in a web browser ...
 
-![login](images/setup-login.jpg)
+![login](images/setup-login.png)
 
 ### Windows Client
 The windows client, nextpvr.exe, is included in the 'client' subdirectory. At this stage it can only connect to NextPVR running on the same Windows machine.
