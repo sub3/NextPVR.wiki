@@ -1,4 +1,3 @@
-### Under Construction
 ### EPG Guide Information
 
 NextPVR can get EPG Guide information from ...
