@@ -74,4 +74,4 @@ Select the Source of the EPG Guide information and the Map strategy ...
 
 The best Map strategy will depend on the content of the EPG Guide information.  You can try both.
 
-NextPVR will map as many channels as it can.  You might need to change some channels.
+NextPVR will Auto Map as many channels as it can.  You might need to change some channels after the Auto Map.
