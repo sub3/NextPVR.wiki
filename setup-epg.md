@@ -72,12 +72,6 @@ Select the Source of the EPG Guide information and the Map strategy ...
 
 ![advanced tools map strategy](images/advanced-tools-map-strategy.png)
 
-The best Map strategy will depend on the content of the EPG Guide information.  Try both.
+The best Map strategy will depend on the content of the EPG Guide information.  You can try both.
 
-
-
-
-
-
-Under Construction
-
+NextPVR will map as many channels as it can.  You might need to change some channels.
