@@ -1,5 +1,6 @@
 ### Menu
 * [Wiki home](Home)
+* [Get Help](get-help)
 
 ### Installing NextPVR
 * [Windows](Install-Windows)
