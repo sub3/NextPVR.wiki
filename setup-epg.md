@@ -11,7 +11,9 @@ The information sent over the air in the US and Canada is for only the next few 
 
 **XMLTV**  An XMLTV source for EPG Guide information will create a file in XMLTV format.  NextPVR is able to read the content of a XMLTV file from a disk on your computer.  You will need to create the XMLTV file yourself.
 
-You can specify the EPG Guide for each channel and you can specify that multiple channels use the same EPG Guide source using Bulk Map.
+You can specify the EPG Guide for a [single channel](#single-channel) and you can specify that multiple channels use the same EPG Guide source using [Bulk Map](#bulk-map).
+
+### Single Channel
 
 Click the spanner to setup a single channel ...
 
@@ -31,8 +33,13 @@ Select ...
 
 ### DVB ATSC
 
-DVB/ATSC is the default EPG Guide source for digital tuners.  NextPVR Server will automatically configure all of the channels on a didgital tuner to receive EPG Guide information from over the air broadcasts.  No configuration is necessary.
+DVB/ATSC is the default EPG Guide source for digital tuners.  NextPVR Server will automatically configure all of the channels on a digital tuner to receive EPG Guide information from over the air broadcasts.  No configuration is necessary.
 
 ### Schedules Direct
 
 Under Construction
+
+### Bulk Map
+
+Under Construction
+
