@@ -3,7 +3,9 @@
 NextPVR Server works with ...
 
 [Digital tuners](#digital-tuner) that receive a digital broadcast over the air or from cable or satellite.
+
 [Analog tuners](#analog-tuner) that receive a signal from a set-top box or from an aerial.
+
 [IPTV](#iptv) that receives broadcasts from the Internet.
 
 ### Digital Tuner 
