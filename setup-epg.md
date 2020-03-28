@@ -19,7 +19,7 @@ Click to open the Channels Page
 
 ![Select Channels Page](images/select-channels-page.png)
 
-You can specify the EPG Guide for a [single channel](#single-channel) and you can specify that multiple channels use the same EPG Guide source using [Bulk Map](#bulk-map).
+You can specify the EPG Guide for a [single channel](#single-channel) and you can specify that multiple channels use the same EPG Guide source using [Auto Map](#auto-map).
 
 ### Single Channel
 
@@ -45,9 +45,40 @@ DVB/ATSC is the default EPG Guide source for digital tuners.  NextPVR Server wil
 
 ### Schedules Direct
 
-Under Construction
+TV show information is listed in channels and channels are grouped into lineups within Schedules Direct.  NextPVR Server allows you to select your location and lineup to get show information for the TV channels that you are receiving.
 
-### Bulk Map
+You will need a username and password from Schedules Direct.  Visit the Schedules Direct website for information about trial periods and subscriptions ... https://www.schedulesdirect.org
+
+Click **Add Schedules Direct Lineup** to select your location and lineup ...
+
+![schedules-direct-lineups](images/schedules-direct-lineups.png)
+
+Selected lineups will appear in the list displayed by clicking on Source ... 
+
+![select lineup](images/select-lineup.png)
+
+Click the lineup and then click Mapping to select the channel from the Schedules Direct lineup that matches the channel from the tuner device ...
+
+![select lineup channel](images/select-lineup-channel.png)
+
+### Auto Map
+
+NextPVR Auto Map will attempt to map each tuner channel to the correct EPG channel.
+
+Click Advanced Tools ...
+
+![advanced tools map](images/advanced-tools-map.png)
+
+Select the Source of the EPG Guide information and the Map strategy ...
+
+![advanced tools map strategy](images/advanced-tools-map-strategy.png)
+
+The best Map strategy will depend on the content of the EPG Guide information.  Try both.
+
+
+
+
+
 
 Under Construction
 
