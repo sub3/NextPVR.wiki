@@ -23,11 +23,16 @@ Select the EPG Guide source for this channel ...
 
 Select ...
 
-**DVB/ATSC EPG** for over the air information.
+[**DVB/ATSC EPG**](#dvb-atsc) for over the air information.
 
-**Add Schedules Direct Lineup** to specify the user and password to use Schedules Direct.
+[**Add Schedules Direct Lineup**](#schedules-direct) to specify the user and password to use Schedules Direct.
 
 **Add XMLTV Lineup** to specify the location on your computer for a XMLTV file.
 
+### DVB ATSC
 
+DVB/ATSC is the default EPG Guide source for digital tuners.  NextPVR Server will automatically configure all of the channels on a didgital tuner to receive EPG Guide information from over the air broadcasts.  No configuration is necessary.
 
+### Schedules Direct
+
+Under Construction
