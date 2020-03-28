@@ -11,6 +11,14 @@ The information sent over the air in the US and Canada is for only the next few 
 
 **XMLTV**  An XMLTV source for EPG Guide information will create a file in XMLTV format.  NextPVR is able to read the content of a XMLTV file from a disk on your computer.  You will need to create the XMLTV file yourself.
 
+Click to open the Settings page ...
+
+![Settings Page](images/first-settings.png)
+
+Click to open the Channels Page
+
+![Select Channels Page](images/select-channels-page.png)
+
 You can specify the EPG Guide for a [single channel](#single-channel) and you can specify that multiple channels use the same EPG Guide source using [Bulk Map](#bulk-map).
 
 ### Single Channel
