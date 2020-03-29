@@ -74,7 +74,7 @@ By running a program that obtains EPG Guide data and creates a XMLTV file in a f
 
 * Click **Add XMLTV Lineup** to specify the location of your XMLTV file ...
 
-![add xmltv lineup](images/add-xmltv-lineup)
+![add xmltv lineup](images/add-xmltv-lineup.png)
 
 Enter the folder and file as something like C:\epg\guide.xml or enter the URL as something like http://weblocation.com/filename.xml.
 
