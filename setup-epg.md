@@ -6,7 +6,7 @@ NextPVR can get EPG Guide information from ...
 
 The information sent over the air in the US and Canada is for only the next few hours.  Over the air information is not recommended if you are in the US or Canada.
 
-**Schedules Direct.**  This is an easy option that costs a little mony once each year.  The information provided by Schedules Direct for each show is likely to be better than with over the air information.  Schedules Direct is the recommended option if you are in the US or Canada.
+**Schedules Direct.**  This is an easy option that costs a little money once each year.  The information provided by Schedules Direct for each show is likely to be better than with over the air information.  Schedules Direct is the recommended option if you are in the US or Canada.
 
 **XMLTV**  An XMLTV source for EPG Guide information will create a file in XMLTV format.  NextPVR is able to read the content of a XMLTV file from a disk on your computer.  You will need to create the XMLTV file yourself.
 
@@ -36,7 +36,7 @@ Select ...
 
 [**Add Schedules Direct Lineup**](#schedules-direct) to specify the user and password to use Schedules Direct.
 
-**Add XMLTV Lineup** to specify the location on your computer for a XMLTV file.
+[**Add XMLTV Lineup**](#XMLTV) to specify the location on your computer for a XMLTV file.
 
 ### DVB ATSC
 
@@ -59,6 +59,24 @@ Selected lineups will appear in the list displayed by clicking on Source ...
 Click the lineup and then click Mapping to select the channel from the Schedules Direct lineup that matches the channel from the tuner device ...
 
 ![select lineup channel](images/select-lineup-channel.png)
+
+### XMLTV
+
+XMLTV specifies the content of a file that contains EPG Guide data.  NextPVR Server can read a XMLTV file.
+
+There are numerous sources of XMLTV data.  You will need to search for websites and software that can provide XMLTV data for the TV channels that you receive.
+
+XMLTV data can be obtained  ...
+
+By running a program that obtains EPG Guide data and creates a XMLTV file in a folder on your computer.
+
+* From a link to a XMLTV file on the Internet.
+
+* Click **Add XMLTV Lineup** to specify the location of your XMLTV file ...
+
+![add xmltv lineup](images/add-xmltv-lineup)
+
+Enter the folder and file as something like C:\epg\guide.xml or enter the URL as something like http://weblocation.com/filename.xml.
 
 ### Auto Map
 
