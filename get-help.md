@@ -16,4 +16,4 @@ The forum software requires you to click on both Browse and on Add Attachment to
 
 Please **attach logs** ... it really is helpful.
 
-We have a Hulk who will get angry if you do not help us by following these requests.
+Please follow these guidelines to help folks to help you.
