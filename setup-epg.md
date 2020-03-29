@@ -68,11 +68,11 @@ There are numerous sources of XMLTV data.  You will need to search for websites 
 
 XMLTV data can be obtained  ...
 
-By running a program that obtains EPG Guide data and creates a XMLTV file in a folder on your computer.
+* By running a program that obtains EPG Guide data and creates a XMLTV file in a folder on your computer.
 
 * From a link to a XMLTV file on the Internet.
 
-* Click **Add XMLTV Lineup** to specify the location of your XMLTV file ...
+Click **Add XMLTV Lineup** to specify the location of your XMLTV file ...
 
 ![add xmltv lineup](images/add-xmltv-lineup.png)
 
