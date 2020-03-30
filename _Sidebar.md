@@ -10,6 +10,7 @@
 
 ### Setting Up NextPVR
 * [Setup](Setup-Main)
+* [Additional Setup](additional-setup)
 * [Reset Password](Reset-Password)
 
 ### Using NextPVR
