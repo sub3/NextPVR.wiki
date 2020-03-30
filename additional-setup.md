@@ -41,7 +41,7 @@ TV viewer software including Kodi and NextPVR can display a TV Guide showing onl
 
 Groups can be added in Settings Channels  by clicking on Advanced Tools and then Channel Groups ...
 
-![Channel Groups](images/channel-groups)
+![Channel Groups](images/channel-groups.png)
 
 The list of groups on the right will be displayed or not displayed with each click on Channel Groups.
 
