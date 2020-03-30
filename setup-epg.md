@@ -78,6 +78,8 @@ Click **Add XMLTV Lineup** to specify the location of your XMLTV file ...
 
 Enter the folder and file as something like C:\epg\guide.xml or enter the URL as something like http://weblocation.com/filename.xml.
 
+To automate XMLTV updates ... See [Additiona Setup](additional-setup)
+
 ### Auto Map
 
 NextPVR Auto Map will attempt to map each tuner channel to the correct EPG channel.

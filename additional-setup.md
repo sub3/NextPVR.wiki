@@ -8,8 +8,7 @@ This page contains ...
 
 ### EPG Guide
 
-Under Construction
-
+NextPVR will automatically update the EPG Guide daily at the time specified 
 ### Edit Channels
 
 Under Construction
