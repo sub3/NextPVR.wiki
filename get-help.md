@@ -4,7 +4,9 @@ You can get help from the NextPVR forum at ... https://forums.nextpvr.com/
 
 Please post a **new thread**.  Do not add to an existing thread unless you are very sure that your issue is exactly the same.
 
-Please describe the symptoms of the problem.
+Please make **only one post** for a problem.
+
+Please **describe the symptoms** of the problem.
 
 Please describe the **steps to recreate**  the problem, if possible.
 
