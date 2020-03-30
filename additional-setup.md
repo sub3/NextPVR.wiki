@@ -20,7 +20,7 @@ NextPVR will automatically update the EPG Guide daily at the time specified in S
 
 Type a time at Automatic EPG Update ...
 
-[Automatic EPG Update](images/automatic-epg-update.png)
+![Automatic EPG Update](images/automatic-epg-update.png)
 
 You can run a program before the EPG update time.  This program could, for example, create an XMLTV file.
  
