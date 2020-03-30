@@ -12,7 +12,7 @@ This page contains ...
 
 [Create channel groups, change channel numbers and more](#edit-channels)
 
-[Recording default values](#recording-defaults)
+[Live TV and Recording default values](#live-tv-and-recording-defaults)
 
 ### EPG Guide
 
@@ -33,7 +33,11 @@ Linux ... TBA
 
 Use full drive letter and folder path names in the command or script file.  For example, on Windows, C:\epg\guide.xml not guide.xml.
 
-A command or script file is not required if EPG Guide information is coming from the over the air broadcast or from Schedules Direct. 
+A command or script file is not required if EPG Guide information is coming from the over the air broadcast or from Schedules Direct.
+
+A manual EPG Guide update can be started in Settings General.
+
+EPG Guide updates retrieving over the air information can spoil recordings.  Manual and scheduled EPG Guide updates should be done when no recording is active.
 
 ### Edit Channels
 
@@ -51,11 +55,37 @@ Click on the group name to add or remove channels from the group.
 
 Channels can be added and removed in the group by ticking and unticking boxes on the left of the listed channel names.
 
+### Live TV and Recording Defaults
+
+Live TV can be paused during viewing.  NextPVR will store the Live TV broadcast up to the number of minutes specified in the Live TV buffer.
+
+The size and location of the Live TV buffer are set at Settings General ...
+
+![Recording Settings](images/recording-settings.png)
+
+The folder to store the Live TV buffer files can be set at Live TV Buffer Directory.
+
+NextPVR will store, for example, a maximum of 20 minutes of Live TV when the buffer is set to 20 minutes.  NextPVR will display the most recent 20 minutes of the broadcast if Live TV is paused for longer than 20 minutes.
+
+The values that can be set at Settings General include ...
+
+Files containing TV recordings will be created in the folder set at Recording Directory.
+
+The filename settings for files containing recordings ...
+
+Use S01E01 ... Filename will include the series and episode number if that information is available from the EPG Guide.
+
+Replace spaces ... Filename will not contain any space characters.
+
+Use Movie Name (YEAR) ... The year of prodcution will be included in the filename for movies if the information is available in the EPG Guide.
+
+Create season directory ... NextPVR creates a folder to contain all of the recording files for a show.  For example, all of the recordings for Lost will be in a folder called Lost.  NextPVR can create a sub-folder to store recording files for each season of Lost.
+
+Avoid duplicate recordings ... NextPVR will not record more than one copy of a show.  NextPVR can be told to record all broadcasts of a show.  Avoid duplicate recording ... can be set to stop from NextPVR from recording repeat episodes of the show.  The EPG Guide information must contain information that allows NextPVR to identify duplicate shows.  For example, Schedules Direct includes a unique for each show and some EPG Guide sources include series and episode information.
+
+Look for alternate airings ... NextPVR will record a later broadcast of a show if the first recording attempt was not successful.  For example, NextPVR can be told to record the show Lost at 9pm every Thursday.  One of these recording might fail because no tuner device was available.  NextPVR will find and record another broadcast of Lost that has, for example, the same series and episode number.
+
+
+
+
 ![Advanced Tools Group](images/advanced-tools-map.png)
-
-
-
-
-### Recording Defaults
-
-Under Construction
