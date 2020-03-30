@@ -2,7 +2,7 @@
 
 Click to open the Settings page ...
 
-![Settings Page](images/first-settings.png)
+![Additional Settings](images/additional-settings.png)
 
 And then click in the menu on the left of the page to view, for example, Settings Channels or Settings Guide.
 
