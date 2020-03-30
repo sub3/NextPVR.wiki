@@ -2,9 +2,9 @@
 
 Click to open the Settings page ...
 
-![Additional Setup](images/additional-setup.png)
-
 And then click in the menu on the left of the page to view, for example, Settings Channels or Settings Guide.
+
+![Additional Setup](images/additional-setup.png)
 
 This page contains ...
 
@@ -51,7 +51,7 @@ Click on the group name to add or remove channels from the group.
 
 Channels can be added and removed in the group by ticking and unticking boxes on the left of the listed channel names.
 
-![Advanced Tools Group](images/advanced-tools-map)
+![Advanced Tools Group](images/advanced-tools-map.png)
 
 
 
