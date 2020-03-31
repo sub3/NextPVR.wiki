@@ -102,7 +102,7 @@ NextPVR can transcode video to change the quantity of data in the video.  NextPV
 
 Recording transcode settings are at Settings -> Transcoder ...
 
-![Trancoder Settings](images/transcoder-settings)
+![Trancoder Settings](images/transcoder-settings.png)
 
 * Preferred Streaming Profile ... NextPVR will send video to a player using this value for the **lines of video** in the image.  You can also set the amount of data transmitted by clicking the cog.
 
