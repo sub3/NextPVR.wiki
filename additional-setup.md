@@ -1,7 +1,7 @@
-    - [Additional Setup](#additional-setup)
-    - [EPG Guide](#epg-guide)
-    - [Edit Channels](#edit-channels)
-    - [Live TV and Recording Defaults](#live-tv-and-recording-defaults)
+- [Additional Setup](#additional-setup)
+- [EPG Guide](#epg-guide)
+- [Edit Channels](#edit-channels)
+- [Live TV and Recording Defaults](#live-tv-and-recording-defaults)
 
 ### Additional Setup
 
