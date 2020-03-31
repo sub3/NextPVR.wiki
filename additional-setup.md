@@ -1,8 +1,3 @@
-- [Additional Setup](#additional-setup)
-- [EPG Guide](#epg-guide)
-- [Edit Channels](#edit-channels)
-- [Live TV and Recording Defaults](#live-tv-and-recording-defaults)
-
 ### Additional Setup
 
 Click to open the Settings page ...
@@ -96,6 +91,8 @@ The filename settings for files containing recordings ...
 * Look for alternate airings ... NextPVR will **record a later broadcast** of a show if the first recording attempt was not successful.  For example, NextPVR can be told to record the show Lost at 9pm every Thursday.  One of these recording might fail because no tuner device was available.  NextPVR will find and record another broadcast of Lost that has, for example, the same series and episode number.
 
 * Export and Import Recordings ... NextPVR creates files that contain **lists of scheduled, pending and finished recordings** automatically.  Clicking the Export Recordings buttons forces NextPVR to a zip file containing create a copy of the recording lists.  The content of the lists can be imported into NextPVR by clicking Import Recordings.  You might want to export and import lists of recordings if, for example, you move NextPVR to a new computer.
+
+### Test Heading
 
 Recording transcode settings are at Settings -> Transcoder
 
