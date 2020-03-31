@@ -90,5 +90,3 @@ The filename settings for files containing recordings ...
 
 * Export and Import Recordings ... NextPVR creates files that contain **lists of scheduled, pending and finished recordings** automatically.  Clicking the Export Recordings buttons forces NextPVR to a zip file containing create a copy of the recording lists.  The content of the lists can be imported into NextPVR by clicking Import Recordings.  You might want to export and import lists of recordings if, for example, you move NextPVR to a new computer.
 
-
-![Advanced Tools Group](images/advanced-tools-map.png)
