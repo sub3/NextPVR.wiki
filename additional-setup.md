@@ -48,7 +48,7 @@ Groups can be added in Settings -> Channels  by clicking on Advanced Tools and t
 
 ![Channel Groups](images/channel-groups.png)
 
-The list of groups on the right will be displayed or not displayed with each click on Channel ->  Groups.
+The list of groups on the right will be displayed or not displayed with each click on Channel Groups.
 
 * A new group is added by clicking on Groups+ and typing a name for the group.
 
@@ -64,7 +64,7 @@ The size and location of the Live TV buffer are set at Settings -> General ...
 
 ![Recording Settings](images/recording-settings.png)
 
-The folder to store the **Live TV buffer files** can be set at Live TV Buffer Directory.
+* Live TV Buffer Directory ... The folder to store the **Live TV buffer files** can be set at Live TV Buffer Directory.
 
 NextPVR will store, for example, a maximum of 20 minutes of Live TV when the buffer is set to 20 minutes.  NextPVR will display the most recent 20 minutes of the broadcast if Live TV is paused for longer than 20 minutes.
 
@@ -88,7 +88,7 @@ The filename settings for files containing recordings ...
 
 * Look for alternate airings ... NextPVR will **record a later broadcast** of a show if the first recording attempt was not successful.  For example, NextPVR can be told to record the show Lost at 9pm every Thursday.  One of these recording might fail because no tuner device was available.  NextPVR will find and record another broadcast of Lost that has, for example, the same series and episode number.
 
-* Export and Import Recordings ... NextPVR creates files that containing a list of 
+* Export and Import Recordings ... NextPVR creates files that contain **lists of scheduled, pending and finished recordings** automatically.  Clicking the Export Recordings buttons forces NextPVR to a zip file containing create a copy of the recording lists.  The content of the lists can be imported into NextPVR by clicking Import Recordings.  You might want to export and import lists of recordings if, for example, you move NextPVR to a new computer.
 
 
 ![Advanced Tools Group](images/advanced-tools-map.png)
