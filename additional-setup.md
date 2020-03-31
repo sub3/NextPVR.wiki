@@ -14,7 +14,7 @@ This page contains ...
 
 [Live TV and Recording default values](#live-tv-and-recording-defaults)
 
-[Transcoder Settings(#transcoder-settings)
+[Transcoder Settings](#transcoder-settings)
 
 ### EPG Guide
 
@@ -92,7 +92,22 @@ The filename settings for files containing recordings ...
 
 * Export and Import Recordings ... NextPVR creates files that contain **lists of scheduled, pending and finished recordings** automatically.  Clicking the Export Recordings buttons forces NextPVR to a zip file containing create a copy of the recording lists.  The content of the lists can be imported into NextPVR by clicking Import Recordings.  You might want to export and import lists of recordings if, for example, you move NextPVR to a new computer.
 
-### Test Heading
+### Transcode Settings
 
-Recording transcode settings are at Settings -> Transcoder
+NextPVR can transcode video to change the quantity of data in the video.  NextPVR can transcode so that less data is ...
+
+* Sent on a network connection.
+
+* Stored in a recording file on disk.
+
+Recording transcode settings are at Settings -> Transcoder ...
+
+![Trancoder Settings](images/transcoder-settings)
+
+* Preferred Streaming Profile ... NextPVR will send video to a player using this value for the **lines of video** in the image.  You can also set the amount of data transmitted by clicking the cog.
+
+* Recording Auto Transcode ... NextPVR will create a replacement for the original recording file when the recording ends using this value for the **lines of video** in the image.
+
+* Video Encoder ... NextPVR will use hardware acceleration when possible to perform transcoding more efficiently.
+
 
