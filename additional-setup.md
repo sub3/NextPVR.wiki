@@ -50,11 +50,11 @@ Groups can be added in Settings -> Channels  by clicking on Advanced Tools and t
 
 The list of groups on the right will be displayed or not displayed with each click on Channel ->  Groups.
 
-A new group is added by clicking on Groups+ and typing a name for the group.
+* A new group is added by clicking on Groups+ and typing a name for the group.
 
-Click on the group name to add or remove channels from the group.
+* Click on the group name to add or remove channels from the group.
 
-Channels can be added and removed in the group by ticking and unticking boxes on the left of the listed channel names.
+* Channels can be added and removed in the group by ticking and unticking boxes on the left of the listed channel names.
 
 ### Live TV and Recording Defaults
 
@@ -64,13 +64,15 @@ The size and location of the Live TV buffer are set at Settings -> General ...
 
 ![Recording Settings](images/recording-settings.png)
 
-The folder to store the Live TV buffer files can be set at Live TV Buffer Directory.
+The folder to store the **Live TV buffer files** can be set at Live TV Buffer Directory.
 
 NextPVR will store, for example, a maximum of 20 minutes of Live TV when the buffer is set to 20 minutes.  NextPVR will display the most recent 20 minutes of the broadcast if Live TV is paused for longer than 20 minutes.
 
 The values that can be set at Settings -> General include ...
 
-* Files containing TV **recordings will be created in the folder** set at Recording Directory.
+* Recording Directory ... The folder that will **store TV recordings files**.
+
+* Pre-Padding and Post Padding ... NextPVR will **begin and end recording** before and after the show's scheduled time using the number of minutes set at Pre-Padding and Post-Padding.
 
 The filename settings for files containing recordings ...
 
@@ -82,11 +84,11 @@ The filename settings for files containing recordings ...
 
 * Create season directory ... NextPVR creates a folder to contain all of the recording files for a show.  For example, all of the recordings for Lost will be in a folder called Lost.  NextPVR can create a **sub-folder for each season** of Lost to store recording files .
 
-* Avoid duplicate recordings ... NextPVR will not record more than one copy of a show.  NextPVR can be told to record all broadcasts of a show and Avoid duplicate recording can be set and NextPVR will **not record repeat episodes** of the show.  The EPG Guide information must contain information that allows NextPVR to identify duplicate shows.  For example, Schedules Direct includes a unique id. for each show and some EPG Guide sources include series and episode information.
+* Avoid duplicate recordings ... NextPVR can be told to record all broadcasts of a show and Avoid duplicate recording can be set and NextPVR will **not record repeat episodes** of the show.  The EPG Guide information must contain information that allows NextPVR to identify duplicate shows.  For example, Schedules Direct includes a unique id. for each show and some EPG Guide sources include series and episode information.
 
 * Look for alternate airings ... NextPVR will **record a later broadcast** of a show if the first recording attempt was not successful.  For example, NextPVR can be told to record the show Lost at 9pm every Thursday.  One of these recording might fail because no tuner device was available.  NextPVR will find and record another broadcast of Lost that has, for example, the same series and episode number.
 
-
+* Export and Import Recordings ... NextPVR creates files that containing a list of 
 
 
 ![Advanced Tools Group](images/advanced-tools-map.png)
