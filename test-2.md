@@ -1,3 +1,3 @@
-## Test Heading
+# Test Heading
 
 Some words
