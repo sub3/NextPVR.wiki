@@ -1,6 +1,6 @@
 [[ Link text | additional-setup#test-heading]]
 
-[[ Another Link | additional-setup#transcode settings]]
+[[ Another Link | additional-setup#transcode-settings]]
 
 [Automate EPG data updates](#epg-guide)
 
