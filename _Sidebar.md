@@ -10,8 +10,8 @@
 
 ### Setting Up NextPVR
 * [Setup](Setup-Main)  
-   * [Tuner devices](setup-main##setup-tuner-device)  
-   * [EPG Guide](setup-main#epg-guide-information)
+  * [Tuner devices](setup-main##setup-tuner-device)  
+  * [EPG Guide](setup-main#epg-guide-information)
 
 * [Additional Setup](additional-setup)
 * [Reset Password](Reset-Password)
