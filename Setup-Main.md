@@ -53,7 +53,7 @@ When the scan is complete, click Save ...
 
 NextPVR Server will offer to update the EPG using a default source.  The EPG Guide pages will help you to decide your options.
 
-[Setup EPG Guide](setup-epg)
+[Setup EPG Guide](#epg-guide-information)
 
 ### Analog tuner
 
@@ -143,7 +143,7 @@ Click **Add XMLTV Lineup** to specify the location of your XMLTV file ...
 
 Enter the folder and file as something like C:\epg\guide.xml or enter the URL as something like http://weblocation.com/filename.xml.
 
-To automate XMLTV updates ... See [Additiona Setup](additional-setup)
+To automate XMLTV updates ... See [Additional Setup](additional-setup#epg-guide)
 
 ### Auto Map
 
