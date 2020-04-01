@@ -6,7 +6,6 @@ The steps to setup the NextPVR Server service ...
 
 1. Setup TV tuner devices and IPTV sources.
 2. Setup EPG Guide source.
-3. Configure default recording parameters.
 
 Click to open the Settings page ...
 
