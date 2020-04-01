@@ -18,6 +18,7 @@
   * [Live TV and Recording](additional-setup#live-tv-and-recording-defaults)
   * [Devices](additional-setup#device-settings)
   * [Transcode](additional-setup#transcode-settings)
+  * [Password & PIN](additional-setup#access-settings)
 * [Reset Password](Reset-Password)
 
 ### Using NextPVR

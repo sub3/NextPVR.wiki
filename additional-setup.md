@@ -18,6 +18,8 @@ This page contains ...
 
 [Transcode Settings](#transcode-settings)
 
+[Password and PIN](#access-settings)
+
 ### EPG Guide
 
 NextPVR will automatically update the EPG Guide daily at the time specified in Settings -> Guide.
@@ -133,3 +135,13 @@ Recording transcode settings are at Settings -> Transcoder ...
 * Video Encoder ... NextPVR will use hardware acceleration when possible to perform transcoding more efficiently.
 
 It is recommended that the Transcode settings remain at the defaults unless there is a specific problem.
+
+### Access Settings
+
+NextPVR Server requires a password for the first login to the web app on a device.  A PIN is required for access to NextPVR Server for viewer software including Kodi.
+
+Password and PIN settings are at Settings -> Access ...
+
+![Access Settings](images/access-settings.png)
+
+Follow the instructions displayed on the webpage to set a username, password and PIN.
