@@ -7,6 +7,7 @@
 * [Linux](Install-Linux)
 * [Mac](Install-Mac)
 * [Docker](Install-Docker)
+* [Updates & Upgrades](updates-upgrades)
 
 ### Setting Up NextPVR
 * [Setup](Setup-Main)
