@@ -14,7 +14,7 @@ This page contains ...
 
 [Live TV and Recording default values](#live-tv-and-recording-defaults)
 
-[Device Settings]#device-settings)
+[Device Settings](#device-settings)
 
 [Transcoder Settings](#transcoder-settings)
 
