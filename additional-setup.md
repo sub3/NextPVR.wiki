@@ -112,7 +112,7 @@ Other device options are available by pressing and holding the CTRL key ...
 
 * **Delete** ... Tuner device can be deleted if, for example, the hardware has been removed from the computer.
 
-* **Disable** ... Tuner device can be disabled to allow, for example, NextPVR V4 and V% to be installed on the same computer using different tuner devices.
+* **Disable** ... Tuner device can be disabled to allow, for example, NextPVR V4 and V5 to be installed on the same computer using different tuner devices.
 
 ### Transcode Settings
 
@@ -128,8 +128,8 @@ Recording transcode settings are at Settings -> Transcoder ...
 
 * Preferred Streaming Profile ... NextPVR will send video to a player using this value for the **lines of video** in the image.  You can also set the amount of data transmitted by clicking the cog.
 
-* Recording Auto Transcode ... NextPVR will create a replacement for the original recording file when the recording ends using this value for the **lines of video** in the image.
+* Recording Auto Transcode ... NextPVR will create a replacement for the original recording file when the recording ends using this value for the **lines of video** in the image.  The recording file will use less disk space and less data will be sent across the network when viewing the recording.
 
 * Video Encoder ... NextPVR will use hardware acceleration when possible to perform transcoding more efficiently.
 
-
+It is recommended that the Transcode settings remain at the defaults unless there is a specific problem.
