@@ -10,7 +10,9 @@
 
 [Automate EPG data updates](#epg-guide)
 
-[Test Link](test-2#test-heading)
+[Test Link to Test 2](test-2#test-heading)
+
+[[Test Link to Test | #epg-guide]]
 
 ###EPG Guide
 
