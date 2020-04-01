@@ -160,17 +160,3 @@ Select the Source of the EPG Guide information and the Map strategy ...
 The best Map strategy will depend on the content of the EPG Guide information.  You can try both.
 
 NextPVR will Auto Map as many channels as it can.  You might need to change some channels after the Auto Map.
-
-
-### Where to from here?
-
-The usual steps for setup would be to head to the Settings -> Devices page to setup your channels. You'd also typically head to the Settings -> General page, to ensure your recording directory etc are set to an appropriate location.
-
-Below is a picture of the Settings -> Devices page. The devices you see here will vary depending on the devices you have available on your machine, or local network (in the case of network tuners). You can click on a device to setup/scan for channels on that device. The exact settings you'll see will vary depending on the type of device.
-
-![Devices Page](images/devices.png)
-
-Below is a picture of the Settings -> General page. Key settings here are the 'Recording Directory' and 'Live TV Buffer Directory'. These should both be set to a directory that exists.
-
-![General Page](images/general.png)
-

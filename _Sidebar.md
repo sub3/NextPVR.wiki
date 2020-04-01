@@ -12,8 +12,12 @@
 * [Setup](Setup-Main)
   * [Tuner devices](setup-main##setup-tuner-device)
   * [EPG Guide](setup-main#epg-guide-information)
-
 * [Additional Setup](additional-setup)
+  * [Automate EPG ](additional-setup#epg-guide)
+  * [Channels](additional-setup#edit-channels)
+  * [Live TV and Recording](additional-setup#live-tv-and-recording-defaults)
+  * [Devices](additional-setup#device-settings)
+  * [Transcoder](additional-setup#transcoder-settings)
 * [Reset Password](Reset-Password)
 
 ### Using NextPVR
