@@ -17,7 +17,7 @@
   * [Channels](additional-setup#edit-channels)
   * [Live TV and Recording](additional-setup#live-tv-and-recording-defaults)
   * [Devices](additional-setup#device-settings)
-  * [Transcoder](additional-setup#transcoder-settings)
+  * [Transcode](additional-setup#transcode-settings)
 * [Reset Password](Reset-Password)
 
 ### Using NextPVR

@@ -16,7 +16,7 @@ This page contains ...
 
 [Device Settings](#device-settings)
 
-[Transcoder Settings](#transcoder-settings)
+[Transcode Settings](#transcode-settings)
 
 ### EPG Guide
 
