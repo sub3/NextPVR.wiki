@@ -15,4 +15,4 @@ config.xml ... stores settings.
 npvr.db3 ... SQLite database file that stores device, EPG and recording information.  
 
 * Programs  
-TBA
+TBA  
