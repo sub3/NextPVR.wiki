@@ -14,6 +14,8 @@ This page contains ...
 
 [Live TV and Recording default values](#live-tv-and-recording-defaults)
 
+[Device Settings]#device-settings)
+
 [Transcoder Settings](#transcoder-settings)
 
 ### EPG Guide
@@ -91,6 +93,26 @@ The filename settings for files containing recordings ...
 * Look for alternate airings ... NextPVR will **record a later broadcast** of a show if the first recording attempt was not successful.  For example, NextPVR can be told to record the show Lost at 9pm every Thursday.  One of these recording might fail because no tuner device was available.  NextPVR will find and record another broadcast of Lost that has, for example, the same series and episode number.
 
 * Export and Import Recordings ... NextPVR creates files that contain **lists of scheduled, pending and finished recordings** automatically.  Clicking the Export Recordings buttons forces NextPVR to a zip file containing create a copy of the recording lists.  The content of the lists can be imported into NextPVR by clicking Import Recordings.  You might want to export and import lists of recordings if, for example, you move NextPVR to a new computer.
+
+### Device Settings
+
+The priority of tuner devices can be changed ...
+
+![Device Priority](images/device-priority.png)
+
+Clicking the arrows will move the tuner up or down in the list.  NextPVR will search for an available tuner device from the ...
+
+* Top of the list downwards to use for recording.
+
+* Bottom of the list upwards to use for Live TV.
+
+Other device options are available by pressing and holding the CTRL key ...
+
+![Device with CTRL Key](images/device-ctrl.png)
+
+* **Delete** ... Tuner device can be deleted if, for example, the hardware has been removed from the computer.
+
+* **Disable** ... Tuner device can be disabled to allow, for example, NextPVR V4 and V% to be installed on the same computer using different tuner devices.
 
 ### Transcode Settings
 
