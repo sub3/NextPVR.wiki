@@ -4,7 +4,7 @@ NextPVR Server uses folders that include ...
 
 * Windows  
 C:\Users\Public\NPVR-data ... data files.  
-*Linux  
+* Linux  
 var/opt/nextpvr ... data files on Linux when NextPVR Server installed with deb installer.
 * Others ... TBA
 
