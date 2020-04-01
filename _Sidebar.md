@@ -8,6 +8,7 @@
 * [Mac](Install-Mac)
 * [Docker](Install-Docker)
 * [Updates & Upgrades](updates-upgrades)
+* [Components](components)
 
 ### Setting Up NextPVR
 * [Setup](Setup-Main)
