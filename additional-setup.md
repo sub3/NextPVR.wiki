@@ -86,6 +86,8 @@ NextPVR Server will store, for example, a maximum of 20 minutes of Live TV when 
 
 The values that can be set at Settings -> General include ...
 
+* Channel Group ... Specifies that the **TV Guide** will list on the shows for **channels in this group**.
+
 * Recording Directory ... The folder that will **store TV recordings files**.
 
 * Pre-Padding and Post Padding ... NextPVR Server will **begin and end recording** before and after the show's scheduled time using the number of minutes set at Pre-Padding and Post-Padding.  Changes to default padding will only apply to recordings that are added after the change to default padding.  
