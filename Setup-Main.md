@@ -7,6 +7,8 @@ The steps to setup the NextPVR Server service ...
 1. Setup TV tuner devices and IPTV sources.
 2. Setup EPG Guide source.
 
+NextPVR Server will use default values for all settings not described on this page.
+
 Click to open the Settings page ...
 
 ![Settings Page](images/first-settings.png)
@@ -160,3 +162,17 @@ Select the Source of the EPG Guide information and the Map strategy ...
 The best Map strategy will depend on the content of the EPG Guide information.  You can try both.
 
 NextPVR will Auto Map as many channels as it can.  You might need to change some channels after the Auto Map.
+
+### Next Steps
+
+You can use NextPVR Server with default values for other settings after setting the values described on this page.
+
+Live TV and recordings can be viewed and scheduled using player software described at ... 
+
+[Web App](#using-web-application)
+
+[Other Players](#other-clients)
+
+Additional settings are described at ...
+
+[Additional Settings](#additional-setup)

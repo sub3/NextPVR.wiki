@@ -88,7 +88,7 @@ The values that can be set at Settings -> General include ...
 
 * Recording Directory ... The folder that will **store TV recordings files**.
 
-* Pre-Padding and Post Padding ... NextPVR Server will **begin and end recording** before and after the show's scheduled time using the number of minutes set at Pre-Padding and Post-Padding.
+* Pre-Padding and Post Padding ... NextPVR Server will **begin and end recording** before and after the show's scheduled time using the number of minutes set at Pre-Padding and Post-Padding.  Changes to default padding will only apply to recordings that are added after the change to default padding.  
 
 The filename settings for files containing recordings ...
 

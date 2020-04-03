@@ -21,6 +21,8 @@
   * [Devices](additional-setup#device-settings)
   * [Transcode](additional-setup#transcode-settings)
   * [Password & PIN](additional-setup#access-settings)
+* [Advanced Setup](advanced-setup)
+  * [config.xml](advanced-setup#config.xml)
 * [Reset Password](Reset-Password)
 
 ### Using NextPVR
