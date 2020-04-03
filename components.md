@@ -12,7 +12,8 @@ NextPVR Server uses files that include ...
 
 * Data Folder  
 config.xml ... stores settings.  
-npvr.db3 ... SQLite database file that stores device, EPG and recording information.  
+npvr.db3 ... SQLite database that stores device, EPG and recording information.  
 
 * Programs  
-TBA  
+
+Under Construction  
