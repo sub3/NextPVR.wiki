@@ -8,7 +8,7 @@ The NextPVR Player for NextPVR V5 is a version of the NextPVR V4 player.  This v
 
 NextPVR Player settings are described at ... [Settings](player-settings)
 
-NextPVR Player usage is described at ... [NextPVR V4](www.nextpvr.com/nwiki/pmwiki.php?n=Manual.Manual)
+NextPVR Player usage is described at ... [NextPVR V4](http://www.nextpvr.com/nwiki/pmwiki.php?n=Manual.Manual)
 
 ### Web App
 
