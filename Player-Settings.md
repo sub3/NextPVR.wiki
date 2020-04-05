@@ -2,7 +2,7 @@
 
 The NextPVR Player is only available for Windows and only runs on the same machine as the NextPVR Service.
 
-The NextPVR Player is nextpvr.exe in the Program Files\NextPVR\Client folder.
+The NextPVR Player is ... nextpvr.exe ... in the Program Files\NextPVR\Client folder.
 
 NextPVR Player settings are accessed by right clicking anywhere in the NextPVR Player window ...
 
@@ -16,7 +16,7 @@ The settings for the NextPVR Player include ...
 
 [User Interface](#user-interface)
 
-[Picture and Video Folders]#picture-and-video-folders)
+[Picture and Video Folders](#picture-and-video-folders)
 
 ### NextPVR Server
 
