@@ -32,9 +32,7 @@ Click General in the menu on the left ...
 
 ![Player General](images/player-general.png)
 
-Some of the settings on this screen have no effect.  The settings that you can use include ...
-
-**Start in fullscreen mode** ... NextPVR can be switched between fullscreen and windowed using Alt + Enter or using an option in the right click menu.
+The settings are described at ... [Settings General](http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.General)
 
 ### Picture and Video Folders
 
@@ -44,6 +42,5 @@ Click Media Folders in the menu on the left ...
 
 NextPVR player includes a music player, a video player and a picture viewer.
 
-You can view and play files in the folders listed on the Media Folders settings page.
-
+The settings are described at ... [Media Folders](http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.MediaFolders)
  
