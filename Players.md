@@ -4,7 +4,7 @@ You can view Live TV and recordings with player software that connects to NextPV
 
 ### NextPVR Player
 
-The NextPVR Player for NextPVR V5 is a version of the NextPVR V4 player.  This version of the NextPVR Player is only available for Windows and only on the same machine as the NextPVR Server.  The recording archive function is not working in NextPVR V5.
+The NextPVR Player for NextPVR V5 is a version of the NextPVR V4 player.  The V5 version of the NextPVR Player is only available for Windows and only on the same machine as the NextPVR Server.  
 
 NextPVR Player settings are described at ... [Settings](player-settings)
 

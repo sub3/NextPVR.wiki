@@ -90,7 +90,9 @@ The values that can be set at Settings -> General include ...
 
 * Recording Directory ... The folder that will **store TV recordings files**.
 
-* Pre-Padding and Post Padding ... NextPVR Server will **begin and end recording** before and after the show's scheduled time using the number of minutes set at Pre-Padding and Post-Padding.  Changes to default padding will only apply to recordings that are added after the change to default padding.  
+* Pre-Padding and Post Padding ... NextPVR Server will **begin and end recording** before and after the show's scheduled time using the number of minutes set at Pre-Padding and Post-Padding.  Changes to default padding will only apply to recordings that are added after the change to default padding.
+
+* Highlight 'new' shows ... The **TV Guide will show a "New" indicator**.  Some EPG sources, including Schedules Direct, include values to indicate whether a show is 'new' and is being broadcast for the first time or a show is a repeat.  NextPVR Server regards **all shows as 'new'** shows unless the EPG information for that show indicates that the show is a repeat.  
 
 The filename settings for files containing recordings ...
 
