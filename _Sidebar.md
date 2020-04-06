@@ -26,8 +26,10 @@
 * [Reset Password](Reset-Password)
 
 ### Using NextPVR
-* [Web App](Using-Web-Application)
-* [Other Clients](Other-Clients)
+* Summary
+  * [Web App](Using-Web-Application)
+  * [Other Clients](Other-Clients)
+* [Web App Detail](web-app)
 
 ### Advanced Users
 * [Custom Scripts](Scripts)
