@@ -38,9 +38,9 @@ Click Recordings in the navigation menu to view lists of recordings ...
 
 The display options ...
 
-All Recordings ... displays thumbnails for show titles.  Clciking on a show title will list all recordings with that title.
+All Recordings ... displays thumbnails for show titles.  Clicking on a show title will list all recordings with that title including recordings that are in progress and pending recordings that 
 
-All Recordings (List) ... lists all recordings in the order that they were recorded with the most recent at the top of the list.
+All Recordings (List) ... lists all recordings in alphabetical order.  The list will include recordings that are in progress.
 
 Recent Recordings ... lists shows recorded during the last 7 days with the most recent at the top of the list including shows currently being recorded.
 
@@ -48,11 +48,73 @@ Failed Recordings ... lists shows that were scheduled to record but did not beca
 
 ### TV Guide and Schedule Recordings
 
-Under Construction
+You can click TV Guide in the navigation menu ...
+
+![TV Guide](images](tv-guide.png)
+
+Sows in the Guide are highlighted ...
+
+Green ... Show has completed recording.
+Bright red ... Recording is in progress.
+Red ... Show will be recorded.
+
+You can click on a show ...
+
+![Show Options](images/show-options.png)
+
+The options are ...
+
+Record Once ... This single episode of the show will be recorded.
+
+Record Series ... All episodes of the show on this channel will be recorded.  NextPVR Server will record a single broadcast of each episode if ... Avoid duplicate recordings ... is ticked at ... [Settings -> General](#additional-setup#live-tv-and-recording-defaults).
+
+Advanced ...
+
+![Show Options Advanced](images/show-options-advanced.png)
+
+The options for **Recording Type** ...
+
+Record Once ... Record this single episode.
+
+Record Season (NEW Episodes) ... Record all episodes on this channel marked as "new" in EPG information or in the TV Guide.  NextPVR Server marks episodes as "new" if there is no indicator in the EPG information.
+
+Record Season (All Episodes) ... Record all episodes on this channel.  
+
+Record Season (Daily, this timeslot) ... Record all episodes daily on this channel that start in the one hour windows before and after the start time for this episode.  
+
+Record Season (Weekly, this timeslot) ... Record all episodes on this day each week on this channel that start in the one hour windows before and after the start time for this episode.
+
+Record Season (Monday - Friday, this timeslot) ... Record all episodes on weekdays on this channel that start in the one hour windows before and after the start time for this episode.  
+
+Record Season (Weekends, this timeslot) ... Record all episodes on weekend days on this channel that start in the one hour windows before and after the start time for this episode.  
+
+Record Season (All Episodes, All Channels) ... Record all episodes on all channels on any day at any times.
+
+NextPVR Server will record a single broadcast of each episode if ... Avoid duplicate recordings ... is ticked at ... [Settings -> General](#additional-setup#live-tv-and-recording-defaults) and information is available in the EPG information to identify individual episodes.
+
+NextPVR Server is able to record shows on more than one channel using a single tuner device when the channels are broadcasting on the same frequency.
+
+NextPVR Server will attempt to record a later version of the same episode if ... 
+
+* A tuner device is not available at the time of the original scheduled recording.
+
+* An attempted recording fails because, for example, the NextPVR Server machine was shutdown at the scheduled recording time.
 
 ### Live TV
 
-Under Construction
+You can watch Live TV by clicking in the navigation menu on ...
+
+* Channels and then clicking on a channel.
+
+* TV Guide and then click on a show that is broadcasting now and then click on ... Watch Now.
+
+An attempt to watch Live TV will fail if no tuner device is available.
+
+You can use the on screen controls to pause Live TV.  NextPVR Server will buffer Live TV for the period set at ... [Settings -> General](additional-setup#live-tv-and-recording-defaults).
+
+Hovering the mouse pointer on the right side of the Live TV video will display a list of channels ...
+
+![Live TV Channels](images/live-tv-channels.png)
 
 ### Search
 
