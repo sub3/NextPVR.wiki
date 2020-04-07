@@ -120,4 +120,12 @@ Click or tap to switch channels.
 
 ### Search
 
-Under Construction
+Click **Search** in the navigation menu to search the TV Guide ...
+
+![Web App Search](images/web-app-search.png)
+
+A search for a word or phrase in the title of a show ...
+
+![Web App Search](images/web-app-search.png)
+
+Type a word or phrase into the left field and, optionally, select a show genre in the right field.
