@@ -56,7 +56,7 @@ The settings are described at ... [Media Folders](http://www.nextpvr.com/nwiki/p
  
 ### Decoders
 
-NextPVR Player is not supplied with video and audio decoder software.  You might need to download and install decoders as described at ... (http://www.nextpvr.com/decoders.html)
+NextPVR Player is not supplied with video and audio decoder software.  You might need to download and install decoders as described at ... [Decoder Options](http://www.nextpvr.com/decoders.html)
 
 Click Decoders in the menu on the left ...
 
