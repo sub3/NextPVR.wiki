@@ -1,8 +1,14 @@
-### Player Settings
+### NextPVR Player 
 
 The NextPVR Player is only available for Windows and only runs on the same machine as the NextPVR Service.
 
 The NextPVR Player is ... nextpvr.exe ... in the Program Files\NextPVR\Client folder.
+
+### NextPVR Player Usage
+
+NextPVR Player usage is described at ... [NextPVR](http://www.nextpvr.com/nwiki/pmwiki.php?n=Manual.Manual)
+
+### Player Settings
 
 NextPVR Player settings are accessed by right clicking anywhere in the NextPVR Player window ...
 
@@ -22,13 +28,13 @@ You **must specify the decoders** that NextPVR Player will use ...
 
 [Decoders](#decoders)
 
-### NextPVR Server
+### NextPVR Server Settings
 
 The Settings -> About screen ...
 
 ![Player About](images/player-about.png)
 
-You can access the NextPVR Service settings and logs from the Settings -> About page.
+You can access the NextPVR Server settings and logs from the Settings -> About page.
 
 ### User Interface
 
@@ -56,5 +62,5 @@ Click Decoders in the menu on the left ...
 
 ![Decoders](images/decoders.png)
 
-The settings are described at ... (http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.Decoders)
+The settings are described at ... [Decoders](http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.Decoders)
 

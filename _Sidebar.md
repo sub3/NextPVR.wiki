@@ -31,6 +31,7 @@
 * [Other Clients](Other-Clients)
 #### Detail
 * [Web App](web-app)
+* [Player](player-settings)
 
 ### Advanced Users
 * [Custom Scripts](Scripts)
