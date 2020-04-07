@@ -8,11 +8,13 @@ Please make **only one post** for a problem.
 
 Please **describe the symptoms** of the problem.
 
-Please describe the **steps to recreate**  the problem, if possible.
+Please describe the **steps to recreate** the problem, if possible.
 
 Please **attach NextPVR logs** to your thread.  Go to Settings --> About and click Logs Files to create a zip file containing the logs.
 
-Please **tell us the time** that you saw the symtoms of the problem so that we know where to look in the logs.
+Please *attach Kodi debug logs**, or include a link in your post, if you are using Kodi.  Kodi debug logs are described at ... [Kodi Debug Logs](https://kodi.wiki/view/Log_file/Advanced)
+
+Please **tell us the time** that you saw the symptoms of the problem so that we know where to look in the logs.
 
 **Notes**
 

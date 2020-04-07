@@ -18,6 +18,10 @@ The settings for the NextPVR Player include ...
 
 [Picture and Video Folders](#picture-and-video-folders)
 
+You **must specify the decoders** that NextPVR Player will use ...
+
+[Decoders](#decoders)
+
 ### NextPVR Server
 
 The Settings -> About screen ...
@@ -44,3 +48,13 @@ NextPVR player includes a music player, a video player and a picture viewer.
 
 The settings are described at ... [Media Folders](http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.MediaFolders)
  
+### Decoders
+
+NextPVR Player is not supplied with video and audio decoder software.  You might need to download and install decoders as described at ... (http://www.nextpvr.com/decoders.html)
+
+Click Decoders in the menu on the left ...
+
+![Decoders](images/decoders.png)
+
+The settings are described at ... (http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.Decoders)
+
