@@ -32,9 +32,9 @@ You can enter more than one time ...
 
 ![Multiple EPG Times](images/auto-epg-update.png)
 
-The time must be entered in the format shown ... hh:mm:ss ... and with the values separated by a comma.  NextPVR Server will update the EPG at each of the times listed.
+The time **must be in the format** shown ... hh:mm:ss ... and with the values separated by a comma.  NextPVR Server will update the EPG at each of the times listed.
 
-You can run a program before the EPG update time.  This program could, for example, create an XMLTV file.
+NextPVR Server can run a program before the EPG update time.  This program could, for example, create an XMLTV file.
  
 Create a command or script file containing the commands needed to run the program.
 
