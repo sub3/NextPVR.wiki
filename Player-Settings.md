@@ -8,6 +8,8 @@ The NextPVR Player is ... nextpvr.exe ... in the Program Files\NextPVR\Client fo
 
 NextPVR Player usage is described at ... [NextPVR](http://www.nextpvr.com/nwiki/pmwiki.php?n=Manual.Manual)
 
+NextPVR Player is a stopgap app derived from the player in NextPVR V4.  The NextPVR V4 pages linked to from this page describe an app that has a slightly different appearance. 
+
 ### Player Settings
 
 NextPVR Player settings are accessed by right clicking anywhere in the NextPVR Player window ...
