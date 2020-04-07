@@ -124,6 +124,4 @@ Click **Search** in the navigation menu to search the TV Guide ...
 
 ![Web App Search](images/web-app-search.png)
 
-To search for a word or phrase in the title of a show ...
-
 Type into the left field to search for a word or phrase in the title of a show and, optionally, select a show genre in the right field.
