@@ -18,7 +18,7 @@ Please **tell us the time** that you saw the symptoms of the problem so that we 
 
 **Notes**
 
-The forum software requires you to click on both Browse and on Add Attachment to attach to a post.
+The forum software requires you to click on both Browse and Add Attachment to attach to a post.
 
 Please **attach logs** ... it really is helpful.
 
