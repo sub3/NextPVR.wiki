@@ -17,7 +17,8 @@ config.xml ... stores settings.<br>
 npvr.db3 ... SQLite database that stores device, EPG and recording information.<br>  
 ##### Logs folder
 nrecord.log ... most recent log from NextPVR Server
-nrecord.log.1 ... immediately preceding log from NextPVR Server
+*.1, *.2, *.3 ... preceding logs from NextPVR Server
+
 
 
 * Programs  
