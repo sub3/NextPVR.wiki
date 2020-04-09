@@ -10,9 +10,9 @@ config.xml can be edited with a text editor such as notepad on Windows.  Take ca
 
 Editing config.xml is not recommended.  You are advised to use the NextPVR Server settings webapp ... [Setup](setup-main).
 
-config.xml is a historical record of all of the settings that have been used in previous versions of NextPVR.  Many of the settings in config.xml are not in use.
+config.xml is a historical record of all of the settings that have been used in previous versions of NextPVR.  Some settings in config.xml are not in use.
 
-Changes to some settings are only effective after NextPVR Server is restarted. It is recommended that NextPVR Server should be restarted by re-booting the computer. 
+Changes to some settings are only effective after NextPVR Server is restarted. NextPVR Server can be restarted by re-booting the computer. 
 
 The settings in config.xml that are in use for NextPVR Server include ...
 
