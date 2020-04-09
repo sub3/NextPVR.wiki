@@ -2,13 +2,13 @@
 
 A tray app is installed with NextPVR Server on Windows ...
 
-!Tray App](images/tray-app.png)
+![Tray App](images/tray-app.png)
 
 The tray app colour indicates the status of NextPVR Server ...
 
-Green ... Active and idle.
-Red ... Recording or delivering Live TV.
-Grey ... Not running.
+**Green** ... Active and idle.<br>
+**Red** ... Recording or delivering Live TV.<br>
+**Grey** ... Not running.
 
 Reboot the device to restart NextPVR Server if necessary.
 
