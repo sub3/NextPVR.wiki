@@ -16,7 +16,7 @@ npvr.db3 ... SQLite database that stores device, EPG and recording information.<
 ##### Logs folder
 nrecord.log ... most recent log from NextPVR Server.<br>
 \*.1, *.2, *.3 ... preceding logs from NextPVR Server.<br>
-device-*.log ... logs from processes that connect to tuner devices
+device-\*.log ... logs from processes that connect to tuner devices
 
 #### Programs
 NextPVRService.exe ... Windows NextPVR Server background task.<br>
