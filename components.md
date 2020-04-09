@@ -1,7 +1,6 @@
 ### Components
 
-NextPVR Server uses folders that include ...
-
+#### Folders
 ##### Windows  
 C:\Users\Public\NPVR-data ... data files.<br>
 C:\Users\Public\NPVR-data\logs .... log files
@@ -10,8 +9,7 @@ var/opt/nextpvr ... data files.<br>
 var/opt/nextpvr/logs ... log files  
 ##### Others ... TBA
 
-NextPVR Server uses files that include ...
-
+#### Files
 ##### Data Folder  
 config.xml ... stores settings.<br>
 npvr.db3 ... SQLite database that stores device, EPG and recording information.<br>  
@@ -21,6 +19,5 @@ nrecord.log ... most recent log from NextPVR Server.<br>
 
 
 
-* Programs  
-
+####Programs
 Under Construction  
