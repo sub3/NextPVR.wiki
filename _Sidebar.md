@@ -32,6 +32,7 @@
 #### Detail
 * [Web App](web-app)
 * [Player](player-settings)
+* [Windows Tray App](windows-tray-app)
 
 ### Advanced Users
 * [Custom Scripts](Scripts)
