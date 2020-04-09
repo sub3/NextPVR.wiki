@@ -19,10 +19,11 @@ nrecord.log ... most recent log from NextPVR Server.<br>
 device-\*.log ... logs from processes that connect to tuner devices
 
 #### Programs
-NextPVRService.exe ... Windows NextPVR Server background task.<br>
-NextPVRServer.exe ... Windows NextPVR Server task that runs in a command prompt.<br>
-DeviceHostWindows.exe ... Windows background process that connects to tuner devices.<br>
+##### Windows
+NextPVRService.exe ... NextPVR Server background task.<br>
+NextPVRServer.exe ... NextPVR Server task that runs in a command prompt.<br>
+DeviceHostWindows.exe ... background process that connects to tuner devices.<br>
 NextPVRUninstall.exe ... Uninstaller that is invoked by Windows Remove Programs.<br>
-NPVRTray.exe ... Tray task in Windows to, for example, display NextPVR status.<br>
+NPVRTray.exe ... Tray task to, for example, display NextPVR status.<br>
 NScriptHelper.dll ... library of utility functions for use in command and script files.
 
