@@ -118,7 +118,7 @@ Click the ... **+** ...
 
 ![Scheduler Recording Type](images/scheduler-recording-type.png)
 
-And select **Keyword** from the **Recording Type** drop down list.
+For **Keyword Scheduling** ... Select **Keyword** from the **Recording Type** drop down list.
 
 Select a **Keyword Type** ...
 
@@ -133,6 +133,21 @@ Examples include ...
 | Title                     | Lost    |
 | Title or Description      | scary   |
 | Cast or Crew              | aniston |
+
+For **Advanced Scheduling** ... Select **Advanced** from the **Recording Type** drop down list ...
+
+![Advanced Scheduler](images/advanced-scheduler.png)
+
+And type a SQL **where* clause into the **Advanced** field.
+
+Examples ...
+
+Record all shows with 'news' in the title.
+> title LIKE '%news%'
+
+Record all shows with 'news' in the title which fall within a set time period 
+> title LIKE '%news%' AND time(start_time,'localtime') >= time('17:00:00') AND time(start_time,'localtime') <= time('20:00:00')
+
 
 ### Live TV
 
