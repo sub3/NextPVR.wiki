@@ -14,6 +14,8 @@ The NextPVR Web App can be used to ...
 
 [View the TV Guide and Schedule Recordings](#tv-guide-and-schedule-recordings)
 
+[Advanced Recording Scheduler](#advanced-recording-scheduler)
+
 [Live TV](#live-tv)
 
 [Search the TV Guide](#search)
@@ -48,7 +50,7 @@ The display options ...
 
 ### TV Guide and Schedule Recordings
 
-You can click **TV Guide** in the navigation menu ...
+Click **TV Guide** in the navigation menu ...
 
 ![TV Guide](images/tv-guide.png)
 
@@ -58,7 +60,7 @@ Green ... Show has completed recording.<br>
 Bright red ... Recording is in progress.<br>
 Red ... Show will be recorded.
 
-You can click on a show ...
+Click on a show ...
 
 ![Show Options](images/show-options.png)
 
@@ -99,6 +101,38 @@ NextPVR Server will attempt to record a later version of the same episode if ...
 * A tuner device is not available at the time of the original scheduled recording.
 
 * An attempted recording fails because, for example, the NextPVR Server machine was shutdown at the scheduled recording time.
+
+### Advanced Recording Scheduler
+
+NextPVR Server can create a schedule of recordings using ...
+
+Keyword ... Word or phrase.
+
+Advanced ... SQL to select shows using on values in the TV Guide database.
+
+Click **Scheduler** in the navigation menu ...
+
+![Select Scheduler](images/select-scheduler.png)
+
+Click the ... **+** ...
+
+![Scheduler Recording Type](images/scheduler-recording-type.png)
+
+And select **Keyword** from the **Recording Type** drop down list.
+
+Select a **Keyword Type** ...
+
+![Keyword Type](images/keyword-type.png)
+
+Type a value in the **Keyword** field.
+
+Examples include ...
+
+| Keyword Type              | Example |
+| ------------------------- | ------- |
+| Title                     | Lost    |
+| Title or Description      | scary   |
+| Cast or Crew              | aniston |
 
 ### Live TV
 
