@@ -1,11 +1,14 @@
+### NextPVR Server Setup
+
 After installing NextPVR, you can access it viewing http://localhost:8866/index.html. Initially you'll be presented with the login page. The default login is 'admin/password'.
 
 ![Login Page](images/login.png)
 
 The steps to setup the NextPVR Server service ...
 
-1. Setup TV tuner devices and IPTV sources.
-2. Setup EPG Guide source.
+1. [Setup TV tuner device](#setup-tuner-device)
+
+2. [Setup EPG Guide](#epg-guide-information)
 
 NextPVR Server will use default values for all settings not described on this page.
 
@@ -13,21 +16,7 @@ Click to open the Settings page ...
 
 ![Settings Page](images/first-settings.png)
 
-[Setup TV tuner device](#setup-tuner-device)
-
-[Setup EPG Guide](#epg-guide-information)
-
 ### Setup Tuner Device
-
-NextPVR Server works with ...
-
-[Digital tuners](#digital-tuner) that receive a digital broadcast over the air or from cable or satellite.
-
-[Analog tuners](#analog-tuner) that receive a signal from a set-top box or from an aerial.
-
-[IPTV](#iptv) that receives broadcasts from the Internet.
-
-### Digital Tuner 
 
 Click to open the Devices page ...
 
@@ -36,6 +25,16 @@ Click to open the Devices page ...
 NextPVR will automatically find tuner devices ...
 
 ![device-list](images/device-list.png)
+
+NextPVR Server works with ...
+
+* [Digital tuners](#digital-tuner) that receive a digital broadcast over the air or from cable or satellite.
+
+* [IPTV](#iptv) that receives broadcasts from the Internet.
+
+* [Network tuners](#network-tuner) that connect to the NextPVR Server using the local network.
+
+### Digital Tuner 
 
 Click on a tuner device to setup the device ...
 
@@ -57,11 +56,21 @@ NextPVR Server will offer to update the EPG using a default source.  The EPG Gui
 
 [Setup EPG Guide](#epg-guide-information)
 
-### Analog tuner
-
-Under Construction
-
 ### IPTV
+
+Click on **IPTV Device** in the *Devices** list ...
+
+![IPTV Device](images/iptv-device.png)
+
+Enter a value in **Max-Connections** if your IPTV Provider restricts the number of simultaneous streams or channels that you can receive.
+
+Click **Import Channels** ...
+
+![IPTV Import](images/iptv-import.png)
+
+Blah
+
+### Network tuner
 
 Under Construction
 
