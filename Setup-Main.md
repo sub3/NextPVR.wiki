@@ -58,7 +58,7 @@ NextPVR Server will offer to update the EPG using a default source.  The EPG Gui
 
 ### IPTV
 
-Click on **IPTV Device** in the *Devices** list ...
+Click on **IPTV Device** in the **Devices** list ...
 
 ![IPTV Device](images/iptv-device.png)
 
@@ -68,7 +68,13 @@ Click **Import Channels** ...
 
 ![IPTV Import](images/iptv-import.png)
 
-Blah
+Enter the URL (that is , the web address) of the M3U file.
+
+You can also enter the URL for a XMLTV file that contains EPG data.  The URL might end with, for example,**.gz** if the file is compressed.
+
+Click **Import** to show the list of available channels.  Click **Save** to save the list of channels.
+
+You can add or edit the EPG Source for IPTV channels ... [EPG](#epg-guide-information)
 
 ### Network tuner
 
