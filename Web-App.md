@@ -106,9 +106,9 @@ NextPVR Server will attempt to record a later version of the same episode if ...
 
 NextPVR Server can create a schedule of recordings using ...
 
-Keyword ... Word or phrase.
+* **Keyword** ... Word or phrase.
 
-Advanced ... SQL to select shows using on values in the TV Guide database.
+* **Advanced** ... SQL to select shows using on values in the TV Guide database.
 
 Click **Scheduler** in the navigation menu ...
 
@@ -138,7 +138,7 @@ For **Advanced Scheduling** ... Select **Advanced** from the **Recording Type** 
 
 ![Advanced Scheduler](images/advanced-scheduler.png)
 
-And type a SQL **where* clause into the **Advanced** field.
+And type a SQL **where** clause into the **Advanced** field.
 
 Examples ...
 
