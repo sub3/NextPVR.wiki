@@ -31,6 +31,11 @@
 * [Other Clients](Other-Clients)
 #### Detail
 * [Web App](web-app)
+  * [Watch Recordings](#watch-recordings)
+  * [View the TV Guide and Schedule Recordings](#tv-guide-and-schedule-recordings)
+  * [Advanced Recording Scheduler](#advanced-recording-scheduler)
+  * [Live TV](#live-tv)
+  * [Search the TV Guide](#search)
 * [Player](player-settings)
 * [Windows Tray App](windows-tray-app)
 
