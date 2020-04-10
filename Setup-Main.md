@@ -68,9 +68,9 @@ Click **Import Channels** ...
 
 ![IPTV Import](images/iptv-import.png)
 
-Enter the URL (that is , the web address) of the M3U file.
+Enter the URL (the web address) of a M3U file.
 
-You can also enter the URL for a XMLTV file that contains EPG data.  The URL might end with, for example,**.gz** if the file is compressed.
+You can also enter the URL for a **XMLTV** file that contains EPG data.  The URL might end with, for example, **.gz** if the file is compressed.
 
 Click **Import** to show the list of available channels.  Click **Save** to save the list of channels.
 
