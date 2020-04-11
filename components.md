@@ -27,20 +27,20 @@ NextPVRUninstall.exe ... Uninstaller that is invoked by Windows Remove Programs.
 NPVRTray.exe ... Tray task to, for example, display NextPVR status.<br>
 NScriptHelper.dll ... library of utility functions for use in command and script files.
 
-### Processing
+#### Processing
 
-NextPVR Server starts when the computer starts and runs continuously in the background.  NextPVR Server runs as a Windows Service or as a Dotnet process on Linux if installed with deb.
+NextPVR Server starts when the computer **starts and runs continuously** in the background.  NextPVR Server runs as a Windows Service or as a Dotnet process on Linux if installed with deb.
 
-NextPVR Server is the process that...
+NextPVR Server ...
 
-* Communicates with tuner and IPTV devices.  Recording and Live TV use NextPVR Server.
+* **Communicates with tuner and IPTV** devices.  Recording and Live TV use NextPVR Server.
 
-* Performs manual and automatic EPG updates to the TV Guide.
+* Performs manual and automatic **EPG updates** to the TV Guide.
 
-* Runs command or script files triggered by events that include recording starts and ends ... [Scripts](scripts).
+* **Runs command or script files** triggered by events that include recording starts and ends ... [Scripts](scripts).
 
-* Schedules recordings at the end of each TV Guide update process.
+* **Schedules recordings** at the end of each TV Guide update process.
 
-* Transcodes video from recordings and Live TV to create a video stream that can play in web browser software.
+* **Transcodes video** from recordings and Live TV to create a video stream that can play in web browser software.
 
  
