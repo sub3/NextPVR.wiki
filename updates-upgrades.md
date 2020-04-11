@@ -4,6 +4,8 @@
 
 The installer will install NextPVR Server V5 in a folder named NextPVR in Program Files or Program Files(x86).  The NextPVR V5 data folder is NPVR-data.  The NextPVR Server folders are separate from the NextPVR V4 folders.  NextPVR Server V5 can be installed on a machine running NextPVR V4 without affecting the operation of NextPVR V4.
 
+You will need to change the port used by V5 to avoid a conflict with V4 ... [Advanced Setup](advanced-setup)
+
 Early beta versions of NextPVR Server V5 were installed by unzipping files into a folder.  It is recommended that the beta version folder should be deleted before using the NextPVR Server installer.  The version of NextPVR Server that is installed by the installer will use the same data folder, NPVR-data, and configuration files as previous beta versions.  The NPVR-data folder can be deleted before running the installer to begin again with new settings for NextPVR Server.
 
 **Linux** ... Under Construction
