@@ -31,12 +31,12 @@
 * [Other Clients](Other-Clients)
 #### Detail
 * [Web App](web-app)
-  * [Watch ](#watch-recordings)
-  * [TV Guide](#tv-guide-and-schedule-recordings)
-  * [Recordings](#tv-guide-and-schedule-recordings)  
-  * [Advanced](#advanced-recording-scheduler)
-  * [Live TV](#live-tv)
-  * [Search](#search)
+  * [Watch ](web-app#watch-recordings)
+  * [TV Guide](web-app#tv-guide-and-schedule-recordings)
+  * [Recordings](web-app#tv-guide-and-schedule-recordings)  
+  * [Advanced](web-app#advanced-recording-scheduler)
+  * [Live TV](web-app#live-tv)
+  * [Search](web-app#search)
 * [Player](player-settings)
 * [Windows Tray App](windows-tray-app)
 
