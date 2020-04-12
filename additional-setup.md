@@ -12,6 +12,10 @@ This page contains ...
 
 [Create channel groups, change channel numbers and more](#edit-channels)
 
+ * [Group Channels](#channel-groups)
+ * [Merge Channels](#merge-channels)
+ * [Delete Channels}(#delete-channels)
+
 [Live TV and Recording default values](#live-tv-and-recording-defaults)
 
 [Device Settings](#device-settings)
@@ -89,6 +93,12 @@ NextPVR Server can merge **multiple instances of a channel** into a single insta
 NextPVR Server will usually automatically merge channels.
 
 Click ... **Advanced Tools** ... **Auto Merge** ... to merge channels with the same name into a single channel.
+
+#### Delete Channels
+
+Tick the boxes to the left of the channels that you want to delete and then click the bin ...
+
+![Delete Channels](images/delete-channels.png)
 
 ### Live TV and Recording Defaults
 
