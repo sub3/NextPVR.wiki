@@ -132,7 +132,7 @@ You will need a username and password from Schedules Direct.  Visit the Schedule
 
 Click **Add Schedules Direct Lineup** to select your location and lineup ...
 
-![schedules-direct-lineups](images/schedules-direct-lineups.png)
+![Schedules Direct Lineups](images/schedules-direct-lineups.png)
 
 Selected lineups will appear in the list displayed by clicking on Source ... 
 
@@ -140,7 +140,9 @@ Selected lineups will appear in the list displayed by clicking on Source ...
 
 Click the lineup and then click Mapping to select the channel from the Schedules Direct lineup that matches the channel from the tuner device ...
 
-![select lineup channel](images/select-lineup-channel.png)
+![Select Lineup Channel](images/select-lineup-channel.png)
+
+You add and delete Schedules Direct Lineups in ... [Settings - Guide](additional-setup#epg-guide)
 
 ### XMLTV
 

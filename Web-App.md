@@ -40,13 +40,13 @@ Click **Recordings** in the navigation menu to view lists of recordings ...
 
 The display options ...
 
-**All Recordings** ... displays thumbnails for show titles.  Clicking on a show title will list all recordings with that title including recordings that are in progress and pending recordings that will be recorded later.
+* **All Recordings** ... displays thumbnails for show titles.  Clicking on a show title will list all recordings with that title including recordings that are in progress and pending recordings that will be recorded later.
 
-**All Recordings (List)** ... lists all recordings in alphabetical order.  The list will include recordings that are in progress.
+* **All Recordings (List)** ... lists all recordings in alphabetical order.  The list will include recordings that are in progress.
 
-**Recent Recordings** ... lists shows recorded during the last 7 days with the most recent at the top of the list including shows currently being recorded.
+* **Recent Recordings** ... lists shows recorded during the last 7 days with the most recent at the top of the list including shows currently being recorded.
 
-**Failed Recordings** ... lists shows that were scheduled to record but did not because, for example, The NextPVR Server machine was shutdown at the scheduled recording time. 
+* **Failed Recordings** ... lists shows that were scheduled to record but did not because, for example, The NextPVR Server machine was shutdown at the scheduled recording time. 
 
 ### TV Guide and Schedule Recordings
 
@@ -56,9 +56,9 @@ Click **TV Guide** in the navigation menu ...
 
 Shows in the Guide are highlighted ...
 
-Green ... Show has completed recording.<br>
-Bright red ... Recording is in progress.<br>
-Red ... Show will be recorded.
+* Green ... Show has completed recording.<br>
+* Bright red ... Recording is in progress.<br>
+* Red ... Show will be recorded.
 
 Click on a show ...
 
@@ -66,29 +66,29 @@ Click on a show ...
 
 The options are ...
 
-**Record Once** ... This single episode of the show will be recorded.
+* **Record Once** ... This single episode of the show will be recorded.
 
-**Record Series** ... All episodes of the show on this channel will be recorded.  NextPVR Server will record a single broadcast of each episode if ... Avoid duplicate recordings ... is ticked at ... [Settings -> General](additional-setup#live-tv-and-recording-defaults).
+* **Record Series** ... All episodes of the show on this channel will be recorded.  NextPVR Server will record a single broadcast of each episode if ... Avoid duplicate recordings ... is ticked at ... [Settings -> General](additional-setup#live-tv-and-recording-defaults).
 
-**Advanced** ...
+* **Advanced** ...
 
 ![Show Options Advanced](images/show-options-advanced.png)
 
 The options for **Recording Type** ...
 
-**Record Once** ... Record this single episode.
+* **Record Once** ... Record this single episode.
 
-**Record Season (NEW Episodes)** ... Record all episodes on this channel marked as "new" in EPG information or in the TV Guide.  NextPVR Server marks episodes as "new" if there is no indicator in the EPG information.
+* **Record Season (NEW Episodes)** ... Record all episodes on this channel marked as "new" in EPG information or in the TV Guide.  NextPVR Server marks episodes as "new" if there is no indicator in the EPG information.
 
-**Record Season (All Episodes)** ... Record all episodes on this channel.  
+* **Record Season (All Episodes)** ... Record all episodes on this channel.  
 
-**Record Season (Daily, this timeslot)** ... Record all episodes daily on this channel that start in the one hour windows before and after the start time for this episode.  
+* **Record Season (Daily, this timeslot)** ... Record all episodes daily on this channel that start in the one hour windows before and after the start time for this episode.  
 
-**Record Season (Weekly, this timeslot)** ... Record all episodes on this day each week on this channel that start in the one hour windows before and after the start time for this episode.
+* **Record Season (Weekly, this timeslot)** ... Record all episodes on this day each week on this channel that start in the one hour windows before and after the start time for this episode.
 
-**Record Season (Monday - Friday, this timeslot)** ... Record all episodes on weekdays on this channel that start in the one hour windows before and after the start time for this episode.  
+* **Record Season (Monday - Friday, this timeslot)** ... Record all episodes on weekdays on this channel that start in the one hour windows before and after the start time for this episode.  
 
-**Record Season (Weekends, this timeslot)** ... Record all episodes on weekend days on this channel that start in the one hour windows before and after the start time for this episode.  
+* **Record Season (Weekends, this timeslot)** ... Record all episodes on weekend days on this channel that start in the one hour windows before and after the start time for this episode.  
 
 **Record Season (All Episodes, All Channels)** ... Record all episodes on all channels on any day at any time.
 

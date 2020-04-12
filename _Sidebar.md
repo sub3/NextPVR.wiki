@@ -35,7 +35,7 @@
   * [Watch ](web-app#watch-recordings)
   * [TV Guide](web-app#tv-guide-and-schedule-recordings)
   * [Recordings](web-app#tv-guide-and-schedule-recordings)  
-  * [Advanced](web-app#advanced-recording-scheduler)
+  * [Scheduler](web-app#advanced-recording-scheduler)
   * [Live TV](web-app#live-tv)
   * [Search](web-app#search)
 * [Player](player-settings)
