@@ -14,7 +14,7 @@ This page contains ...
 
  * [Group Channels](#channel-groups)
  * [Merge Channels](#merge-channels)
- * [Delete Channels}(#delete-channels)
+ * [Delete Channels](#delete-channels)
 
 [Live TV and Recording default values](#live-tv-and-recording-defaults)
 
