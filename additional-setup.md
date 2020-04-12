@@ -40,19 +40,19 @@ Create a command or script file containing the commands needed to run the progra
 
 The name of the command or script file and its folder location should be ...
 
-Windows ... C:\Users\Public\npvr-data\Scripts\updateepg.bat
+* Windows ... C:\Users\Public\npvr-data\Scripts\updateepg.bat
 
-Linux ... TBA
+* Linux ... TBA
 
 Use full drive letter and folder path names in the command or script file.  For example, on Windows, ... C:\epg\guide.xml ... not ... guide.xml.
 
 A command or script file is not required if EPG Guide information is coming from the over the air broadcast or from Schedules Direct.
 
-A manual EPG Guide update can be started in Settings -> General.
+A **manual EPG Guide update** can be started in Settings -> General.
 
-EPG Guide updates retrieving over the air information can spoil recordings.  Manual and scheduled EPG Guide updates should be done when no recording is active.
+EPG Guide updates retrieving over the air information can spoil recordings.  Manual and scheduled **EPG Guide updates** should be done when **no recording or Live TV** is active.
 
-The values that can be set at Settings -> Guide ...
+The values that can be set at **Settings -> Guide** ...
 
 * **EPG Sources** ... Displays the list of EPG information sources that will be available when setting EPG sources for a channel and for Auto Map.  Entries can be removed from the list by clicking the bin to the right of the source.
 
@@ -66,7 +66,7 @@ The values that can be set at Settings -> Guide ...
 
 TV player software including Kodi and NextPVR Player can display a **TV Guide with a group of channels** instead of all channels.  For example, the group Kids might be a list of channels for children.
 
-Groups can be added in Settings -> Channels  by clicking on Advanced Tools and then Channel Groups ...
+**Groups can be added** in Settings -> Channels  by clicking on Advanced Tools and then Channel Groups ...
 
 ![Channel Groups](images/channel-groups.png)
 
@@ -82,19 +82,19 @@ The list of groups on the right will be displayed or not displayed with each cli
 
 **Live TV can be paused** during viewing.  NextPVR Server will store the Live TV broadcast up to the number of minutes specified in the Live TV buffer.
 
-The size and location of the Live TV buffer are set at Settings -> General ...
+The size and location of the **Live TV buffer** are set at Settings -> General ...
 
 ![Recording Settings](images/recording-settings.png)
 
-* Live TV Buffer Directory ... The folder to store the **Live TV buffer files** can be set at Live TV Buffer Directory.
+* Live TV Buffer Directory ... The folder to store the **Live TV buffer files** can be set at Live TV Buffer Directory.  You should create the folder before changing this setting.
 
 NextPVR Server will store, for example, a maximum of 20 minutes of Live TV when the buffer is set to 20 minutes.  Video player software will display the most recent 20 minutes of the broadcast if Live TV is paused for longer than 20 minutes.
 
 The values that can be set at Settings -> General include ...
 
-* Channel Group ... Specifies that the **TV Guide** will list on the shows for **channels in this group**.
+* Channel Group ... Specifies that the **TV Guide** will list only the shows for **channels in this group**.
 
-* Recording Directory ... The folder that will **store TV recordings files**.
+* Recording Directory ... The default folder that will **store TV recordings files**.  You should create the folder before changing this setting.  You can choose a folder when creating a recording if you have configured [additional recording folders](advanced-setup).
 
 * Pre-Padding and Post Padding ... NextPVR Server will **begin and end recording** before and after the show's scheduled time using the number of minutes set at Pre-Padding and Post-Padding.  Changes to default padding will only apply to recordings that are added after the change to default padding.
 
