@@ -64,6 +64,8 @@ The values that can be set at **Settings -> Guide** ...
 
 ### Edit Channels
 
+#### Channel Groups
+
 TV player software including Kodi and NextPVR Player can display a **TV Guide with a group of channels** instead of all channels.  For example, the group Kids might be a list of channels for children.
 
 **Groups can be added** in Settings -> Channels  by clicking on Advanced Tools and then Channel Groups ...
@@ -77,6 +79,16 @@ The list of groups on the right will be displayed or not displayed with each cli
 * Click on the group name to add or remove channels from the group.
 
 * Channels can be added and removed in the group by ticking and unticking boxes on the left of the listed channel names.
+
+#### Merge Channels
+
+You might have two or more tuner devices or IPTV sources and receive multiple instances of the same channel.  You might receive the same channel over the air from an aerial and from a satellite.
+
+NextPVR Server can merge **multiple instances of a channel** into a single instance that is shown in the TV Guide.  NextPVR Server can use any of the merged instances for a recording when one or more tuner devices are in use.
+
+NextPVR Server will usually automatically merge channels.
+
+Click ... Advanced Tools ... Auto Merge ... to merge channels with the same name into a single channel.
 
 ### Live TV and Recording Defaults
 
