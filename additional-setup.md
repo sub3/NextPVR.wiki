@@ -88,7 +88,7 @@ NextPVR Server can merge **multiple instances of a channel** into a single insta
 
 NextPVR Server will usually automatically merge channels.
 
-Click ... Advanced Tools ... Auto Merge ... to merge channels with the same name into a single channel.
+Click ... **Advanced Tools** ... **Auto Merge** ... to merge channels with the same name into a single channel.
 
 ### Live TV and Recording Defaults
 
