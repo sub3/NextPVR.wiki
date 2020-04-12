@@ -6,7 +6,7 @@ servername:8866/index.html
 
 where servername is the name of the computer that is running the NextPVR Server software.
 
-The NextPVR Web App will ask for a username and password on first use on a device.  Tick Remember Me on the login page and you will not be asked to login again on this device.
+The NextPVR Web App will ask for a username and password on first use on a device.  Tick **Remember Me** on the login page and you will not be asked to login again on this device.
 
 The NextPVR Web App can be used to ...
 
@@ -26,7 +26,7 @@ The NextPVR Web App displays a navigation menu at the top of the page ...
 
 ### Watch Recordings
 
-The NextPVR Web App displays the **Recent Recordings** page when opened using index.html.  The Recent Recording page can also be opened by clicking NextPVR in the navigation menu.
+The NextPVR Web App displays lists of **Recent** and **Upcoming Recordings** when opened using index.html.  The page can also be opened by clicking NextPVR in the navigation menu.
 
 Recent Recordings lists shows recorded during the past 7 days ...
 
@@ -90,7 +90,7 @@ The options for **Recording Type** ...
 
 * **Record Season (Weekends, this timeslot)** ... Record all episodes on weekend days on this channel that start in the one hour windows before and after the start time for this episode.  
 
-**Record Season (All Episodes, All Channels)** ... Record all episodes on all channels on any day at any time.
+* **Record Season (All Episodes, All Channels)** ... Record all episodes on all channels on any day at any time.
 
 NextPVR Server will record a single broadcast of each episode if ... **Avoid duplicate recordings** ... is ticked at ... [Settings -> General](additional-setup#live-tv-and-recording-defaults) and information is available in the EPG information to identify individual episodes.
 
@@ -128,11 +128,11 @@ Type a value in the **Keyword** field.
 
 Examples include ...
 
-| Keyword Type              | Example |
-| ------------------------- | ------- |
-| Title                     | Lost    |
-| Title or Description      | scary   |
-| Cast or Crew              | aniston |
+| Keyword Type              | Example | 
+| ------------------------- | ------- | 
+| Title                     | lost    | 
+| Title or Description      | scary   | 
+| Cast or Crew              | aniston | 
 
 For **Advanced Scheduling** ... Select **Advanced** from the **Recording Type** drop down list ...
 

@@ -54,13 +54,13 @@ EPG Guide updates retrieving over the air information can spoil recordings.  Man
 
 The values that can be set at Settings -> Guide ...
 
-**EPG Sources** ... Displays the list of EPG information sources that will be available when setting EPG sources for a channel and for Auto Map.  Entries can be removed from the list by clicking the bin to the right of the source.
+* **EPG Sources** ... Displays the list of EPG information sources that will be available when setting EPG sources for a channel and for Auto Map.  Entries can be removed from the list by clicking the bin to the right of the source.
 
-**Schedules Direct** ... The username and password for Schedules Direct can be set or changed.
+* **Schedules Direct** ... The username and password for Schedules Direct can be set or changed.
 
-**Add SD Channel Lineup** ...  Additional Schedules Direct lineups can be added to the EPG Sorces list.  You might have, for example, a tuner that receives over the air broadcasts and a tuner that receives satellite channels.  You can use a different Schedules Direct lineup for channels on each tuner.
+* **Add SD Channel Lineup** ...  Additional Schedules Direct lineups can be added to the EPG Sorces list.  You might have, for example, a tuner that receives over the air broadcasts and a tuner that receives satellite channels.  You can use a different Schedules Direct lineup for channels on each tuner.
 
-**Download Channel Icons** ... NextPVR Server will obtain icons for your channels if the icons are available from Schedules Direct.
+* **Download Channel Icons** ... NextPVR Server will obtain icons for your channels if the icons are available from Schedules Direct.
 
 ### Edit Channels
 
