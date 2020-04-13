@@ -44,9 +44,11 @@ Click on Scan Channels and select a location ...
 
 ![select-location](images/scan-select-location.png)
 
-Select All Countries / All Regions if your location is not in the list.
+Select the default for your your server device if your location is not listed or if channels are not found by the scan ...
 
-Select All Countries / All Regions if some channels (or all channels) are not found by the scan.
+* Windows ... All Countries / All Regions
+
+* Linux ... auto-Default
 
 When the scan is complete, click Save ...
 
