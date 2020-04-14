@@ -84,6 +84,14 @@ The list of groups on the right will be displayed or not displayed with each cli
 
 * Channels can be added and removed in the group by ticking and unticking boxes on the left of the listed channel names.
 
+#### Edit Channel Name
+
+Click the spanner to edit a single channel ...
+
+![Setup Channel](images/setup-channel.png)
+
+Type a new name for the channel and then click ... Save
+
 #### Merge Channels
 
 You might have two or more tuner devices or IPTV sources and receive multiple instances of the same channel.  You might receive the same channel over the air from an aerial and from a satellite.
