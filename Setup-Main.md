@@ -106,6 +106,12 @@ You can specify the EPG Guide for a [single channel](#single-channel) and you ca
 
 ### Single Channel
 
+You can type into the text box to filter the list of channels in the list.
+
+For example, typing ... pi ... Will list only channels with names that contain the text ... pi ...
+
+![Filter Channels](images/filter-channels.png)
+
 Click the spanner to setup a single channel ...
 
 ![setup-channel](images/setup-channel.png)
