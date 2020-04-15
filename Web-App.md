@@ -148,7 +148,7 @@ Record all shows with 'news' in the title.
 Record all shows with 'news' in the title which fall within a set time period 
 > title LIKE '%news%' AND time(start_time,'localtime') >= time('17:00:00') AND time(start_time,'localtime') <= time('20:00:00')
 
-You use [Search](#Search] to create an **Advanced** recording using values in show Title, Sub-title and Description.
+You use [Search](#Search) to create an **Advanced** recording using values in show Title, Sub-title and Description.
 
 ### Live TV
 
@@ -178,7 +178,7 @@ Type into the text box to search for a word or phrase in the title of a show.
 
 You can click ... More Options ...
 
-[Search More Options](images/search-more-options.png)
+![Search More Options](images/search-more-options.png)
 
 You can type text into one or more text boxes to search in show ... Title ... Sub-title ... Description.
 
