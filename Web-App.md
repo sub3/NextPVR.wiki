@@ -176,10 +176,10 @@ Click **Search** in the navigation menu to search the TV Guide ...
 
 Type into the text box to search for a word or phrase in the title of a show.
 
-You can click ... More Options ...
+You can click ... **More Options** ...
 
 ![Search More Options](images/search-more-options.png)
 
-You can type text into one or more text boxes to search in show ... Title ... Sub-title ... Description.
+You can type text into one or more text boxes to search in show ... **Title** ... **Sub-title** ... **Description**.
 
 You can use your search to create an ... [Advanced Recording](#advanced-recording-scheduler) ... based on your search by clicking ... **Create Recording**.
