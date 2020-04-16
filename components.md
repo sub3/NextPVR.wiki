@@ -18,6 +18,8 @@ nrecord.log ... most recent log from NextPVR Server.<br>
 \*.1, *.2, *.3 ... preceding logs from NextPVR Server.<br>
 device-\*.log ... logs from processes that connect to tuner devices
 
+The messages in log files are cached and written to the file on disk at intervals.  Viewing the content of a "in progress" log file might not show the latest log messages.  You can flush the cache to the file on disk by making a log zip file at Settings -> About.
+
 #### Programs
 ##### Windows
 NextPVRService.exe ... NextPVR Server background task.<br>
