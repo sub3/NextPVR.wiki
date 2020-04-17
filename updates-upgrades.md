@@ -12,4 +12,4 @@ Early beta versions of NextPVR Server V5 were installed by unzipping files into 
 
 **Web App ... Reload Pages After Update**
 
-The webpages displayed by the NextPVR Web App need to be reloaded / refreshed after an update of NextPVR Server to ensure that the web browser picks up the latest versions of the pages.  Press **Ctrl + F5** to reload the webpages.
+The webpages displayed by the NextPVR Web App need to be reloaded / refreshed after an update of NextPVR Server to ensure that the web browser picks up the latest versions of the pages.  Press **Ctrl + F5** for each webpage to reload that webpage.
