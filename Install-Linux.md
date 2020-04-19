@@ -11,6 +11,7 @@ Give it a half a minute or so to start, then you should be able to open http://1
 You can find more information about installing from the .deb file here, and updating when there is a new release, see here:
 https://forums.nextpvr.com/showthread.php?tid=59576
 
+Commands that can be used to check the installation are at ... [Commands](#check-installation-commands)
 
 ### Manual Installation
 If you're running on a platform that doesn't support .deb files, or prefer to manually install it, the application can be installed using the following steps. 
@@ -35,3 +36,14 @@ Other packages you'll probably need include:
 > dotnet ./NextPVRServer.dll<br/>
 
 If you'd trying to use an older legacy HDHomeRun on Linux, then you'll also need "sudo apt install hdhomerun-config"
+
+### Check Installation Commands
+
+**Check status** (sudo not required)
+* service nextpvr-server status
+
+**Stop server**
+* sudo service nextpvr-server stop
+
+**Start server**
+* sudo service nextpvr-server start 
