@@ -23,7 +23,7 @@ The last step in the installer is to display the NextPVR Server login in a web b
 
 ![login](images/setup-login.png)
 
-The steps to setup NextPVR Server are ...[Setup](setup-main)
+The steps to setup NextPVR Server are ... [Setup](setup-main)
 
 ### Windows Client
 The windows client, nextpvr.exe, is included in the 'client' subdirectory of Program Files\NextPVR. At this stage it can only connect to NextPVR running on the same Windows machine ...
