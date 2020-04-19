@@ -23,8 +23,11 @@ The last step in the installer is to display the NextPVR Server login in a web b
 
 ![login](images/setup-login.png)
 
+The steps to setup NextPVR Server are ... [Setup](setup-main)
+
 ### Windows Client
-The windows client, nextpvr.exe, is included in the 'client' subdirectory of Program Files\NextPVR. At this stage it can only connect to NextPVR running on the same Windows machine.
+The windows client, nextpvr.exe, is included in the 'client' subdirectory of Program Files\NextPVR. At this stage it can only connect to NextPVR running on the same Windows machine ...
+
 ![nextpvr.exe](images/nextpvr.png)
 
 A tray app is also available, which can give you a visual indication of when the application is recording or idle. This can run using NPVRTray.exe.
