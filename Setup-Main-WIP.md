@@ -52,11 +52,8 @@ SCREENSHOT showing list of channels for that device and the ... Save ... button
 
 When the import is complete, click Save.
 
-NextPVR Server will offer to update the EPG using a default source.  The EPG Guide pages will help you to decide your options.  Obtaining EPG information over the air from an antenna is not recommended in the US and Canada.
+NextPVR Server will offer to update the EPG using a default source.  You can choose your best EPG source at ... [Setup EPG Guide](#epg-guide-information).  DVB/ATSC is not recommended if you are in the US or Canada.
 
-[Setup EPG Guide](#epg-guide-information)
-
-**Over the Air** ... Devices connected to an antenna 
 ### Digital Tuner 
 
 Click on a tuner device to setup the device ...
@@ -77,9 +74,7 @@ When the scan is complete, click Save ...
 
 ![save-channel-list](images/save-channel-list.png)
 
-NextPVR Server will offer to update the EPG using a default source.  The EPG Guide pages will help you to decide your options.
-
-[Setup EPG Guide](#epg-guide-information)
+NextPVR Server will offer to update the EPG using a default source.  You can choose your best EPG source at ... [Setup EPG Guide](#epg-guide-information).  DVB/ATSC is not recommended if you are in the US or Canada.
 
 ### IPTV
 
@@ -105,13 +100,11 @@ You can add or edit the EPG Source for IPTV channels ... [EPG](#epg-guide-inform
 
 NextPVR can get EPG Guide information from ...
 
-**Over the air from the tuner device.**  This is the easiest option and costs nothing.  There might not be much information displayed for each show.
+* **Over the air from the tuner device.**  This is the easiest option and costs nothing.  There might not be much information displayed for each show. Over the air information is **not recommended** if you are in the **US or Canada** because the information sent over the air is for only the next few hours. 
 
-The information sent over the air in the US and Canada is for only the next few hours.  Over the air information is not recommended if you are in the US or Canada.
+* **Schedules Direct.**  This is an easy option that costs a little money once each year.  The information provided by Schedules Direct for each show is likely to be better than with over the air information.  Schedules Direct is the recommended option if you are in the US or Canada.
 
-**Schedules Direct.**  This is an easy option that costs a little money once each year.  The information provided by Schedules Direct for each show is likely to be better than with over the air information.  Schedules Direct is the recommended option if you are in the US or Canada.
-
-**XMLTV**  An XMLTV source for EPG Guide information will create a file in XMLTV format.  NextPVR is able to read the content of a XMLTV file from a disk on your computer.  You will need to create the XMLTV file yourself.
+* **XMLTV**  An XMLTV source for EPG Guide information will create a file in XMLTV format.  NextPVR is able to read the content of a XMLTV file from a disk on your computer.  You will need to create the XMLTV file yourself.
 
 Click to open the Settings page ...
 
