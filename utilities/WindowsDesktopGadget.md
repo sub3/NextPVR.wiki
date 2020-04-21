@@ -71,7 +71,7 @@ replace the text that is in the 'HTML string' text box in the Options.
 + "<div class='RecordingSub'>" + (isRecordingNow ? "-" + rec.Stop.format(gTimeFormat) : (date != today ? date : rec.Start.format(gTimeFormat))) + " " + rec.ChannelName + "</div>"
 ```
 
-[Download: NextPVR Desktop Gadget](utilities/downloads/NPVRStatus.gadget.zip)
+[Download: NextPVR Desktop Gadget](utilities/downloads/GadgetSetup.exe)
 
 
 ## Author(s)

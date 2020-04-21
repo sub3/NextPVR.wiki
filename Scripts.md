@@ -24,7 +24,7 @@ Some of these scripts are passed parameters. The table below details the paramet
 
 | Script | Parameters |
 | :----- | :----------|
-| ParallelProcessiing<br>PostProcessing<br>PostCancel | <ol><li> Filename</li><li> Channel Number</li><li> OID</li><li> Capture OID</li><li> Recording Title</li></ol>|
+| ParallelProcessing<br>PostProcessing<br>PostCancel | <ol><li> Filename</li><li> Channel Number</li><li> OID</li><li> Capture OID</li><li> Recording Title</li></ol>|
 | PreArchive <br> PostArchive |<ol><li>Source file (full path and filename)</li><li>Destination file (full path and filename)</li><li>Recording OID</li></ol> |
 
 ### Linux example
@@ -32,4 +32,4 @@ Some of these scripts are passed parameters. The table below details the paramet
 
 ### Windows example
 
-These [Windows cmd scripts](https://forums.nextpvr.com/showthread.php?tid=60691&pid=537521#pid537521) provide a template for leveraging the hooks NPVR has for custom processing.  The README.txt in the zip file provides a description of each script and instructions on how to incorporate into your NextPVR setup.
+These [Windows cmd scripts](https://github.com/sub3/NextPVR/wiki/utilities/downloads/NPVR5_Windows_Script_Templates.zip) provide a template for leveraging the hooks NPVR has for custom processing.  The README.txt in the zip file provides a description of each script and instructions on how to incorporate into your NextPVR setup.
