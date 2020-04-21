@@ -2,6 +2,7 @@
 * [Wiki home](Home)
 * [Get Help](get-help)
 * [Get Started](get-started)
+* [FAQ](faq)
 
 ### Installing NextPVR
 * [Windows](Install-Windows)
