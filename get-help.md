@@ -14,7 +14,7 @@ Please **attach NextPVR logs** to your thread.  Go to Settings --> About and cli
 
 Please **attach Kodi debug logs**, or include a link in your post, if you are using Kodi, ... [Kodi Debug Logs](https://kodi.wiki/view/Log_file/Advanced)
 
-Please **do not post snippets of log** unless you are very confident that there is nothing before or after the snippet that might be relevant.
+Please **do not post snippets of log** unless you are completely sure that there is nothing before or after the snippet that might be relevant.
 
 Please **tell us the time** that you saw the symptoms of the problem so that we know where to look in the logs.
 
