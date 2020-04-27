@@ -27,6 +27,6 @@ Example ... \<ExtraRecordingDirectories\>Soap Folder\~C:\TV1\~Movie Folder\~C:\T
 Example ... \<WebServer\>
     \<Port\>8866\<\/Port\>
 
-
+**<LookForConflictAlternatives>** NextPVR Server can look for an alternative broadcast for a show when the tuner device is already in use at the time of a recording.  The options are ... True ... or ... False.  The default is True.
 
 
