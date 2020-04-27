@@ -9,7 +9,7 @@ NextPVR is a personal video recorder application for Microsoft Windows, Linux, M
 
 NextPVR is free for personal, non-commercial use. Commercial use requires a license. You can contact us via the https://nextpvr.com website if you need a commercial license. 
 
-### Where does it get TV from
+### Where does it get TV from?
 NextPVR can get TV from a wide variety of different sources. The list of sources varies depend on the platform you've installed NextPVR on.
 
 * **On Windows:** IPTV, HDHomeRun, SAT>IP, DVB and ATSC tuners, HDPVR and other HDMI devices
