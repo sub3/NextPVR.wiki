@@ -32,4 +32,4 @@ NextPVR Server works with ...
 
 * [Set Top Boxes](setup-set-top-box#network-tuner) that connect to NextPVR Server using component, svideo or HDMI.
 
-You can check the devices that will work on your computer [here](home#where-does-it-get-tv-from?)
+You can check the devices that will work on your computer [here](home#where-does-it-get-tv-from)
