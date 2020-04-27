@@ -4,33 +4,32 @@ After installing NextPVR, you can access it viewing http://localhost:8866/index.
 
 ![Login Page](images/login.png)
 
-The steps to setup the NextPVR Server service ...
+>
+>
+> You can setup a **tuner device** or **IPTV** source and a source for **EPG Guide** information.
+>
+>
 
-1. [Setup TV tuner device](#setup-tuner-device)
-
-2. [Setup EPG Guide](#epg-guide-information)
-
-NextPVR Server will use default values for all settings not described on this page.
-
-Click to open the Settings page ...
+Click to open the **Settings** page ...
 
 ![Settings Page](images/first-settings.png)
 
-### Setup Tuner Device
-
-Click to open the Devices page ...
+Click to open the **Devices** page ...
 
 ![Devices Page](images/first-devices.png)
 
-NextPVR will automatically find tuner devices ...
+NextPVR will automatically find **tuner** devices ...
 
 ![device-list](images/device-list.png)
 
 NextPVR Server works with ...
 
-* [Digital tuners](#digital-tuner) that receive a digital broadcast over the air or from cable or satellite.
+* [Digital tuners](setup-digital-tuner) that receive a digital broadcast over the air or from cable or satellite.
 
-* [IPTV](#iptv) that receives broadcasts from the Internet.
+* [HDHomeRun](setup-hdhomerun) tuners that connect to NextPVR Server using the local network.
 
-* [Network tuners](#network-tuner) that connect to the NextPVR Server using the local network.
+* [IPTV](setup-iptv) that receives broadcasts from the Internet.
 
+* [Set Top Boxes](setup-set-top-box#network-tuner) that connect to NextPVR Server using component, svideo or HDMI.
+
+You can check the devices that will work on your computer [here](wiki#where-does-it-get-tv-from)
