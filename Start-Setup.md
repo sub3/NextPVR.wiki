@@ -1,6 +1,6 @@
 ### NextPVR Server Setup
 
-After installing NextPVR, you can access it viewing http://localhost:8866/index.html. Initially you'll be presented with the login page. The default login is 'admin/password'.
+1After installing NextPVR, you can access it viewing http://localhost:8866/index.html. Initially you'll be presented with the login page. The default login is 'admin/password'.
 
 ![Login Page](images/login.png)
 
