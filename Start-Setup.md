@@ -32,4 +32,20 @@ NextPVR Server works with ...
 
 * [Set Top Boxes](setup-set-top-box#network-tuner) that connect to NextPVR Server using component, svideo or HDMI.
 
-You can check the devices that will work on your computer [here](home#where-does-it-get-tv-from)
+> You can check the devices that will work on your computer [here](home#where-does-it-get-tv-from)
+
+You add a source for EPG Guide information, or accept a default, during device setup ... Or ... you can specify the EPG Guide source after the device setup is complete.
+
+### Next Steps
+
+You can use NextPVR Server with default values for other settings after configuring your devices and EPG Guide source.
+
+Live TV and recordings can be viewed and scheduled using player software described at ... 
+
+[Web App](#using-web-application)
+
+[Other Players](#other-clients)
+
+Additional settings are described at ...
+
+[Additional Settings](#additional-setup)

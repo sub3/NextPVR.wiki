@@ -3,7 +3,6 @@
 * [Get Help](get-help)
 * [Get Started](get-started)
 * [FAQ](faq)
-* [Test](Start-Setup)
 
 ### Installing NextPVR
 * [Windows](Install-Windows)
