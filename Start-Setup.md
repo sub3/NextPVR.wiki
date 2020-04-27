@@ -1,6 +1,6 @@
 ### NextPVR Server Setup
 
-1After installing NextPVR, you can access it viewing http://localhost:8866/index.html. Initially you'll be presented with the login page. The default login is 'admin/password'.
+After installing NextPVR, you can access it viewing http://localhost:8866/index.html. Initially you'll be presented with the login page. The default login is 'admin/password'.
 
 ![Login Page](images/login.png)
 
@@ -34,7 +34,7 @@ NextPVR Server works with ...
 
 > You can check the devices that will work on your computer [here](home#where-does-it-get-tv-from)
 
-You add a source for EPG Guide information, or accept a default, during device setup ... Or ... you can specify the EPG Guide source after the device setup is complete.
+You add a source for EPG Guide information, or accept a default, during device setup ... Or ... you can specify the EPG Guide source after the device setup is complete ... [EPG Setup](setup-epg)
 
 ### Next Steps
 

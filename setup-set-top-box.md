@@ -32,3 +32,4 @@ NextPVR Server will offer to update the EPG Guide ...
 
 ![stb-update-epg](images/stb-update-epg.jpg)
 
+Thanks to "pkscout" for help with this wiki.
