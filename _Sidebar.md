@@ -42,7 +42,7 @@
   * [Scheduler](web-app#advanced-recording-scheduler)
   * [Live TV](web-app#live-tv)
   * [Search](web-app#search)
-* [Player](player-settings)
+* [NextPVR Player](player-settings)
 * [Windows Tray App](windows-tray-app)
 
 ### Advanced Users
