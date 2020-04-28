@@ -10,11 +10,11 @@ The information sent over the air in the US and Canada is for only the next few 
 
 **XMLTV**  An XMLTV source for EPG Guide information will create a file in XMLTV format.  NextPVR is able to read the content of a XMLTV file from a disk on your computer.  You will need to create the XMLTV file yourself.
 
-Click to open the Settings page ...
+Click to open the **Settings** page ...
 
 ![Settings Page](images/first-settings.png)
 
-Click to open the Channels Page
+Click to open the **Channels** Page
 
 ![Select Channels Page](images/select-channels-page.png)
 
@@ -24,15 +24,15 @@ You can specify the EPG Guide for a [single channel](#single-channel) and you ca
 
 You can type into the text box to filter the list of channels in the list.
 
-For example, typing ... pi ... Will list only channels with names that contain the text ... pi ...
+For example, typing ... pi ... lists only channels with names that contain the text ... pi ...
 
 ![Filter Channels](images/filter-channels.png)
 
-Click the spanner to setup a single channel ...
+Click the spanner to setup a **single channel** ...
 
 ![setup-channel](images/setup-channel.png)
 
-Select the EPG Guide source for this channel ...
+Select the **EPG Guide source** for this channel ...
 
 ![select-epg-source](images/select-epg-source.png)
 
@@ -58,15 +58,15 @@ Click **Add Schedules Direct Lineup** to select your location and lineup ...
 
 ![Schedules Direct Lineups](images/schedules-direct-lineups.png)
 
-Selected lineups will appear in the list displayed by clicking on Source ... 
+Selected **lineups** will appear in the list displayed by clicking on Source ... 
 
 ![select lineup](images/select-lineup.png)
 
-Click the lineup and then click Mapping to select the channel from the Schedules Direct lineup that matches the channel from the tuner device ...
+Click the chosen lineup and then click **Mapping** to select the channel from the Schedules Direct lineup that matches the channel from the tuner device ...
 
 ![Select Lineup Channel](images/select-lineup-channel.png)
 
-You add and delete Schedules Direct Lineups in ... [Settings - Guide](additional-setup#epg-guide)
+You **add** and **delete** Schedules Direct **Lineups** in ... [Settings - Guide](additional-setup#epg-guide)
 
 ### XMLTV
 
@@ -90,17 +90,17 @@ To automate XMLTV updates ... See [Additional Setup](additional-setup#epg-guide)
 
 ### Auto Map
 
-NextPVR Auto Map will attempt to map each tuner channel to the correct EPG channel.
+NextPVR Auto Map will attempt to **map each tuner channel** to the correct EPG channel.
 
 Click Advanced Tools ...
 
 ![advanced tools map](images/advanced-tools-map.png)
 
-Select the Source of the EPG Guide information and the Map strategy ...
+Select the **EPG Source** of the EPG Guide information and the **Map Strategy** ...
 
 ![advanced tools map strategy](images/advanced-tools-map-strategy.png)
 
-The best Map strategy will depend on the content of the EPG Guide information.  You can try both.
+The best Map Strategy will depend on the content of the EPG Guide information.  You can try both.
 
 NextPVR will Auto Map as many channels as it can.  You might need to change some channels after the Auto Map.
 

@@ -121,7 +121,7 @@ Click ... **Advanced Tools** and **Reload Icon Cache** to download channels icon
 
 ![Channel Groups](images/channel-groups.png)
 
-**Show art** will be downloaded from **thetvdb.com** when art files are not in your EPG Guide information. You can **download show art** from elsewhere and manually add them to the **media\shows folder** ... [Folders](Components).
+**Show art** will be downloaded from **thetvdb.com** when art files are not in your EPG Guide information. You can **download show art** from elsewhere and manually add files to the **media\shows folder** ... [Folders](Components).
 
 ### Live TV and Recording Defaults
 
