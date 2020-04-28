@@ -15,6 +15,7 @@ This page contains ...
  * [Group Channels](#channel-groups)
  * [Merge Channels](#merge-channels)
  * [Delete Channels](#delete-channels)
+ * [Channels Icons and Show Art](#Icons-and-Art)
 
 [Live TV and Recording default values](#live-tv-and-recording-defaults)
 
@@ -107,6 +108,20 @@ Click ... **Advanced Tools** ... **Auto Merge** ... to merge channels with the s
 Tick the boxes to the left of the channels that you want to delete and then click the bin ...
 
 ![Delete Channels](images/delete-channels.png)
+
+#### Icons and Art
+
+NextPVR Server attempts to obtain channel icons and show artwork.
+
+**Channel icons** and **show art** will be downloaded if a source is specified in your EPG Guide information.
+
+You can **download channel icons** from elsewhere and manually add them to the **media\channels folder** ... [Folders](Components).
+
+Click ... **Advanced Tools** and **Reload Icon Cache** to download channels icons ...
+
+![Channel Groups](images/channel-groups.png)
+
+**Show art** will be downloaded from **thetvdb.com** when art files are not in your EPG Guide information. You can **download show art** from elsewhere and manually add them to the **media\shows folder** ... [Folders](Components).
 
 ### Live TV and Recording Defaults
 

@@ -2,10 +2,10 @@
 
 #### Folders
 ##### Windows  
-C:\Users\Public\NPVR-data ... data files.<br>
+C:\Users\Public\NPVR-data ... data files including channel icons and show art.<br>
 C:\Users\Public\NPVR-data\logs .... log files
 ##### Linux ... when NextPVR Server installed with deb installer
-var/opt/nextpvr ... data files.<br>
+var/opt/nextpvr ... data files including channel icons and show art.<br>
 var/opt/nextpvr/logs ... log files  
 ##### Others ... TBA
 
