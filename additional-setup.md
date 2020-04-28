@@ -1,6 +1,6 @@
 ### Additional Setup
 
-Click to open the Settings page ...
+1Click to open the Settings page ...
 
 And then click in the menu on the left of the page to view, for example, Settings -> Channels or Settings -> Guide.
 

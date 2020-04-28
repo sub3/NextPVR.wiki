@@ -44,10 +44,10 @@ You can use NextPVR Server with default values for other settings after configur
 
 Live TV and recordings can be viewed and scheduled using player software described at ... 
 
-[Web App](#using-web-application)
+[Web App](Web-App)
 
-[Other Players](#other-clients)
+[Other Players](Other-Clients)
 
 Additional settings are described at ...
 
-[Additional Settings](#additional-setup)
+[Additional Settings](Additional-Setup)
