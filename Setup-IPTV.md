@@ -16,5 +16,5 @@ You can also enter the URL for a **XMLTV** file that contains EPG data.  The URL
 
 Click **Import** to pull channels into NextPVR Server.  Click **Save** to save the list of channels.
 
-You can add or edit the EPG Source for IPTV channels ... [EPG](#epg-guide-information)
+You can add or edit the EPG Source for IPTV channels ... [EPG](Setup-EPG)
 

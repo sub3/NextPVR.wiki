@@ -20,5 +20,5 @@ When the scan is complete, click **Save** ...
 
 NextPVR Server will offer to **update the EPG** using a default source.  The EPG Guide pages will help you to decide your options.
 
-[Setup EPG Guide](#epg-guide-information)
+[Setup EPG Guide](#setup-epg)
 

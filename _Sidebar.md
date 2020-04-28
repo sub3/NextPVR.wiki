@@ -14,13 +14,11 @@
 
 ### Setting Up NextPVR
 * [Start Setup](Start-Setup)
-* [Digital tuners](setup-digital-tuner)
-* [HDHomeRun](setup-hdhomerun)
-* [IPTV](setup-iptv)
-* [Set Top Boxes](setup-set-top-box)
-* [Setup](Setup-Main)
-  * [Tuner devices](setup-main##setup-tuner-device)
-  * [EPG Guide](setup-main#epg-guide-information)
+  * [Digital tuners](setup-digital-tuner)
+  * [HDHomeRun](setup-hdhomerun)
+  * [IPTV](setup-iptv)
+  * [Set Top Boxes](setup-set-top-box)
+  * [EPG Guide](Setup-EPG)
 * [Additional Setup](additional-setup)
   * [Automate EPG ](additional-setup#epg-guide)
   * [Channels](additional-setup#edit-channels)

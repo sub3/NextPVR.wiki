@@ -8,13 +8,13 @@ The HDHomeRun will be automatically detected by NextPVR Server ...
 
 Click on a **tuner** device to setup the device ...
 
-![Scan HDHomeRun Scan](images\scan-hdhomerun.png)
+![Scan HDHomeRun Scan](images/scan-hdhomerun.png)
 
 Click on ... **Scan Channels** ...
 
 ![HDHomeRun Select EPG](images/hdhomerun-select-epg.png)
 
-You can optionally enter a source for EPG Guide information.
+You can optionally enter a **source for EPG Guide** information.
 
 Click ... **Scan** ...
 
