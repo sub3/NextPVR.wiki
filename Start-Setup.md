@@ -30,11 +30,13 @@ NextPVR Server works with ...
 
 * [IPTV](setup-iptv) that receives broadcasts from the Internet.
 
-* [Set Top Boxes](setup-set-top-box#network-tuner) that connect to NextPVR Server using component, svideo or HDMI.
+* [Set Top Boxes](setup-set-top-box) that connect to NextPVR Server using component, svideo or HDMI.
 
 > You can check the devices that will work on your computer [here](home#where-does-it-get-tv-from)
 
-You add a source for EPG Guide information, or accept a default, during device setup ... Or ... you can specify the EPG Guide source after the device setup is complete ... [EPG Setup](setup-epg)
+You will be asked if you want to **copy the setup** from one device to others when multiple similar devices are detected.
+
+You can add a **source for EPG Guide** information, or accept a default, during device setup ... Or ... you can specify the EPG Guide source after the device setup is complete ... [EPG Setup](setup-epg)
 
 ### Next Steps
 

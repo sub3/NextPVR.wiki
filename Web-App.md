@@ -54,13 +54,15 @@ Click **TV Guide** in the navigation menu ...
 
 ![TV Guide](images/tv-guide.png)
 
+The background colour for each show indicates the genre for the show.
+
 Shows in the Guide are highlighted ...
 
 * Green ... Show has completed recording.<br>
 * Bright red ... Recording is in progress.<br>
 * Red ... Show will be recorded.
 
-Click on a show ...
+Click on a show to see a description and one or more genres for the show ...
 
 ![Show Options](images/show-options.png)
 
@@ -182,4 +184,4 @@ You can click ... **More Options** ...
 
 You can type text into one or more text boxes to search in show ... **Title** ... **Sub-title** ... **Description**.
 
-You can use your search to create an ... [Advanced Recording](#advanced-recording-scheduler) ... based on your search by clicking ... **Create Recording**.
+You can create an ... [Advanced Recording](#advanced-recording-scheduler) ... based on your search by clicking ... **Create Recording**.

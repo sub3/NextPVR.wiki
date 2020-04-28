@@ -13,6 +13,11 @@
 * [Components](components)
 
 ### Setting Up NextPVR
+* [Start Setup](Start-Setup)
+* [Digital tuners](setup-digital-tuner)
+* [HDHomeRun](setup-hdhomerun)
+* [IPTV](setup-iptv)
+* [Set Top Boxes](setup-set-top-box)
 * [Setup](Setup-Main)
   * [Tuner devices](setup-main##setup-tuner-device)
   * [EPG Guide](setup-main#epg-guide-information)
