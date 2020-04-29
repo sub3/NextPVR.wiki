@@ -4,7 +4,8 @@
 
 The NextPVR Server Installer can be rerun to apply updates to NextPVR Server.  Running the installer will check for updates and do nothing if no update is available.
 
-> To be sure that you get the latest installer ... Rerun the installer from ... https://nextpvr.com/NPVRSetup.exe 
+> To be sure that you get the latest installer ... Rerun the installer from ...<br>
+> https://nextpvr.com/NPVRSetup.exe 
 
 The installer will install NextPVR Server V5 in a folder named NextPVR in Program Files or Program Files(x86).  The NextPVR V5 data folder is NPVR-data.  The NextPVR Server folders are separate from the NextPVR V4 folders.  NextPVR Server V5 can be installed on a machine running NextPVR V4 without affecting the operation of NextPVR V4.
 
