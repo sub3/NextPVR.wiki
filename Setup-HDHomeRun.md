@@ -14,7 +14,7 @@ Click on ... **Scan Channels** ...
 
 ![HDHomeRun Select EPG](images/hdhomerun-select-epg.png)
 
-You can optionally enter a **source for EPG Guide** information.  Information about EPG Guide sources is at ... [EPG](setup-epg)
+You can optionally enter a **source for EPG Guide** information.  EPG sources are described at ... [EPG](Setup-EPG).
 
 Click ... **Scan** ...
 
@@ -25,5 +25,7 @@ Click ... **Save** ... when the scan is finished.
 NextPVR Server will offer to update the EPG if you entered an EPG Guide source ...
 
 ![Update EPG](images/update-epg-hdhomerun.png)
+
+Information about EPG Guide sources is at ... [EPG](setup-epg)
 
 Thanks to "mvallevand" for help with the Wiki.

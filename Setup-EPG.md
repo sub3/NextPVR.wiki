@@ -2,7 +2,7 @@
 
 NextPVR can get EPG Guide information from ...
 
-**Over the air from the tuner device.**  This is the easiest option and costs nothing.  There might not be much information displayed for each show.
+**Over the air from the tuner device.**  This is the easiest option and costs nothing.  There might not be much information displayed for each show.  Over the air (DVB/ATSC) EPG Guide information is not available when using a HDHomeRun.
 
 The information sent over the air in the US and Canada is for only the next few hours.  Over the air information is not recommended if you are in the US or Canada.
 
