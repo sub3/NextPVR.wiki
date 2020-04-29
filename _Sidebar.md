@@ -13,7 +13,7 @@
 * [Components](components)
 
 ### Setting Up NextPVR
-* [Start SetupZ](Setup-Main)
+* [Start Setup](Setup-Main)
   * [Digital tuners](setup-digital-tuner)
   * [HDHomeRun](setup-hdhomerun)
   * [IPTV](setup-iptv)
