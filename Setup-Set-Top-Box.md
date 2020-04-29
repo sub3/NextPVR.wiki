@@ -19,7 +19,7 @@ You will need to enter an **EPG Guide source** to provide a list of the channels
 ![Select STB EPG](images/select-stb-epg.jpg)
 
 You will need to provide the name of a **channel changer** program or batch/command file that causes the set top box to change channels.  This might be a program that sends a signal using an **IR blaster**.<br>
-You can specify the **parameters** to be passed to the **channel changer** ... The parameter values can be ... {channel} ... to send a complete channel number or ... {channel_dN} {channeldN} ... repeated where "N" is a digit in the channel number ...
+You can specify the **parameters** to be passed to the **channel changer** ... The parameter values can be ... {channel} ... to send a complete channel number or ... {channel_dN} {channel_dN} ... repeated where "N" is a digit in the channel number ...
 
 ![Set STB Parms](images/set-stb-parms.jpg)
 
