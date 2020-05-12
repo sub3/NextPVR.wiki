@@ -1,6 +1,6 @@
 ### Updates and Upgrades
 
-[Migrate NextPVR from V4 to V5](#Migrate on Windows)
+[Migrate NextPVR from V4 to V5](#Migrate-on-Windows)
 
 #### Update on Windows
 
