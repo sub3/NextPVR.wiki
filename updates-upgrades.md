@@ -1,6 +1,8 @@
 ### Updates and Upgrades
 
-#### Windows
+[Migrate NextPVR from V4 to V5](#Migrate on Windows)
+
+#### Update on Windows
 
 The NextPVR Server Installer can be rerun to apply updates to NextPVR Server.  Running the installer will check for updates and do nothing if no update is available.
 
@@ -13,11 +15,22 @@ You will need to change the port used by V5 to avoid a conflict with V4 ... [Adv
 
 Early beta versions of NextPVR Server V5 were installed by unzipping files into a folder.  It is recommended that the beta version folder should be deleted before using the NextPVR Server installer.  The version of NextPVR Server that is installed by the installer will use the same data folder, NPVR-data, and configuration files as previous beta versions.  The NPVR-data folder can be deleted before running the installer to begin again with new settings for NextPVR Server.
 
-#### Linux
+#### Update on Linux
 
 If you installed using the **deb installer** ... You can install updates using ...<br>
 
 > sudo dpkg -i nextpvr-helper.deb 
+
+#### Migrate on Windows 
+
+You can migrate NextPVR on Windows from V4 to V5 ...
+
+* Install NextPVR V5 on the same machine as NextPVR V4
+
+* Copy config.xml and npvr.db3 from the [data folder of V4](http://www.nextpvr.com/nwiki/pmwiki.php?n=QuickStart.InstalledParts) to the [data folder of V5](https://github.com/sub3/NextPVR/wiki/components).
+
+
+
 
 **Web App ... Reload Pages After Update**
 
