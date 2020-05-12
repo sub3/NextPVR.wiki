@@ -2,9 +2,9 @@
 
 NextPVR can get EPG Guide information from ...
 
-**Over the air from the tuner device.**  This is the easiest option and costs nothing.  There might not be much information displayed for each show.  Over the air (DVB/ATSC) EPG Guide information is not available when using a HDHomeRun.
+**Over the air from the tuner device.**  This is the easiest option and costs nothing.  There might not be much information displayed for each show.  Over the air (DVB/ATSC) EPG Guide information is **not available** when using a **HDHomeRun** or when NextPVR Server is running on **Linux**.
 
-The information sent over the air in the US and Canada is for only the next few hours.  Over the air information is not recommended if you are in the US or Canada.
+The information sent over the air in the US and Canada is for only the next few hours.  Over the air EPG Guide information is **not recommended** if you are in the **US or Canada**.
 
 **Schedules Direct.**  This is an easy option that costs a little money once each year.  The information provided by Schedules Direct for each show is likely to be better than with over the air information.  Schedules Direct is the recommended option if you are in the US or Canada.
 

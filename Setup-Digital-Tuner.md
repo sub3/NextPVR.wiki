@@ -14,7 +14,11 @@ Select a default location for your server device if your location is **not liste
 
 * Linux ... auto-Default
 
-When the scan is complete, click **Save** ...
+NextPVR Server automatically creates **channel groups**.  Click to select the group of channels that you want to save in NextPVR Server.  Channel groups are described at ... [Groups](additional-setup/#Channel-Groups).  You should **Select All** channels if you are not sure ...
+
+![Filter-channel-group](images/filter-channel-group.png)
+
+When the scan is complete, you should click **Save** ...
 
 ![save-channel-list](images/save-channel-list.png)
 

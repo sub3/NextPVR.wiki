@@ -1,6 +1,8 @@
 ### HDHomeRun
 
-You will need to **Detect Channels** using the HDHomeRun device outside of the NextPVR Web App as described at the HDHomeRun website.
+NextPVR Server on Windows requires that HDHomeRun software is installed with older HDHomeRun devices.  The software is linked to by **HDHomeRun Software for Windows** on the [Downloads Page](https://www.silicondust.com/support/downloads/).  If in doubt, install the HDHomeRun software before configuring a HDHomeRun device in NextPVR Server.
+
+You will first need to **Detect Channels** using the HDHomeRun device outside of the NextPVR Web App as described at the HDHomeRun website.
 
 The HDHomeRun will be automatically detected by NextPVR Server ...
 
