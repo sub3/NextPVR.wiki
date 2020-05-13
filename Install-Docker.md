@@ -8,7 +8,7 @@ On a arm32v7 device (such as RPi):<br/>
 > docker pull nextpvr/nextpvr_arm32v7:latest
 
 ### Running NextPVR
-The following command can be used to run NextPVR in the backgrow. As you can see from the command line, docker needs to have "/config" in the container mapped to some local directory so that NextPVR can store it's configuration data.
+The following command can be used to run NextPVR in the background. As you can see from the command line, docker needs to have "/config" in the container mapped to some local directory so that NextPVR can store it's configuration data.
 
 > docker run -d \
 >     --volume /home/graeme/config:/config \                      
