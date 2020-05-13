@@ -2,10 +2,10 @@
 The one of the following command can be used to either install (or upgrade) NextPVR on your device.
 
 amd64 device (such as a PC or some NAS devices):<br/>
-> docker pull nextpvr/nextpvr_amd64:latest
+> docker pull nextpvr/nextpvr_amd64:stable
 
 On a arm32v7 device (such as RPi):<br/>
-> docker pull nextpvr/nextpvr_arm32v7:latest
+> docker pull nextpvr/nextpvr_arm32v7:stable
 
 ### Running NextPVR
 The following command can be used to run NextPVR in the backgrow. As you can see from the command line, docker needs to have "/config" in the container mapped to some local directory so that NextPVR can store it's configuration data.
@@ -15,7 +15,7 @@ The following command can be used to run NextPVR in the backgrow. As you can see
 >     --volume /home/graeme/videos:/recordings \
 >     --volume /home/graeme/videos:/buffer \
 >     --publish 8866:8866 \
->     nextpvr/nextpvr_amd64:latest
+>     nextpvr/nextpvr_amd64:stable
 <!-- Should we add timezone? -->
 If you're using an older legacy HDHomeRun, you'll also need a couple more parameters (replacing 192.168.1.51 with your host's IP address):
 
