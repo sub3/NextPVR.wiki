@@ -6,7 +6,7 @@ nscripthelper requires .NET Core from ... https://dotnet.microsoft.com/download/
 
 nscripthelper.dll is located at ...
 
-Windows ... C:\Program Files\NextPVR
+Windows ... C:\Program Files\NextPVR<\br>
 Linux ... TBA
 
 To run on Windows ...
@@ -23,7 +23,10 @@ The option ... *-server* ... can be omitted if the ... dotnet nscriphelper.dll .
 
 Options for nscripthelper ...
 
--*status* ... lists the tuner devices available to NextPVR Server and shows any activity on each device.
+-*status* ... lists the tuner devices available to NextPVR Server and shows any activity on each device.  Examples ...
+
+* dotnet nscripthelper.dll -pin:1234 -server:192.168.1.42:8866 -status </br>
+* dotnet nscripthelper.dll -status </br>
 
 -*isrecording* ... reports ... RECORDING or NOTRECORDING
 
