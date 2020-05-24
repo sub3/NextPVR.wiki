@@ -6,8 +6,8 @@ nscripthelper requires .NET Core from ... https://dotnet.microsoft.com/download/
 
 nscripthelper.dll is located at ...
 
-Windows ... C:\Program Files\NextPVR</br>
-Linux ... TBA
+* Windows ... C:\Program Files\NextPVR
+* Linux ... TBA
 
 To run on Windows ...
 
