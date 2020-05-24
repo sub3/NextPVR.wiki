@@ -1,6 +1,6 @@
 nscripthelper
 
-nscripthelper can be executed from a command file or from a command or terminal prompt.
+nscripthelper can be executed from a command or script file or from a command or terminal prompt.
 
 nscripthelper requires .NET Core from ... https://dotnet.microsoft.com/download/dotnet-core/current/runtime
 
@@ -11,6 +11,30 @@ Linux ... TBA
 
 To run on Windows ...
 
-dotnet "c:\program files\nextpvr\nscripthelper.dll" -options
+* dotnet "c:\program files\nextpvr\nscripthelper.dll" -pin:1234 -server:name or IP:port -options
 
-For example ...
+The value ... 1234 ... should be replaced with the PIN Code set at [Settings ... Access](Additional-Setup#access-settings)
+
+The option ... *-pin:1234* ... can be omitted if the Pin Code has the default value of ... 0000.
+
+The ... *-server* ... option should specify the *computer name* or *IP address* and port number for the computer running NextPVR Server.  You should specify the NextPVR Server port number as ... *8866* ... unless the port number has been set in [config.xml](advanced-setup#config.xml)
+
+The option ... *-server* ... can be omitted if the ... dotnet nscriphelper.dll ... command is running on the same computer as NextPVR Server.
+
+Options for nscripthelper ...
+
+-*status* ... lists the tuner devices available to NextPVR Server and shows any activity on each device.
+
+-*isrecording* ... reports ... RECORDING or NOTRECORDING
+
+-*isinuse* ... reports ... RECORDING or NOTRECORDING
+
+-*pending* ... lists pending recordings formatted as xml
+
+-*rename* ... changes the filename in the NextPVR database for a recording file.  Does not change the name of the file on disk.  Example ...
+
+* dotnet nscripthelper.dll -rename "C:\TV\The Golden Girls\Season 01\The.Golden.Girls.S01E12.ts" "C:\TV\The Golden Girls\Season 01\The.Golden.Girls.S01E12.AFTER.RENAME.ts" ... updates the database but does not rename the recording file on disk.
+
+-*updateepg* ... tells NextPVR Server to update the EPG ... equivalent to clicking the [Update EPG](Setup-EPG) button.
+
+
