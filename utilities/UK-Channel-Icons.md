@@ -8,6 +8,6 @@ The pack includes icons for TV and Radio and Local channels
 
 [Download:TV-and-Radio-Logos.zip (v5 - 20200521)](utilities/downloads/TV-and-Radio-Logos.zip).
 
-Un-zip the files and place them in your Media\Channels ... [Folder](Components)
+Un-zip the files and place the **.png image files** in your Media\Channels ... [Folder](Components)
 
 Thanks to Lao Pan for these icons.
