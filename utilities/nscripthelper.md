@@ -45,10 +45,10 @@ Options for nscripthelper ...
 As an example of ... nscripthelper ... in use, a Windows computer can be rebooted after an EPG update is a script is stored as ... [PostUpdateEPG.bat](Scripts) ...
 
 >
-> echo off
-> REM Reboot if not recording
-> cd C:"\Program Files\NextPVR"
-> set NSHelper=dotnet NScriptHelper.dll -isinuse -pin:xxxx 
+> echo off<br>
+> REM Reboot if not recording<br>
+> cd C:"\Program Files\NextPVR"<br>
+> set NSHelper=dotnet NScriptHelper.dll -isinuse -pin:xxxx<br>
 >
 > :check
 > FOR /F "tokens=*" %%i in ('%NSHelper% -isinuse') do SET condition=%%i
