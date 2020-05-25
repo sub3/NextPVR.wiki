@@ -1,6 +1,6 @@
-nscripthelper
+### nscripthelper
 
-nscripthelper can be executed from a command or script file or from a command or terminal prompt.
+nscripthelper can be executed from a command or script file or from a command or terminal prompt.  AN example command file to reboot Windows is ... [here](#Reboot-Windows-Script)
 
 nscripthelper requires .NET Core from ... https://dotnet.microsoft.com/download/dotnet-core/current/runtime
 
@@ -40,4 +40,26 @@ Options for nscripthelper ...
 
 -*updateepg* ... tells NextPVR Server to update the EPG ... equivalent to clicking the [Update EPG](Setup-EPG) button.
 
+### Reboot Windows Script
 
+As an example of ... nscripthelper ... in use, a Windows computer can be rebooted after an EPG update is a script is stored as ... [PostUpdateEPG.bat](Scripts) ...
+
+>
+> echo off
+> REM Reboot if not recording
+> cd C:"\Program Files\NextPVR"
+> set NSHelper=dotnet NScriptHelper.dll -isinuse -pin:xxxx 
+>
+> :check
+> FOR /F "tokens=*" %%i in ('%NSHelper% -isinuse') do SET condition=%%i
+> echo %condition%
+> IF %condition% =="NOT RECORDING" goto reboot
+> 
+> :delay
+> timeout 60
+> goto check
+> 
+> :reboot
+> echo "About to reboot"
+> shutdown /r
+> 
