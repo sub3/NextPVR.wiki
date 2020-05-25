@@ -1,27 +1,13 @@
-### UK Freeview and Freesat TV and Radio Icons
+### UK Freeview and Freesat and Sky Free and Radio Icons
 
-#### TV Icons
-
-This is a set of TV Channel Icons for UK Freeview (DVB-T) and Freesat (DVB-S)
+This is a set of **TV** and **Radio** channel Icons for UK Freeview (DVB-T) and UK Freesat (DVB-S) and UK Sky free (no card).
 
 They have a widescreen aspect ratio of approx 16:9 and a size of 360x200 pixels making them ideal for NextPVR menus on large screen 1080p displays and should be OK up to 4K resolutions.
 
-The set should have most of the Freeview and Freesat TV free to air channels including shopping and minority interests.  Scotland, Wales, NI and Manchester Mux are also included.
+The pack includes icons for TV and Radio and Local channels
 
-There are also some Non Freesat but free-to-air Satellite (Astra on 28.2 deg East) Channel Icons included in the pack. 
-
-[Download:FreeViewSatLogos.zip (v3 - 20180612)](utilities/downloads/FreeViewSatLogos.zip).
-
-Individual Local TV Station Logos
-
-[Download:LocalLogos.zip (v3 - 20180905)](utilities/downloads/LocalLogos.zip) 
+[Download:TV-and-Radio-Logos.zip (v5 - 20200521)](utilities/downloads/TV-and-Radio-Logos.zip).
 
 Un-zip the files and place them in your Media\Channels ... [Folder](Components)
 
-#### Radio Icons
-
-Radio Channel Logos for UK Freeview (DVB-T) and Freesat (DVB-S) They have an aspect ratio of approx 16.9 and a size of 360x200 pixels.
-
-[Download:FreeViewSatRadioLogos.zip (v3 -20180612)](utilities/downloads/FreeViewSatRadioLogos.zip) 
-
-Un-zip the files and place them in your Media\Channels ... [Folder](Components)
+Thanks to Lao Pan for these icons.

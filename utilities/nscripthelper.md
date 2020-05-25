@@ -65,3 +65,5 @@ As an example of ... nscripthelper ... in use, a Windows computer can be reboote
 > echo "About to reboot"<br>
 > shutdown /r<br>
 > 
+
+Thanks to HarryH3 and others for help with this wiki.

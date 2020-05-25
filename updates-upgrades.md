@@ -27,10 +27,9 @@ You can migrate NextPVR on Windows from V4 to V5 ...
 
 * Install NextPVR V5 on the same machine as NextPVR V4
 
-* Copy config.xml and npvr.db3 from the [data folder of V4](http://www.nextpvr.com/nwiki/pmwiki.php?n=QuickStart.InstalledParts) to the [data folder of V5](https://github.com/sub3/NextPVR/wiki/components).
+* Copy config.xml and npvr.db3 from the [data folder of V4](http://www.nextpvr.com/nwiki/pmwiki.php?n=QuickStart.InstalledParts) to the [data folder of V5](Components).
 
-
-
+* Restart the NextPVR Server service ... by re-booting the computer.
 
 **Web App ... Reload Pages After Update**
 
