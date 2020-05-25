@@ -1,6 +1,6 @@
 ### nscripthelper
 
-nscripthelper can be executed from a command or script file or from a command or terminal prompt.  AN example command file to reboot Windows is ... [here](#Reboot-Windows-Script)
+nscripthelper can be executed from a *command or script file* or from a *command or terminal prompt*.  An *example* command file to reboot Windows is ... [here](#Reboot-Windows-Script)
 
 nscripthelper requires .NET Core from ... https://dotnet.microsoft.com/download/dotnet-core/current/runtime
 
@@ -21,7 +21,9 @@ The ... *-server* ... option should specify the *computer name* or *IP address* 
 
 The option ... *-server* ... can be omitted if the ... dotnet nscriphelper.dll ... command is running on the same computer as NextPVR Server.
 
-Options for nscripthelper ...
+nscripthelper.dll can be moved to another folder and does not need to be in, for Windows, Program Files\NextPVR
+
+#### Options for nscripthelper ...
 
 -*status* ... lists the tuner devices available to NextPVR Server and shows any activity on each device.  Examples ...
 
