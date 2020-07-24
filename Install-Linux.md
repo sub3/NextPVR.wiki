@@ -19,7 +19,7 @@ If you're running on a platform that doesn't support .deb files, or prefer to ma
 The latest files can be downloaded from
 http://nextpvr.com/beta/linux/NPVR.zip
 
-NextPVR needs a current .NET Core 2.2.x runtime to be installed. You can find download install information at: https://dotnet.microsoft.com/download/dotnet-core/2.2
+NextPVR needs a current .NET Core 3.1 runtime to be installed. You can find download install information at: https://dotnet.microsoft.com/download/dotnet-core/3.1
 
 Other packages you'll probably need include:
 
