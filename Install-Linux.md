@@ -1,4 +1,8 @@
-On Linux NextPVR supports IPTV, HDHomeRun, digital tuners (DVB-T, DVB-C, DVB-S, ATSC and QAM), and SAT>IP tuner (DVB-S, DVB-C, DVB-T).
+NextPVR on Linux supports IPTV, HDHomeRun, digital tuners (DVB-T, DVB-C, DVB-S, ATSC and QAM), and SAT>IP tuner (DVB-S, DVB-C, DVB-T).
+
+**NOTE:** Ensure that tuner hardware is recognized and loads drivers (and firmware if required): check *dmesg*
+* Besides *linux-firmware* also see: https://github.com/OpenELEC/dvb-firmware/tree/master/firmware
+* Resource for device info: https://www.linuxtv.org/wiki/index.php/Main_Page
 
 ### Installation from .deb file
 The easiest way to install NextPVR is using the .deb file (thanks Martin for creating it!). 
@@ -29,7 +33,7 @@ NextPVR needs a current .NET Core 3.1 runtime installation: https://dotnet.micro
 The *ASP.NET Core Runtime* and *.NET Core Runtime* are both required. See the [overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for listed distributions or use the [manual install](https://docs.microsoft.com/en-us/dotnet/core/install/linux-alpine#manual-install).
 
 Other required packages may include:
-* dtv-scan-tables (Arch Linux AUR: [dtv-scan-tables-git](https://aur.archlinux.org/packages/dtv-scan-tables-git/))
+* [dtv-scan-tables](https://linuxtv.org/wiki/index.php/Dtv-scan-tables) (Arch Linux AUR: [dtv-scan-tables-git](https://aur.archlinux.org/packages/dtv-scan-tables-git/))
 * libc6 / libc6-dev / glibc
 * libgdiplus
 * ffmpeg
@@ -49,11 +53,11 @@ Fix ownership of NPVR's *DeviceHostLinux* files:
 ```
 **_Run NPVR from an alias_**
 
-In Arch Linux, with NPVR and dotnet installed under the user account, use this alias in ~/.bashrc
+With NPVR and dotnet installed under the user account, use this alias in e.g. ~/.bashrc
 ```
 alias NPVR='cd ~/NPVR;DOTNET_ROOT=~/dotnet ~/dotnet/dotnet ./NextPVRServer.dll;cd `echo $OLDPWD`'
 ```
 ### Known Issues
-* To use an older legacy HDHomeRun on Linux, *hdmomerun-config* is also needed.  E.g. `sudo apt install hdhomerun-config`
+* To use an older legacy HDHomeRun on Linux, [hdhomerun-config](https://info.hdhomerun.com/info/hdhomerun_config) is also needed.  E.g. `sudo apt install hdhomerun-config`
 * dtv-scan-tables is needed for scanning; also ensure NextPVRServer is being invoked from inside the NPVR directory
 * ATSC OTA EPG is not currently working in Linux, see [here](https://forums.nextpvr.com/showthread.php?tid=61596&pid=546667#pid546667).
