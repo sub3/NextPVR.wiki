@@ -26,7 +26,7 @@ Find more information about installing from the .deb file and for updating to a 
 ### Manual Installation
 If running a platform that does not support .deb files, or to manually install, the application can be installed using the following steps. 
 
-The latest files can be downloaded from: http://nextpvr.com/beta/linux/NPVR.zip
+The latest version can be downloaded from: http://nextpvr.com/beta/linux/NPVR.zip
 
 NextPVR needs a current .NET Core 3.1 runtime installation: https://dotnet.microsoft.com/download/dotnet-core/3.1
 
@@ -43,17 +43,23 @@ These may also help for general device and media testing:
 * dvb-tools / v4l-utils
 * libdvbv5-0
 
-**_Extract the NPVR.zip to a directory like /home/user/NPVR_**
+**_Manual Install_**
 
-Fix ownership of NPVR's *DeviceHostLinux* files:
-```
-> cd NPVR
-> find . -name DeviceHostLinux -exec chmod 755 {} \;
-> dotnet ./NextPVRServer.dll
-```
-**_Run NPVR from an alias_**
+Extract NPVR.zip to a directory like */home/user/NPVR* where *user* is the desired local account.
 
-With NPVR and dotnet installed under the user account, use this alias in e.g. ~/.bashrc
+Go into the install directory and fix ownership of NPVR's *DeviceHostLinux* files:
+```
+> cd NPVR; find . -name DeviceHostLinux -exec chmod 755 {} \;
+```
+
+**_Start the NextPVR server_** (this assumes the dotnet exports were done)
+```
+> cd ~/NPVR; dotnet ./NextPVRServer.dll
+```
+
+**_Run NPVR from an alias_** (in this example, the dotnet export is only done per session) 
+
+With NPVR and dotnet installed under the user account, use this alias (e.g. in ~/.bashrc):
 ```
 alias NPVR='cd ~/NPVR;DOTNET_ROOT=~/dotnet ~/dotnet/dotnet ./NextPVRServer.dll;cd `echo $OLDPWD`'
 ```
