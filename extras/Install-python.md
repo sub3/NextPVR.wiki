@@ -70,7 +70,7 @@ To add modules install them as sudo so the server can see them
 
 ### Docker
 
-While python can be installed in sub's Docker, there are alternate Dockers's for NextPVR that have python installed
+While python can be installed in sub's Docker, there are alternate Dockers for NextPVR that have python pre-installed
 
 
 ### macOS
