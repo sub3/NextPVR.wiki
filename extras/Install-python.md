@@ -15,6 +15,7 @@ From https://www.python.org/downloads/  Download the current Windows installer (
     ![Screen 1](images/python-screen1.png)
 
     1. DO NOT click Install Now
+    2. Click Add Python to PATH
     3. Click Customize Installation
 
     ![Screen 2](images/python-screen2.png)
@@ -70,7 +71,7 @@ To add modules install them as sudo so the server can see them
 
 ### Docker
 
-While python can be installed in sub's Docker, there are alternate Dockers's for NextPVR that have python installed
+While python can be installed in sub's Docker, there are alternate Dockers for NextPVR that have python pre-installed
 
 
 ### macOS
