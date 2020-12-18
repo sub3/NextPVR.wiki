@@ -22,6 +22,10 @@ If you're using an older legacy HDHomeRun, you'll also need a couple more parame
 >     --env HOST_IP=192.168.1.51 \  
 >     --publish 8026:8026/udp \  
 
+If you're wanting to use a locally connected PCIe/USB tuner, you'll need to pass the device through to the container
+
+>     --device /dev/dvb:/dev/dvb \  
+
 In this example:
 1) the /config directory in the container will map to the user's ~/config directory
 2) the /recordings directory the container will map to the user's ~/videos directory
