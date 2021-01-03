@@ -1,49 +1,69 @@
-On Linux NextPVR supports IPTV, HDHomeRun, digital tuners (DVB-T, DVB-C, DVB-S, ATSC and QAM), and SAT>IP tuner (DVB-S, DVB-C, DVB-T).
+NextPVR on Linux supports IPTV, HDHomeRun, digital tuners (DVB-T, DVB-C, DVB-S, ATSC and QAM), and SAT>IP tuner (DVB-S, DVB-C, DVB-T).
+
+**NOTE:** Ensure that tuner hardware is recognized and loads drivers (and firmware if required): check *dmesg*
+* Besides *linux-firmware* also see: https://github.com/OpenELEC/dvb-firmware/tree/master/firmware
+* Resource for device info: https://www.linuxtv.org/wiki/index.php/Main_Page
 
 ### Installation from .deb file
 The easiest way to install NextPVR is using the .deb file (thanks Martin for creating it!). 
-
-> curl https://nextpvr.com/nextpvr-helper.deb -O<br/>
+```
+> curl https://nextpvr.com/nextpvr-helper.deb -O
 > sudo apt install ./nextpvr-helper.deb --install-recommends
+```
+Wait for it to start, then open http://127.0.0.1:8866 in a web browser to setup NextPVR.
 
-Give it a half a minute or so to start, then you should be able to open http://127.0.0.1:8866 in your browser to setup NextPVR.
-
-You can find more information about installing from the .deb file here, and updating when there is a new release, see here:
-https://forums.nextpvr.com/showthread.php?tid=59576
-
-Commands that can be used to check the installation are at ... [Commands](#check-installation-commands)
-
-### Manual Installation
-If you're running on a platform that doesn't support .deb files, or prefer to manually install it, the application can be installed using the following steps. 
-
-The latest files can be downloaded from
-http://nextpvr.com/beta/linux/NPVR.zip
-
-NextPVR needs a current .NET Core 2.2.x runtime to be installed. You can find download install information at: https://dotnet.microsoft.com/download/dotnet-core/2.2
-
-Other packages you'll probably need include:
-
-> sudo apt update <br/>
-> sudo apt install mediainfo<br/>
-> sudo apt install libc6 <br/>
-> sudo apt install libgdiplus<br/>
-> sudo apt install ffmpeg<br/>
-
-
-**_Extract the NPVR.zip to a directory like /home/graeme/NPVR_**<br/>
-> cd NPVR<br/>
-> find . -name DeviceHostLinux -exec chmod 755 {} \;<br/>
-> dotnet ./NextPVRServer.dll<br/>
-
-If you'd trying to use an older legacy HDHomeRun on Linux, then you'll also need "sudo apt install hdhomerun-config"
+Find more information about installing from the .deb file and for updating to a new release [here](https://forums.nextpvr.com/showthread.php?tid=59576).
 
 ### Check Installation Commands
 
-**Check status** (sudo not required)
-* service nextpvr-server status
+**Check status**: `service nextpvr-server status` (sudo not required)
 
-**Stop server**
-* sudo service nextpvr-server stop
+**Stop server**: `sudo service nextpvr-server stop`
 
-**Start server**
-* sudo service nextpvr-server start 
+**Start server**: `sudo service nextpvr-server start`
+
+
+### Manual Installation
+If running a platform that does not support .deb files, or to manually install, the application can be installed using the following steps. 
+
+The latest version can be downloaded from: http://nextpvr.com/beta/linux/NPVR.zip
+
+NextPVR needs a current .NET Core 3.1 runtime installation: https://dotnet.microsoft.com/download/dotnet-core/3.1
+
+The *ASP.NET Core Runtime* and *.NET Core Runtime* are both required. See the [overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for listed distributions or use the [manual install](https://docs.microsoft.com/en-us/dotnet/core/install/linux-alpine#manual-install).
+
+Other required packages may include:
+* [dtv-scan-tables](https://linuxtv.org/wiki/index.php/Dtv-scan-tables) (Arch Linux AUR: [dtv-scan-tables-git](https://aur.archlinux.org/packages/dtv-scan-tables-git/))
+* libc6 / libc6-dev / glibc
+* libgdiplus
+* ffmpeg
+
+These may also help for general device and media testing:
+* mediainfo
+* dvb-tools / v4l-utils
+* libdvbv5-0
+
+**_Manual Install_**
+
+Extract NPVR.zip to a directory like */home/user/NPVR* where *user* is the desired local account.
+
+Go into the install directory and fix ownership of NPVR's *DeviceHostLinux* files:
+```
+> cd NPVR; find . -name DeviceHostLinux -exec chmod 755 {} \;
+```
+
+**_Start the NextPVR server_** (this assumes the dotnet exports were done)
+```
+> cd ~/NPVR; dotnet ./NextPVRServer.dll
+```
+
+**_Run NPVR from an alias_** (in this example, the dotnet export is only done per session) 
+
+With NPVR and dotnet installed under the user account, use this alias (e.g. in ~/.bashrc):
+```
+alias NPVR='cd ~/NPVR;DOTNET_ROOT=~/dotnet ~/dotnet/dotnet ./NextPVRServer.dll;cd `echo $OLDPWD`'
+```
+### Known Issues
+* To use an older legacy HDHomeRun on Linux, [hdhomerun-config](https://info.hdhomerun.com/info/hdhomerun_config) is also needed.  E.g. `sudo apt install hdhomerun-config`
+* dtv-scan-tables is needed for scanning; also ensure NextPVRServer is being invoked from inside the NPVR directory
+* ATSC OTA EPG is not currently working in Linux, see [here](https://forums.nextpvr.com/showthread.php?tid=61596&pid=546667#pid546667).
