@@ -12,7 +12,7 @@ Please describe the **steps to recreate** the problem, if possible.
 
 Please **attach NextPVR logs** to your thread.  Go to Settings --> About and click Logs Files to create a zip file containing the logs.  The NextPVR forum will not accept attachments that are **larger than 2MB**.  Please use cloud storage (for example, Dropbox or OneDrive) and post a link if the log zip file is larger than 2MB.
 
-Please **attach Kodi debug logs**, or include a link in your post, if you are using Kodi, ... [Kodi Debug Logs](https://kodi.wiki/view/Log_file/Advanced)
+Please **attach Kodi debug logs**, or include a link in your post, if you are using Kodi, ... [Kodi Debug Logs](https://kodi.wiki/view/Log_file/Easy)
 
 Please **do not post snippets of log** unless you are completely sure that there is nothing before or after the snippet that might be relevant.
 
