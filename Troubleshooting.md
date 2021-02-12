@@ -2,7 +2,7 @@
 
 >
 >
-> NextPVR Server software connection errors when starting NextPVR Web App and other client apps.
+> NextPVR Server software **connection errors** when starting NextPVR Web App and other client apps.
 >
 >
 
