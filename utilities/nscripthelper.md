@@ -2,16 +2,17 @@
 
 nscripthelper can be executed from a *command or script file* or from a *command or terminal prompt*.  An *example* command file to reboot Windows is ... [here](#Reboot-Windows-Script)
 
-nscripthelper requires .NET Core from ... https://dotnet.microsoft.com/download/dotnet-core/current/runtime
+For Windows ... nscripthelper is available as a .exe in C:\Program Files\NextPVR
 
-nscripthelper.dll is located at ...
+For Linux ... nscripthelper is available as a .dll and requires .NET Core from ... https://dotnet.microsoft.com/download/dotnet-core/current/runtime 
 
-* Windows ... C:\Program Files\NextPVR
-* Linux ... TBA
+To run in Windows ...
 
-To run on Windows ...
+* "c:\program files\nextpvr\nscripthelper.exe" -pin:1234 -server:name or IP:port -options
 
-* dotnet "c:\program files\nextpvr\nscripthelper.dll" -pin:1234 -server:name or IP:port -options
+To run in Linux (if NextPVR was installed using the deb installer) ...
+
+* /opt/dotnet/dotnet /opt/nextpvr/system/NScriptHelper.dll -pin:1234 -server:name or IP:port -options
 
 The value ... 1234 ... should be replaced with the PIN Code set at [Settings ... Access](Additional-Setup#access-settings)
 
