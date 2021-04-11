@@ -51,7 +51,7 @@ As an example of ... nscripthelper ... in use, a Windows computer can be reboote
 > echo off<br>
 > REM Reboot if not recording<br>
 > cd C:"\Program Files\NextPVR"<br>
-> set NSHelper=dotnet NScriptHelper.dll -isinuse -pin:xxxx<br>
+> set NSHelper=NScriptHelper.exe -isinuse -pin:xxxx<br>
 >
 > :check<br>
 > FOR /F "tokens=*" %%i in ('%NSHelper% -isinuse') do SET condition=%%i<br>
