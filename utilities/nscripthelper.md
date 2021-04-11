@@ -45,7 +45,7 @@ nscripthelper.dll can be moved to another folder and does not need to be in, for
 
 ### Reboot Windows Script
 
-As an example of ... nscripthelper ... in use, a Windows computer can be rebooted after an EPG update is a script is stored as ... [PostUpdateEPG.bat](Scripts) ...
+As an example of ... nscripthelper ... in use, a Windows computer can be rebooted after an EPG update if a script is stored as ... [PostUpdateEPG.bat](Scripts) ...
 
 >
 > echo off<br>
