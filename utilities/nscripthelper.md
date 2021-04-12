@@ -1,5 +1,7 @@
 ### nscripthelper
 
+The nscripthelper program can be used in a batch or command or script files to perform functions that include renaming recordings and updating the EPG.
+
 nscripthelper can be executed from a *command or script file* or from a *command or terminal prompt*.  An *example* command file to reboot Windows is ... [here](#Reboot-Windows-Script)
 
 For Windows ... nscripthelper is available as a .exe in C:\Program Files\NextPVR
