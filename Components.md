@@ -13,6 +13,8 @@ var/opt/nextpvr/logs ... log files
 ##### Data Folder  
 config.xml ... stores settings.<br>
 npvr.db3 ... SQLite database that stores device, EPG and recording information.<br>  
+
+NextPVR Server stores all of the values set in the Settings Web App and all lists of Recordings and all EPG data and everything else in npvr.db3 and config.xml.  NextPVR Server can be reset to defaults by deleting npvr.db3 and config.xml.  NextPVR Server will recreate npvr.db3 and config.xml with default values when restarted ... typically by rebooting the computer.
 ##### Logs folder
 nrecord.log ... most recent log from NextPVR Server.<br>
 \*.1, *.2, *.3 ... preceding logs from NextPVR Server.<br>

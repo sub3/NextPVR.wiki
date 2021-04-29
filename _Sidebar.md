@@ -29,6 +29,7 @@
 * [Advanced Setup](advanced-setup)
   * [config.xml](advanced-setup#config.xml)
 * [Reset Password](Reset-Password)
+* [Troubleshooting](Troubleshooting)
 
 ### Using NextPVR
 #### Summary

@@ -1,17 +1,20 @@
 ### nscripthelper
 
+The nscripthelper program can be used in a batch or command or script files to perform functions that include renaming recordings and updating the EPG.
+
 nscripthelper can be executed from a *command or script file* or from a *command or terminal prompt*.  An *example* command file to reboot Windows is ... [here](#Reboot-Windows-Script)
 
-nscripthelper requires .NET Core from ... https://dotnet.microsoft.com/download/dotnet-core/current/runtime
+For Windows ... nscripthelper is available as a .exe in C:\Program Files\NextPVR
 
-nscripthelper.dll is located at ...
+For Linux ... nscripthelper is available as a .dll and requires .NET Core from ... https://dotnet.microsoft.com/download/dotnet-core/current/runtime 
 
-* Windows ... C:\Program Files\NextPVR
-* Linux ... TBA
+To run in Windows ...
 
-To run on Windows ...
+* "c:\program files\nextpvr\nscripthelper.exe" -pin:1234 -server:name or IP:port -options
 
-* dotnet "c:\program files\nextpvr\nscripthelper.dll" -pin:1234 -server:name or IP:port -options
+To run in Linux (if NextPVR was installed using the deb installer) ...
+
+* /opt/dotnet/dotnet /opt/nextpvr/system/NScriptHelper.dll -pin:1234 -server:name or IP:port -options
 
 The value ... 1234 ... should be replaced with the PIN Code set at [Settings ... Access](Additional-Setup#access-settings)
 
@@ -44,13 +47,13 @@ nscripthelper.dll can be moved to another folder and does not need to be in, for
 
 ### Reboot Windows Script
 
-As an example of ... nscripthelper ... in use, a Windows computer can be rebooted after an EPG update is a script is stored as ... [PostUpdateEPG.bat](Scripts) ...
+As an example of ... nscripthelper ... in use, a Windows computer can be rebooted after an EPG update if a script is stored as ... [PostUpdateEPG.bat](Scripts) ...
 
 >
 > echo off<br>
 > REM Reboot if not recording<br>
 > cd C:"\Program Files\NextPVR"<br>
-> set NSHelper=dotnet NScriptHelper.dll -isinuse -pin:xxxx<br>
+> set NSHelper=NScriptHelper.exe -isinuse -pin:xxxx<br>
 >
 > :check<br>
 > FOR /F "tokens=*" %%i in ('%NSHelper% -isinuse') do SET condition=%%i<br>

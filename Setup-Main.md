@@ -2,6 +2,12 @@
 
 After installing NextPVR, you can access it viewing http://localhost:8866/index.html. Initially you'll be presented with the login page. The default login is 'admin/password'.
 
+>
+>
+> The NextPVR Web App and other software may show connection errors because the NextPVR Service is slow to start ... [Troubleshooting](Troubleshooting)
+>
+>
+
 ![Login Page](images/login.png)
 
 >
