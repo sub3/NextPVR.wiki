@@ -1,20 +1,20 @@
-##Pluto TV Extra
+### Pluto TV Extra
 Pluto TV is an interesting service that can add 100's of stations to your NextPVR collection.  Check https://pluto.tv/ to see what is in your country and if that interests you can try it out as follows
 
-###Steps to install
+### Steps to install
 
-####Install Streamlink
+#### Install Streamlink
 Download and install Streamlink from https://streamlink.github.io/install.html for your platform
 
         Windows installs ensure you install for all users and copy "C:\Program Files (x86)\Streamlink\ffmpeg\ffmpeg.exe" to "C:\Program Files (x86)\Streamlink\bin"
 
-####Install Python and Python modules
+#### Install Python and Python modules
 
 Install python following these steps [Get Python](install-python)
 
 The Pluto TV extra requires that you have the require python modules
 
-- Windows as Adminstrator run
+- Windows as Administrator run
 
         pip install lxml requests
 
@@ -24,18 +24,18 @@ The Pluto TV extra requires that you have the require python modules
 
 Note: After installing applications will need to restart the NextPVR server to get the upgraded PATH
 
-####Install the PlutoTV Extra
+#### Install the PlutoTV Extra
 
 Download the following into the scripts sub-folder of the NextPVR data directory.
 - [Download:pluto.zip](extras/downloads/plutotv.zip)
 
 From there unzip the file which should create a new folder in scripts called plutotv.
 
-- For the linux users you will need to enusure this folder is writeable.  Using the deb installer that would be
+- For the Linux users you will need to ensure this folder is writable.  Using the deb installer that would be
 
         sudo chown nextpvr:nextpvr /var/opt/nextpvr/scripts/plutotv
 
-#####At this stage I recommend backing up npvr.db3 since you could get more channels then you expect.
+##### At this stage I recommend backing up npvr.db3 since you could get more channels then you expect.
 
 Change to scripts/plutotv and then run
 
@@ -47,7 +47,7 @@ Change to scripts/plutotv and then run
 
         sudo python3 pluto.py install
 
-####Install the PlutoTV EPG
+#### Install the PlutoTV EPG
 
 Pluto TV uses standard XMLTV updating in NextPVR
 
@@ -61,15 +61,15 @@ Pluto TV uses standard XMLTV updating in NextPVR
 
 - Other installs wwill be platform specific
 
-####Configure channels
+#### Configure channels
 
 If you followed you will have lots of channels.  I would review the channels in the various NextPVR Groups that were created and see which Groups interest you then in the file scripts/pluto/pluto-filter.lst change All=no and set all the groups you don't want to no as well.  You may would to go back to your backup database at this point
 
-####Configure incremental EPG update
+#### Configure incremental EPG update
 
 Starting in NextPVR 5.1.1 sub added a feature to allow incremental updates to the EPG so only the Pluto EPG gets updated.  This is important because there are only 4-6 hours of EPG updates and
 
-- For manual updates the new paramter is xmltv_update
+- For manual updates the new parameter is xmltv_update
 
 Using this options the script downloads a new XMLTV file and then updates NextPVR for channels with the Pluto XMLTV source.
 
@@ -88,4 +88,4 @@ Notes:
 - No updates will be scheduled over night (after 11pm or before 8am)
 
 
-3. After unzipping this file on linux you likely will need to change the file permission of the folder eg with the debian installer
+3. After unzipping this file on Linux you likely will need to change the file permission of the folder eg. with the Debian installer
