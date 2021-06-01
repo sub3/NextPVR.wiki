@@ -24,10 +24,10 @@ The Pluto TV extra requires that you have the require python modules
 
 Note: After installing applications will need to restart the NextPVR server to get the upgraded PATH
 
-#### Install the PlutoTV Extra
+### Install the PlutoTV Extra
 
 Download the following into the scripts sub-folder of the NextPVR data directory.
-- [Download:pluto.zip](extras/downloads/plutotv.zip)
+- [Download: Pluto Extra](extras/downloads/plutotv-withvod.zip)
 
 From there unzip the file which should create a new folder in scripts called plutotv.
 
@@ -35,7 +35,52 @@ From there unzip the file which should create a new folder in scripts called plu
 
         sudo chown nextpvr:nextpvr /var/opt/nextpvr/scripts/plutotv
 
-##### At this stage I recommend backing up npvr.db3 since you could get more channels then you expect.
+#### Install the PlutoTV VOD Extra (Optional)
+
+1. Install and clean cached information
+
+    - Windows
+
+        python pluto.py reset-vod
+
+   - Other platforms
+
+        sudo python3 pluto.py reset-vod
+
+2. Configure genres and series for viewing
+
+    Reviewing Pluto TV On Demand https://pluto.tv/on-demand before and during the selection is highly recommended
+
+    Open the file in an editor like notepad or nano and toggle yes and no
+
+    a. pluto-vod-filter.lst
+       This file contains genres and selection lists for movies
+
+    b. pluto-vod-series-filter.lst
+        This file contains loads of old series of many types
+
+
+3. Create the VOD file for NextPVR
+
+    - Windows
+
+        python pluto.py vod
+
+   - Other platforms
+
+        sudo python3 pluto.py vod
+
+4. Restart the NextPVR service
+
+5. Repeat from Step 2 as neccessary
+
+6. From time to time (or if streams aren't available) re-start from Step 1 (you can skip 2 when not modifying your preferences)
+
+
+##### You may not need to continue as most files from Pluto are available on Demand.
+
+#### Install the PlutoTV Live TV Extra (Optional)
+##### If you continue, at this stage I recommend backing up npvr.db3 since you could get more channels then you expect.
 
 Change to scripts/plutotv and then run
 
