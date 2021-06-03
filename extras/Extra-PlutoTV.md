@@ -70,11 +70,9 @@ From there unzip the file which should create a new folder in scripts called plu
 
         sudo python3 pluto.py vod
 
-4. Restart the NextPVR service
+4. Repeat from Step 2 as neccessary
 
-5. Repeat from Step 2 as neccessary
-
-6. From time to time (or if streams aren't available) re-start from Step 1 (you can skip 2 when not modifying your preferences)
+5. From time to time (or if streams aren't available) re-start from Step 1 (you can skip 2 when not modifying your preferences)
 
 
 ##### You may not need to continue as most files from Pluto are available on Demand.
