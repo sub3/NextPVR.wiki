@@ -72,7 +72,7 @@ For additional information on setting up the EPG see [TV Guide](Setup-EPG)
 The extra may not work if you use a VPN since locast.org uses your IP to geo-locate your market area.  If you have troubles with this addon open a new thread on the [NextPVR Extras sub-forum](https://forums.nextpvr.com/forumdisplay.php?fid=64)
 
 ## Download
-
+- [locast-0.7.2.zip](extras/downloads/locast-0.7.2.zip)
 - [locast-0.7.0.zip](extras/downloads/locast-0.7.0.zip)
 
 #### Changelog
