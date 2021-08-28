@@ -47,6 +47,11 @@ Change to scripts/locast directory and run
 
         sudo python3 locast.py install
 
+        Note with the deb installer ensure that the nextpvr user has r/w to locast.ini this is prefered
+
+        sudo -u nextpvr python3 locast.py install
+
+
 #### Install the Locast EPG
 
 You have mulitple choices for getting EPG Source for Locast channels, the Extra does downloading an XMLTV file listing but if you like Schedules Direct or other alternative XMLTV source those will work too.
@@ -72,11 +77,12 @@ For additional information on setting up the EPG see [TV Guide](Setup-EPG)
 The extra may not work if you use a VPN since locast.org uses your IP to geo-locate your market area.  If you have troubles with this addon open a new thread on the [NextPVR Extras sub-forum](https://forums.nextpvr.com/forumdisplay.php?fid=64)
 
 ## Download
-- [locast-0.8.0.zip](extras/downloads/locast-0.8.0.zip)
+- [locast-0.9.4.zip](extras/downloads/locast-0.9.4.zip)
 
 #### Changelog
 
-2021-08-05 v0.8.0 Login change
-2021-07-30 v0.7.3 Add Milwaukee
-2021-07-29 v0.7.2 Add markets
+2021-08-27 v0.9.4 Use approved client ID\
+2021-08-05 v0.8.0 Login change\
+2021-07-30 v0.7.3 Add Milwaukee\
+2021-07-29 v0.7.2 Add markets\
 2021-04-30 v0.7.0 First wiki release
