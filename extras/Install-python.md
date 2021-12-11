@@ -37,25 +37,25 @@ From https://www.python.org/downloads/  Download the current Windows installer (
 
 2. To ensure python is working run the command
 
-    ```python -V ```
+    ```python --version ```
 
     Then run the command
 
-    ```pip list -v ```
+    ```pip list --version ```
 
-    This will go through some configuration. Then run aing
+    This will go through some configuration. Then run again
 
-    ```pip list -v ```
+    ```pip list --version ```
 
     It should display at least two modules stored in the install location
 
 3. Run this command ton install the required modules
 
-    ```pip install lxml requests m3u8```
+    ```pip install lxml requests m3u8 ```
 
 4. Run the command
 
-    ```pip list -v ```
+    ```pip list --version ```
 
     Ensure the added modules are not in the user folder
 
@@ -63,7 +63,7 @@ From https://www.python.org/downloads/  Download the current Windows installer (
 
 Python3 is usually pre-installed, if not follow the instruction on your distro
 
-Run python3 -V to confirm.
+Run python3 --version to confirm.
 
 To add modules install them as sudo so the server can see them
 

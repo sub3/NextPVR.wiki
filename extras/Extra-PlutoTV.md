@@ -37,6 +37,17 @@ From there unzip the file which should create a new folder in scripts called plu
 
 #### Install the PlutoTV VOD Extra (Optional)
 
+The Pluto TV VOD extra requires an addition python module
+
+- Windows as Administrator run
+
+        pip install beautifulsoup4
+
+- other platforms
+
+        sudo pip3 install beautifulsoup4
+
+
 1. Install and clean cached information
 
     - Windows
