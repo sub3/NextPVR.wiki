@@ -6,7 +6,7 @@ They have a widescreen aspect ratio of approx 16:9 and a size of 360x200 pixels 
 
 The pack includes icons for TV and Radio and Local channels
 
-[Download:TV-and-Radio-Logos.zip (v5 - 20200521)](utilities/downloads/TV-and-Radio-Logos.zip).
+[Download:TV-and-Radio-Logos.zip (v20220222)](utilities/downloads/TV-and-Radio-Logos.zip).
 
 Un-zip the files and place the **.png image files** in your Media\Channels ... [Folder](Components)
 
