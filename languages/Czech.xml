@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Translations>
+  <Translation original="TV Guide" translated="TV program"/>
+  <Translation original="Recordings" translated="Záznamy"/>
+  <Translation original="Live TV" translated="Sledovat TV"/>
+  <Translation original="Music" translated="Audio"/>
+  <Translation original="Videos" translated="Video"/>
+  <Translation original="Pictures" translated="Fotografie"/>
+  <Translation original="Exit" translated="Ukončení"/>
+
+  <Translation original="Back" translated="Zpět"/>
+  <Translation original="View" translated="Pohled"/>
+  <Translation original="Delete" translated="Smazat"/>
+  <Translation original="Sort" translated="Řazení"/>
+   <Translation original="Sorting A-Z" translated="Řazení A-Z"/>
+   <Translation original="Sorting Z-A" translated="Řazení Z-A"/>
+   <Translation original="Sorting By Date" translated="Řazení dle data"/>
+   <Translation original="Sorting By Date Descending" translated="Řazení dle data sestupně"/>
+  <Translation original="Man-Rec" translated="Ruč.záz."/>
+  <Translation original="Playlist" translated="Playlist"/>
+   <Translation original="No music playlist is active" translated="Žádný playlist není aktivní"/>
+
+  <Translation original="Shuffle" translated="Opakovat"/>
+
+  *<Translation original="Do want to resume or restart playback of:" translated="V minulosti jste toto video již sledovali. Pokračovat v místě přerušení nebo spustit video od začátku (Restart)?"/>
+   <Translation original="Resume" translated="Pokračovat"/>
+
+  <Translation original="Cancel" translated="Storno"/>
+
+  *<Translation original="Are you sure you want to delete" translated="Chcete opravdu vymazat:"/>
+
+  <Translation original="File:" translated="Pol.:"/>
+
+  <Translation original="What's New" translated="Nové"/>
+  <Translation original="Pending Recordings" translated="Naplánované záznamy"/>
+  <Translation original="Recurring Recordings" translated="Periodické záznamy"/>
+  <Translation original="Conflicts" translated="Konflikty"/>
+  <Translation original="Ready Recordings" translated="Připraveno"/>
+
+  <Translation original="No drive containing a DVD was found" translated="Nebyla nalezena žádná jednotka s vloženým DVD diskem"/>
+
+
+</Translations>

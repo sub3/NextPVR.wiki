@@ -1,18 +1,35 @@
 ### Components
 
-#### Folders
-##### Windows  
+#### Data Folder Location
+##### Windows
 C:\Users\Public\NPVR-data ... data files including channel icons and show art.<br>
 C:\Users\Public\NPVR-data\logs .... log files
 ##### Linux ... when NextPVR Server installed with deb installer
-var/opt/nextpvr ... data files including channel icons and show art.<br>
-var/opt/nextpvr/logs ... log files  
+/var/opt/nextpvr ... data files including channel icons and show art.<br>
+/var/opt/nextpvr/logs ... log files
+
+##### Docker
+
+Note: config is the folder a user maps for config.
+
+/config ... data files including channel icons and show art.<br>
+/config/logs ... log files
+##### Others ... TBA
+
+#### Program Folder Location
+##### Windows
+C:\Program Files\NextPVR
+##### Linux ... when NextPVR Server installed with deb installer
+/opt/nextpvr/system
+##### Docker (included)
+/apps
+
 ##### Others ... TBA
 
 #### Files
-##### Data Folder  
+##### Data Folder
 config.xml ... stores settings.<br>
-npvr.db3 ... SQLite database that stores device, EPG and recording information.<br>  
+npvr.db3 ... SQLite database that stores device, EPG and recording information.<br>
 
 NextPVR Server stores all of the values set in the Settings Web App and all lists of Recordings and all EPG data and everything else in npvr.db3 and config.xml.  NextPVR Server can be reset to defaults by deleting npvr.db3 and config.xml.  NextPVR Server will recreate npvr.db3 and config.xml with default values when restarted ... typically by rebooting the computer.
 ##### Logs folder
@@ -46,5 +63,3 @@ NextPVR Server ...
 * **Schedules recordings** at the end of each TV Guide update process.
 
 * **Transcodes video** from recordings and Live TV to create a video stream that can play in web browser software.
-
- 

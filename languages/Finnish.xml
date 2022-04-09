@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<Translations>
+  <Translation original="ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890" translated="ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ1234567890" /> 
+  <Translation original="Live TV" translated="Katso TV:tä"/>
+  <Translation original="Watch Live TV" translated="Katso TV:tä"/>
+  <Translation original="TV Guide" translated="TV-Opas"/>
+  <Translation original="Search" translated="Etsi"/>
+  <Translation original="Recordings" translated="Tallennukset"/>
+  <Translation original="Videos" translated="Videot"/>
+  <Translation original="Music" translated="Musiikki"/>
+  <Translation original="DVD" translated="DVD"/>
+  <Translation original="Exit" translated="Sulje"/>
+  <Translation original="System" translated="Järjestelmä" /> 
+  <Translation original="Pictures" translated="Valokuvat"/>
+  <Translation original="Close" translated="Sulje"/>
+  <Translation original="Quick Record" translated="Pikatallennus"/>
+  <Translation original="Record" translated="Tallenna"/>
+  <Translation original="Find All" translated="Hae Kaikki"/>
+  <Translation original="Watch" translated="Katso"/>
+  <Translation original="Play" translated="Toista"/>
+  <Translation original="Update" translated="Muokkaa"/>
+  <Translation original="Unwatch" translated="Peruuta Katso"/>
+  <Translation original="...please wait..." translated="...odota hetki..."/>
+  <Translation original="CH:" translated="Kanava:"/>
+  <Translation original="Disabled" translated="Pois käytöstä"/>
+  <Translation original="DVB Subtitles [fin]" translated="DVB Teksti [Suomi]"/>
+  <Translation original="Middle" translated="Keskimmäinen"/>
+  <Translation original="Group" translated="Ryhmä"/>
+  <Translation original="All Channels" translated="Kaikki Kanavat"/>
+  <Translation original="Digital Channels" translated="Digitaaliset Kanavat"/>
+  <Translation original="DVB-C Channels" translated="DVB-C Kanavat"/>
+  <Translation original="What's New" translated="Uudet"/>
+  <Translation original="Pending Recordings" translated="Tulevat"/>
+  <Translation original="Recurring Recordings" translated="Toistuvat"/>
+  <Translation original="Conflicts" translated="Ristiriitoja"/>
+  <Translation original="Ready Recordings" translated="Valmiit Tallenteet"/>
+  <Translation original="Archive Target Folder:" translated="Arkistokansio"/>
+  <Translation original="All" translated="Kaikki"/>
+  <Translation original="File:" translated="Tied.:"/>
+  <Translation original="Back" translated="Takaisin"/>
+  <Translation original="Return" translated="Palaa"/>
+  <Translation original="Sort" translated="Järjestä"/>
+  <Translation original="Sorting A-Z" translated="Järjestä A-Z" /> 
+  <Translation original="Sorting Z-A" translated="Järjestä Z-A" /> 
+  <Translation original="Sorting By Date" translated="Järjestä pvm:n mukaan" /> 
+  <Translation original="Sorting By Date Descending" translated="Järjestä pvm:n mukaan, uusin ensin" /> 
+  <Translation original="Filter" translated="Suodata"/>
+  <Translation original="Man-Rec" translated="Man-Tall."/>
+  <Translation original="Manual Recording" translated="Manuaalinen tallennus"/>
+  <Translation original="Recording Type:" translated="Tallennus tapa"/>
+  <Translation original="Channel:" translated="Kanava"/>
+  <Translation original="Name:" translated="Nimi:"/>
+  <Translation original="Date:" translated="Pvm:"/>
+  <Translation original="Start Time:" translated="Aloitusaika:"/>
+  <Translation original="End Time:" translated="Lopetusaika:"/>
+  <Translation original="Pre-Padding:" translated="Aloita ennen:"/>
+  <Translation original="Post-Padding:" translated="Jatka jälkeen:"/>
+  <Translation original="Keep:" translated="Säilytä:"/>
+  <Translation original="Advance Rules:" translated="Lisäsäännöt:"/>
+  <Translation original="Today" translated="Tänään"/>
+  <Translation original="Tomorrow" translated="Huomenna"/>
+  <Translation original="Record Once" translated="Tallenna kerran"/>
+  <Translation original="Record Daily" translated="Tallenna Joka Päivä"/>
+  <Translation original="Record Weekly" translated="Tallenna Viikottain"/>
+  <Translation original="Record Week Days (Monday-Friday)" translated="Tallenna Maanantai - Perjantai"/>
+  <Translation original="Record Weekends (Sturday, Sunday)" translated="Tallenna Lauantai, Sunnuntai"/>
+  <Translation original="Default" translated="Oletus"/>
+  <Translation original="Directory:" translated="Kansio:"/>
+  <Translation original="minute" translated="minuutti"/>
+  <Translation original="minutes" translated="minuuttia"/>
+  <Translation original="All Recordings" translated="Kaikki tallennukset"/>
+  <Translation original="recording" translated="tallennus"/>
+  <Translation original="recordings" translated="tallennusta"/>
+  <Translation original="Latest Recording:" translated="Viimeisin Tallennus:"/>
+  <Translation original="Recurring" translated="Toistuva"/>
+  <Translation original="Pending" translated="Tulossa"/>
+  <Translation original="Recording" translated="Tallentaa"/>
+  <Translation original="None" translated="Ei mitään"/>
+  <Translation original="Cancel" translated="Peruuta"/>
+  <Translation original="Record Season (NEW episodes on this channel)" translated="Tallenna UUDET jaksot"/>
+  <Translation original="Record Season (All episodes on this channel)" translated="Tallenna Kaikki Jaksot"/>
+  <Translation original="Record Season (Daily, this timeslot)" translated="Tallenna Päivittäin, samaan aikaan"/>
+  <Translation original="Record Season (Weekly, this timeslot)" translated="Tallenna Viikkottain, samaan aikaan"/>
+  <Translation original="Record Season (Monday-Friday, this timeslot)" translated="Tallenna Maanantai-Perjantai, samaan aikaan"/>
+  <Translation original="Record Season (Weekends, this timeslot)" translated="Tallenna Viikonloppuina, samaan aikaan"/>
+  <Translation original="Record All Episodes, All Channels" translated="Tallenna Kaikki Jaksot, Kaikilta Kanavilta"/>
+  <Translation original="All New Episodes" translated="Kaikki Uudet Jaksot"/>
+  <Translation original="All Episodes" translated="Kaikki Jaksot"/>
+  <Translation original="View" translated="Näkymä"/>
+  <Translation original="Playlist" translated="Toistolista"/>
+  <Translation original="No music playlist is active" translated="Ei aktiivista soittolistaa"/>
+  <Translation original="Shuffle" translated="Sekoita"/>
+  <Translation original="Delete" translated="Poista"/>
+  <Translation original="Are you sure you want to delete" translated="Poistetaanko" /> 
+  <Translation original="MetaData" translated="Lisätiedot"/>
+  <Translation original="No drive containing a DVD was found" translated="Ei löytynyt levyasemaa jossa on DVD" />
+  <Translation original="Do want to resume or restart playback of:" translated="Jatketaanko toistoa vai aloitetaanko alusta?" /> 
+  <Translation original="Resume" translated="Jatka" /> 
+<!-- System Plugin Translation Begin -->
+  <Translation original="Update EPG" translated="Päivitä EPG"/>
+  <Translation original="View" translated="NÃ¤kymÃ¤"/>
+  <Translation original="Power" translated="Virta"/>
+  <Translation original="Activity:" translated="Tehtävät:"/>
+  <Translation original="System status:" translated="Järjestelmän tila:"/>
+  <Translation original="No tuners active" translated="Ei aktiivisia virittimiä"/>
+  <Translation original="Requesting EPG update event..." translated="EPG päivitetään..."/>
+  <Translation original="Running UpdateEPG.bat" translated="Suoritetaan UpdateEPG.bat"/>
+  <Translation original="Updating recording schedule" translated="Päivitetään tallennusajoitukset"/>
+  <Translation original="Shutdown" translated="Sammuta"/>
+  <Translation original="Restart" translated="Käynnistä uudelleen"/>
+  <Translation original="Sleep" translated="Lepotila"/>
+  <Translation original="Hibernate" translated="Horrostila"/>
+<!-- Wheather Plugin Translation Begin -->
+  <Translation original="Weather" translated="Sää"/>
+  <Translation original="View the weather forecast" translated="Katso viimeisin säätiedotus"/>
+  <Translation original="Current" translated="Tämänhetkinen"/>
+  <Translation original="Overview" translated="Yhteenveto"/>
+  <Translation original="Maps" translated="Kartat"/>
+  <Translation original="Forecast" translated="Ennuste"/>
+  <Translation original="Day Forecast" translated="Päivän Ennuste"/>
+  <Translation original="Details" translated="Lisätiedot"/>
+  <Translation original="Update Time" translated="Päivitetty"/>
+  <Translation original="Current:" translated="Nyt:"/>
+  <Translation original="Forecast:" translated="Ennuste:"/>
+  <Translation original="Day:" translated="Päivä:"/>
+  <Translation original="Night:" translated="Yö:"/>
+  <Translation original="Night:" translated="Yö:"/>
+  <Translation original="Add" translated="Lisää"/>
+  <Translation original="Remove" translated="Poista"/>
+  <Translation original="Cannot Remove Area From Weather List" translated="Ei voi poistaa luettelosta"/>
+  <Translation original="There is only one item in the weather list so it can not be removed." translated="Tämä on ainoa luettelossa, eikä sitä voi poistaa."/>
+  <Translation original="Previous Day" translated="Edellinen päivä"/>
+  <Translation original="Next Day" translated="Seuraava päivä"/>
+  <Translation original="Previous Map" translated="Edellinen kartta"/>
+  <Translation original="Next Map" translated="Seuraava kartta"/>
+  <Translation original="Tonight" translated="Tänä iltana"/>
+  <Translation original="Tomorrow" translated="Huomenna"/>
+  <Translation original="Tomorrow night" translated="Huomisiltana"/>
+  <Translation original="Sunday" translated="Sunnuntai"/>
+  <Translation original="Monday" translated="Maanantai"/>
+  <Translation original="Tuesday" translated="Tiistai"/>
+  <Translation original="Wednesday" translated="Keskiviikko"/>
+  <Translation original="Thursday" translated="Torstai"/>
+  <Translation original="Friday" translated="Perjantai"/>
+  <Translation original="Saturday" translated="Lauantai"/>
+  <Translation original="Sun " translated="Su "/>
+  <Translation original="Mon " translated="Ma "/>
+  <Translation original="Tue " translated="Ti "/>
+  <Translation original="Wed " translated="Ke "/>
+  <Translation original="Thu " translated="To "/>
+  <Translation original="Fri " translated="Pe "/>
+  <Translation original="Sat " translated="La "/>
+  <Translation original="Weather for" translated="Sää"/>
+  <Translation original="Forecast for" translated="Ennuste"/>
+  <Translation original="Today" translated="Tänään"/>
+  <Translation original="Today in " translated="Tänään "/>
+  <Translation original="Satellite for " translated="Sateliittikuva "/>
+  <Translation original="RealFeel®:" translated="Tuntuu iholla"/>
+  <Translation original="Sunny" translated="Aurinkoista"/>
+  <Translation original="T-storms" translated="Ukkosmyrsky"/>
+  <Translation original="Dewpoint:" translated="Kastepiste"/>
+  <Translation original="Wind:" translated="Tuuli"/>
+  <Translation original="Humidity:" translated="Ilmankosteus"/>
+  <Translation original="Pressure:" translated="Ilmanpaine"/>
+  <Translation original="UV Index:" translated="UV-säteily"/>
+  <Translation original="Precipitation:" translated="Sademäärä"/>
+  <Translation original="Precip:" translated="Sadem."/>
+  <Translation original="Visibility:" translated="Näkyvyys"/>
+  <Translation original="Sunrise:" translated="¤ nousee"/>
+  <Translation original="Sunset:" translated="¤ laskee"/>
+  <Translation original="Moon phase:" translated="Kuun vaihe"/>
+  <Translation original="First" translated="1. neljännes"/>
+  <Translation original="Full" translated="Täysikuu"/>
+  <Translation original="Last" translated="3. neljännes"/>
+  <Translation original="New" translated="Uusikuu"/>
+  <Translation original="Hi:" translated="Ylin"/>
+  <Translation original="Lo:" translated="Alin"/>
+  <Translation original="Showers" translated="Sateet"/>
+  <Translation original="PM Showers" translated="Iltapäivä"/>
+  <Translation original="AM Showers" translated="Aamupäivä"/>
+  <Translation original="Fog" translated="Sumua"/>
+  <Translation original="Partly Cloudy" translated="Pilvistä"/>
+  <Translation original="Mostly Sunny" translated="Aurinkoista"/>
+  <Translation original="Chance of Rain:" translated="Sateen mahdollisuus"/>
+  <Translation original="Detailed Forecast:" translated="5:n vrk:n sää"/>
+  <Translation original="Precipitation" translated="Sademäärä"/>
+  <Translation original="Next City" translated="Seuraava kaupunki"/>
+  <Translation original="Main Menu" translated="Pää valikko"/>
+<!-- Wheather Plugin Translation End -->
+</Translations>
+

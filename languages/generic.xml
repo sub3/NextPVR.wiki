@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Translations>
+  <Translation original="+24HRS" translated="+24HRS"/>
+  <Translation original="-24HRS" translated="-24HRS"/>
+  <Translation original="0 - All Channels" translated="0 - All Channels"/>
+  <Translation original="ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890" translated="ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"/>
+  <Translation original="Advance Rules:" translated="Advance Rules:"/>
+  <Translation original="All" translated="All"/>
+  <Translation original="All Channels" translated="All Channels"/>
+  <Translation original="All Episodes" translated="All Episodes"/>
+  <Translation original="All New" translated="All New"/>
+  <Translation original="All New Episodes" translated="All New Episodes"/>
+  <Translation original="All Recordings" translated="All Recordings"/>
+  <Translation original="Any Channel" translated="Any Channel"/>
+  <Translation original="Archive Target Folder:" translated="Archive Target Folder:"/>
+  <Translation original="Archive" translated="Archive"/>
+  <Translation original="Are you sure you want to delete folder:" translated="Are you sure you want to delete folder:"/>
+  <Translation original="Are you sure you want to delete this recording?" translated="Are you sure you want to delete this recording?"/>
+  <Translation original="Are you sure you want to delete:" translated="Are you sure you want to delete:"/>
+  <Translation original="Are you sure you want to forget this recording?" translated="Are you sure you want to forget this recording?"/>
+  <Translation original="[Cancel - do nothing]" translated="[Cancel - do nothing]"/>
+  <Translation original="Cancel" translated="Cancel"/>
+  <Translation original="Channel:" translated="Channel:"/>
+  <Translation original="Close" translated="Close"/>
+  <Translation original="Conflicts" translated="Conflicts"/>
+  <Translation original="Daily" translated="Daily"/>
+  <Translation original="Date:" translated="Date:"/>
+  <Translation original="[Default]" translated="[Default]"/>
+  <Translation original="Default" translated="Default"/>
+  <Translation original="Delete" translated="Delete"/>
+  <Translation original="Details" translated="Details"/>
+  <Translation original="Directory:" translated="Directory:"/>
+  <Translation original="Disable" translated="Disable"/>
+  <Translation original="[DISABLED]" translated="[DISABLED]"/>
+  <Translation original="Do you want to resume or restart playback of:" translated="Do you want to resume or restart playback of:"/>
+  <Translation original="Done" translated="Done"/>
+  <Translation original="Dont record" translated="Dont record"/>
+  <Translation original="End Time:" translated="End Time:"/>
+  <Translation original="Exit" translated="Exit"/>
+  <Translation original="File:" translated="File:"/>
+  <Translation original="Filter" translated="Filter"/>
+  <Translation original="Filtering to:" translated="Filtering to:"/>
+  <Translation original="Find All" translated="Find All"/>
+  <Translation original="Forget" translated="Forget"/>
+  <Translation original="Group" translated="Group"/>
+  <Translation original="Keep:" translated="Keep:"/>
+  <Translation original="Keyword Recording" translated="Keyword Recording"/>
+  <Translation original="Keyword" translated="Keyword"/>
+  <Translation original="Keyword:" translated="Keyword:"/>
+  <Translation original="Latest Recording:" translated="Latest Recording:"/>
+  <Translation original="Listen" translated="Listen"/>
+  <Translation original="Live TV" translated="Live TV"/>
+  <Translation original="Man-Rec" translated="Man-Rec"/>
+  <Translation original="Manual Recording" translated="Manual Recording"/>
+  <Translation original="Menu" translated="Menu"/>
+  <Translation original="MetaData" translated="MetaData"/>
+  <Translation original="min" translated="min"/>
+  <Translation original="minute" translated="minute"/>
+  <Translation original="minutes" translated="minutes"/>
+  <Translation original="Music" translated="Music"/>
+  <Translation original="Name:" translated="Name:"/>
+  <Translation original="No channels in this group. Switching to 'All Channels'" translated="No channels in this group. Switching to 'All Channels'"/>
+  <Translation original="No music playlist is active" translated="No music playlist is active"/>
+  <Translation original="No other matching shows found." translated="No other matching shows found."/>
+  <Translation original="None" translated="None"/>
+  <Translation original="OK" translated="OK"/>
+  <Translation original="Originally aired:" translated="Originally aired:"/>
+  <Translation original="Page Down" translated="Page Down"/>
+  <Translation original="Page Up" translated="Page Up"/>
+  <Translation original="Pending" translated="Pending"/>
+  <Translation original="Pending Recordings" translated="Pending Recordings"/>
+  <Translation original="Pictures" translated="Pictures"/>
+  <Translation original="Play" translated="Play"/>
+  <Translation original="Playlist" translated="Playlist"/>
+  <Translation original="Post-Padding:" translated="Post-Padding:"/>
+  <Translation original="Pre-Padding:" translated="Pre-Padding:"/>
+  <Translation original="Quality:" translated="Quality:"/>
+  <Translation original="Quick Record" translated="Quick Record"/>
+  <Translation original="Ready Recordings" translated="Ready Recordings"/>
+  <Translation original="Record All Episodes, All Channels" translated="Record All Episodes, All Channels"/>
+  <Translation original="Record" translated="Record"/>
+  <Translation original="Record Any Day" translated="Record Any Day"/>
+  <Translation original="Record Daily" translated="Record Daily"/>
+  <Translation original="Record Once" translated="Record Once"/>
+  <Translation original="Record Season (All episodes on this channel)" translated="Record Season (All episodes on this channel)"/>
+  <Translation original="Record Season (Daily, this timeslot)" translated="Record Season (Daily, this timeslot)"/>
+  <Translation original="Record Season (Monday-Friday, this timeslot)" translated="Record Season (Monday-Friday, this timeslot)"/>
+  <Translation original="Record Season (NEW episodes on this channel)" translated="Record Season (NEW episodes on this channel)"/>
+  <Translation original="Record Season (Weekends, this timeslot)" translated="Record Season (Weekends, this timeslot)"/>
+  <Translation original="Record Season (Weekly, this timeslot)" translated="Record Season (Weekly, this timeslot)"/>
+  <Translation original="Record Week Days (Monday-Friday)" translated="Record Week Days (Monday-Friday)"/>
+  <Translation original="Record Weekends (Saturday, Sunday)" translated="Record Weekends (Saturday, Sunday)"/>
+  <Translation original="Record Weekly" translated="Record Weekly"/>
+  <Translation original="recording" translated="recording"/>
+  <Translation original="recordings" translated="recordings"/>
+  <Translation original="Recordings" translated="Recordings"/>
+  <Translation original="Recording Type:" translated="Recording Type:"/>
+  <Translation original="Recurring" translated="Recurring"/>
+  <Translation original="Recurring Recordings" translated="Recurring Recordings"/>
+  <Translation original="Resume" translated="Resume"/>
+  <Translation original="Scheduler" translated="Scheduler"/>
+  <Translation original="Search" translated="Search"/>
+  <Translation original="Shuffle" translated="Shuffle"/>
+  <Translation original="Sorting A-Z" translated="Sorting A-Z"/>
+  <Translation original="Sorting By Date Descending" translated="Sorting By Date Descending"/>
+  <Translation original="Sorting By Date" translated="Sorting By Date"/>
+  <Translation original="Sorting Z-A" translated="Sorting Z-A"/>
+  <Translation original="Sort" translated="Sort"/>
+  <Translation original="Sorting By Priority" translated="Sorting By Priority"/>
+  <Translation original="Sorting By Priority Descending" translated="Sorting By Priority Descending"/>
+  <Translation original="Start Time:" translated="Start Time:"/>
+  <Translation original="This recording was watched to completion. Would you like to delete this recording?" translated="This recording was watched to completion. Would you like to delete this recording?"/>
+  <Translation original="Today" translated="Today"/>
+  <Translation original="Tomorrow" translated="Tomorrow"/>
+  <Translation original="TV Guide" translated="TV Guide"/>
+  <Translation original="Update" translated="Update"/>
+  <Translation original="Updating Recording Schedule" translated="Updating Recording Schedule"/>
+  <Translation original="Unable to connect to the remote server" translated="Unable to connect to the remote server"/>
+  <Translation original="Unable to delete recording. File may be in use." translated="Unable to delete recording. File may be in use."/>
+  <Translation original="Unwatch" translated="Unwatch"/>
+  <Translation original="Videos" translated="Videos"/>
+  <Translation original="View" translated="View"/>
+  <Translation original="Watch" translated="Watch"/>
+  <Translation original="What&apos;s New" translated="What&apos;s New"/>
+</Translations>

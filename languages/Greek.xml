@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="ISO-8859-7" ?>
+<Translations>
+  <Translation original="TV Guide" translated="Οδηγός TV"/>
+  <Translation original="Recordings" translated="Μαγνητοσκοπημένα Προγράμματα"/>
+  <Translation original="Live TV" translated="Ζωντανή Τηλεόραση"/>
+  <Translation original="Music" translated="Μουσική"/>
+  <Translation original="Videos" translated="Ταινίες"/>
+  <Translation original="Pictures" translated="Φωτογραφίες"/>
+  <Translation original="Exit" translated="Έξοδος"/>
+  <Translation original="Back" translated="Επιστροφή"/>
+  <Translation original="View" translated="Επισκόπηση"/>
+  <Translation original="Delete" translated="Διαγραφή"/>
+  <Translation original="Sort" translated="Ταξινόμηση"/>
+  <Translation original="Sorting A-Z" translated="Αύξουσα Ταξινόμηση"/>
+  <Translation original="Sorting Z-A" translated="Φθίνουσα Ταξινόμηση"/>
+  <Translation original="Sorting By Date" translated="Αύξουσα Ταξινόμηση βάσει ημ/νίας"/>
+  <Translation original="Sorting By Date Descending" translated="Φθίνουσα Ταξινόμηση βάσει ημ/νίας"/>
+  <Translation original="Man-Rec" translated="Χειροκίνητη Εγγραφή"/>
+  <Translation original="Playlist" translated="Λίστα Τραγουδιών"/>
+  <Translation original="No music playlist is active" translated="Καμμία Ενεργή Λίστα Τραγουδιών"/>
+  <Translation original="Shuffle" translated="Ανακάτεμα"/>
+  *
+  <Translation original="Do want to resume or restart playback of:" translated="Θέλετε να συνεχίσετε ή να επανεκκινήσετε την αναπαραγωγή του:"/>
+  <Translation original="Resume" translated="Συνέχεια"/>
+  <Translation original="Cancel" translated="Ακύρωση"/>
+  *
+  <Translation original="Are you sure you want to delete" translated="Είστε σίγουροι για την διαγραφή"/>
+  <Translation original="File:" translated="Αρχείο:"/>
+  <Translation original="What's New" translated="Νέα"/>
+  <Translation original="Pending Recordings" translated="Εκκρεμείς Εγγραφές"/>
+  <Translation original="Recurring Recordings" translated="Επαναλαμβανόμενες Εγγραφές"/>
+  <Translation original="Conflicts" translated="Αντιφάσεις"/>
+  <Translation original="Ready Recordings" translated="Έτοιμες Εγγραφές"/>
+  <Translation original="No drive containing a DVD was found" translated="Δεν βρέθηκε DVD drive"/>
+
+  <Translation original="Close" translated="Κλείσιμο"/>
+  <Translation original="Quick Record" translated="Γρήγορη Εγγραφή"/>
+  <Translation original="Record" translated="Εγγραφή"/>
+  <Translation original="Find All" translated="Εύρεση Όλων"/>
+  <Translation original="Watch" translated="Παρακολούθηση"/>
+  <Translation original="Play" translated="Αναπαραγωγή"/>
+  <Translation original="Update" translated="Ενημέρωση"/>
+  <Translation original="Unwatch" translated="Ακύρωση ΠΑρακολούθησης"/>
+
+  <Translation original="Group" translated="Ομάδα"/>
+  <Translation original="All Channels" translated="Όλα τα Κανάλια"/>
+
+  <Translation original="Recording Type:" translated="Είδος Εγγραφής:"/>
+  <Translation original="Channel:" translated="Κανάλι:"/>
+  <Translation original="Name:" translated="Όνομα:"/>
+  <Translation original="Date:" translated="Ημ/νία:"/>
+  <Translation original="Start Time:" translated="Έναρξη:"/>
+  <Translation original="End Time:" translated="Λήξη:"/>
+  <Translation original="Pre-Padding:" translated="Χρόνος εγγραφής πριν την έναρξη:"/>
+  <Translation original="Post-Padding:" translated="Χρόνος εγγραφής μετά τη λήξη:"/>
+  <Translation original="Keep:" translated="Διατήρηση:"/>
+  <Translation original="Advance Rules:" translated="Αρχικοί Κανόνες:"/>
+  <Translation original="Today" translated="Σήμερα"/>
+  <Translation original="Tomorrow" translated="Αύριο"/>
+
+  <Translation original="Record Once" translated="Εγγραφή άπαξ"/>
+  <Translation original="Record Daily" translated="Εγγραφή καθημερινά"/>
+  <Translation original="Record Weekly" translated="Εγγραφή εβδομαδιαία"/>
+  <Translation original="Record Week Days (Monday-Friday)" translated="Εγγραφή καθημερινές"/>
+  <Translation original="Record Weekends (Sturday, Sunday)" translated="Εγγραφή Σαββατοκύριακου"/>
+
+  <Translation original="Record Season (NEW episodes on this channel)" translated="Εγγραφή νέων επεισοδίων της σαιζόν"/>
+  <Translation original="Record Season (All episodes on this channel)" translated="Εγγραφή όλων των επεισοδίων του καναλιού"/>
+  <Translation original="Record Season (Daily, this timeslot)" translated="Εγγραφή καθημερινά, αυτή τη χρονική περίοδο"/>
+  <Translation original="Record Season (Weekly, this timeslot)" translated="Εγγραφή εβδομαδιαία, αυτή τη χρονική περίοδο"/>
+  <Translation original="Record Season (Monday-Friday, this timeslot)" translated="Εγγραφή καθημερινές, αυτή τη χρονική περίοδο"/>
+  <Translation original="Record Season (Weekends, this timeslot)" translated="Εγγραφή Σαββατοκύριακου, αυτή τη χρονική περίοδο"/>
+  <Translation original="Record All Episodes, All Channels" translated="Εγγραφή όλων των επεισοδίων, όλων των καναλιών"/>
+  <Translation original="All New Episodes" translated="Όλα τα νέα επεισόδια"/>
+  <Translation original="All Episodes" translated="Όλα τα επεισόδια"/>
+
+</Translations>
