@@ -6,9 +6,16 @@ NextEnd is a command line tool designed to monitor sports recordings and extend 
 
 ## Downloading and Installing
 
-The latest version of the NextEnd utility is v3.0.7317.27040
+The latest version of the NextEnd utility is v3.0.8132.33185
 
-[Download NextEndV5 Release Candidate](utilities/downloads/NextEndV5~rc.zip)
+[Download Current Version](utilities/downloads/NextEnd-220407.zip)
+
+[NextEndV5 Release Candidate](utilities/downloads/NextEndV5~rc.zip)
+
+
+### Installing
+
+Follow the instructions here https://forums.nextpvr.com/showthread.php?tid=59658&pid=525738#pid525738
 
 #### Windows
 
@@ -68,6 +75,8 @@ Note this is port of the the
 
 
 ```
+v3.0.8132.33185 (April 2022) Update for V5.2.7
+
 v3.0.7317.27040 Release candiate for V5 netcore version
 
 
