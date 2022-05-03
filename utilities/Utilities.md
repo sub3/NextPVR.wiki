@@ -6,6 +6,7 @@ List of Utilites
 * [Cut Chuck](CutChunk) ... Cut a segment from a video file.
 * [Filter Check](FilterCheck) ... Create report on tuner devices and drivers.
 * [NextEnd](NextEnd) ... Automatically extend a recording for a sport or other event that overruns its timeslot.
+* [NextTool](NextTool) ... CLI tool to import recordings and and manage NextPVR media
 * [NextTVPI](NextTVPI) ... Create recordings from tvpi files (eg Titan TV).
 * [NScriptHelper](nscripthelper) ... Pass commands to NextPVR Server from a batch file or command prompt.
 * [WindowsDesktopGadget](WindowsDesktopGadget) ... Shows NextPVR status and other info.
