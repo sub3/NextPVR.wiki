@@ -7,9 +7,11 @@ NextTool is a command line utility designed to allow a user to:
 - clean up media/shows art folder
 
 ## Where to get NextTool
-The current version of NextTool is 1.1.10
+The current version of NextTool is 2.1.8
 
-[Get NextTool](utilities/downloads/NextTool-1.1.10.zip)
+[Download NextTool](utilities/downloads/NextTool-2.1.8.zip)
+
+Older versions can be downloaded in Change History
 
 ## How to install NextTool
 
@@ -19,6 +21,10 @@ Extract all the contents of the zip file to the [NextPVR Program Folder](compone
 * **Linux:**        /opt/nextpvr/system/
 * **Mac:**          tba
 * **Docker:**       /apps
+
+On Windows
+
+Delete NextTool.runtimeconfig.json and NextTool.deps.json before running NextTool for the first time
 
 On non Windows platforms
 - delete NextTool.exe (optional)
@@ -36,10 +42,6 @@ For RaspberryPi OS (64bit)
 For RaspberryPi OS (32bit)
 > ln -s runtimes/linux-arm/native/libe_sqlite3.so   \
 > ln -s runtimes/linux-arm/native/libSkiaSharp.so
-
-On Windows
-
-Delete NextTool.runtimeconfig.json before running NextTool for the first time
 
 # Supported Filename and Types
 
@@ -233,6 +235,9 @@ You must specifically enter the word 'Yes' (without quotes and in mixed case) to
 --media uncover {update} Remove all generic art created using the --media covers option.
 
 #### Miscellaneous functions
+
+**--makeunique**  Add unique id to recordings from EPG data.  After importing recordings may have season/episode information or movie years but not a unique id.  If the EPG is Schedules Direct based the unique id will be moved to the recording.  This can be run on-demand but it should be run daily prior to scheduling recordings in the [PostLoadEPG script](../Scripts)
+
 **--export {filespec}**     Uses the {filespec} to create a NextTool.xml file in the data directory which allows the metadata to be edited if necessary before importing via the WebApp Import XML feature.
 
 **--vod**   Renames VOD files to use a standard NextPVR filename format. Typical usage would be via the PostVODProcessing script with:
@@ -258,8 +263,16 @@ Page Status   \
 Authors: Martin Vallevand, Chris Metcalfe   \
 Publication Date: 5 May 2022
 
-Change History
-v.1.10   2022-05-14
+#### Change History
+
+v.2.1.8   2022-09-01 [Download](utilities/downloads/NextTool-2.1.8.zip)
+- NextPVR v6 compatible
+- New function makeunique
+- Import from records-backup format (if used in error)
+- Changes in unique id importing
+- Use UTC for import times
+
+v.1.10   2022-05-14 [Download](utilities/downloads/NextTool-1.1.10.zip)
 - Remove dependency on Mediainfo.DotNet.Wrapper.dll
 
 v1.1.8 Released 2022-06-05

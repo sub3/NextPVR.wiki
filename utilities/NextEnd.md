@@ -6,12 +6,9 @@ NextEnd is a command line tool designed to monitor sports recordings and extend 
 
 ## Downloading and Installing
 
-The latest version of the NextEnd utility is v3.0.8132.33185
+The latest version of the NextEnd utility is v4.0.8
 
-[Download Current Version](utilities/downloads/NextEnd-220407.zip)
-
-[NextEndV5 Release Candidate](utilities/downloads/NextEndV5~rc.zip)
-
+[Download Current Version](utilities/downloads/NextEnd-4.0.8.zip)
 
 ### Installing
 
@@ -67,18 +64,19 @@ Background History [Annoyances caused by sporting events](https://forums.nextpvr
 
 Developed by [mvallevand](https://forums.nextpvr.com/member.php?action=profile&uid=5939).
 
-Thanks to [greg_in_kansas](https://forums.nextpvr.com/member.php?action=profile&uid=8102) for his help testing the initial release and many users trialing the V5 netcore update.
+Thanks to [greg_in_kansas](https://forums.nextpvr.com/member.php?action=profile&uid=8102) for his help testing the initial release and many users trialing the V5
+netcore update.  Thanks also to [VCR58](https://forums.nextpvr.com/member.php?action=profile&uid=19903) for ongoing testing.
 
 ## History
 
-Note this is port of the the
 
+v4.0.8 (1 Sept 2022 ) Update for V6 [Download](utilities/downloads/NextEnd-4.0.8.zip)
+*   netcore 6 compatibility
+*   doesn't need to run in the program folder (ask for support on the forum)
 
-```
-v3.0.8132.33185 (April 2022) Update for V5.2.7
+v3.0.8132.33185 (April 2022) Update for V5.2.7 only [Download](utilities/downloads/NextEnd-220407.zip)
 
-v3.0.7317.27040 Release candiate for V5 netcore version
-
+v3.0.7317.27040 Release candiate for V5 netcore version prior to V5.2.7 [Download](utilities/downloads/NextEndV5~rc.zip)
 
 v1.0.5633.10942 (3 Jun 2015) - use Slugger's new monitor - update for FIFA WWC
 
@@ -98,7 +96,6 @@ v1.0.5406.41430(20 Oct 2014)
 *   better resume handling
 
 v1.0.5392.36447 (13 Oct 2014) Released to wiki
-```
 
 * * *
 

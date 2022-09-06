@@ -74,7 +74,9 @@ You don't necessarily have to create _every_ channel from NextPVR in Titan but r
 ## _Installing the NextTVPI Plugin_
 Unzip the contents of the NextTVPI package and copy the files to C:\Program Files\NextPVR (or to wherever your NextPVR application was installed).  My Norton warned me that it did not know a lot about this program but I accepted it because the NextPVR forums are a source that I trust.
 
-[Download NextTVPI](utilities/downloads/NextTVPI-1.0.8.zip)
+[Download NextTVPI](utilities/downloads/NextTVPI-2.0.8.zip)
+
+See [Change History](#change-history) for older versions
 
 ## _Using Titan TV with NextPVR_
 
@@ -114,3 +116,10 @@ If you read the rules carefully, you will note that you don't necessarily have t
    [How to Automatically Open a File in FireFox]:<https://support.mozilla.org/en-US/kb/change-firefox-behavior-when-open-file>
    [How to Change Windows Default App Settings]:<https://support.microsoft.com/en-us/windows/change-default-programs-in-windows-10-e5d82cad-17d1-c53b-3505-f10a32e1894d>
    [How to Automatically Open a File in IE or Edge]:<https://answers.microsoft.com/en-us/windows/forum/all/how-to-auto-open-downloaded-file-in-ie-or-edge/910bc4e6-006b-487e-bb2b-105fd4ce350e>
+
+### _Change History_
+
+2.0.8  Sept. 1 2022 [Download](utilities/downloads/NextTVPI-2.0.8.zip)
+- netcore v6 update
+
+1.0.8 Initial release [Download](utilities/downloads/NextTVPI-1.0.8.zip)
