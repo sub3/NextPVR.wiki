@@ -27,10 +27,17 @@ Find more information about installing from the .deb file and for updating to a 
 If running a platform that does not support .deb files, or to manually install, the application can be installed using the following steps. 
 
 The latest version can be downloaded from: http://nextpvr.com/beta/linux/NPVR.zip
+Then extract to e.g. ~/NPVR/
 
-NextPVR needs a current .NET Core 3.1 runtime installation: https://dotnet.microsoft.com/download/dotnet-core/3.1
+NextPVR v5 needs a current .NET Core 3.1 runtime installation: https://dotnet.microsoft.com/download/dotnet-core/3.1<br>
+NextPVR v6 needs a current .NET Core 6.0 runtime installation: https://dotnet.microsoft.com/download/dotnet-core/6.0
 
-The *ASP.NET Core Runtime* and *.NET Core Runtime* are both required. See the [overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for listed distributions or use the [manual install](https://docs.microsoft.com/en-us/dotnet/core/install/linux-alpine#manual-install).
+The *ASP.NET Core Runtime* and *.NET Core Runtime* are both required. See the [overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for listed distributions or use the [manual install](https://docs.microsoft.com/en-us/dotnet/core/install/linux-alpine#manual-install).<br>
+E.g. unless running from an alias:
+```
+> export DOTNET_ROOT=$HOME/.dotnet
+> export PATH=$PATH:$HOME/.dotnet:$HOME/.dotnet/tools
+```
 
 Other required packages may include:
 * [dtv-scan-tables](https://linuxtv.org/wiki/index.php/Dtv-scan-tables) (Arch Linux AUR: [dtv-scan-tables-git](https://aur.archlinux.org/packages/dtv-scan-tables-git/))
@@ -61,9 +68,15 @@ Go into the install directory and fix ownership of NPVR's *DeviceHostLinux* file
 
 With NPVR and dotnet installed under the user account, use this alias (e.g. in ~/.bashrc):
 ```
-alias NPVR='cd ~/NPVR;DOTNET_ROOT=~/dotnet ~/dotnet/dotnet ./NextPVRServer.dll;cd `echo $OLDPWD`'
+> alias NPVR='cd ~/NPVR;DOTNET_ROOT=~/.dotnet ~/.dotnet/dotnet ./NextPVRServer.dll;cd `echo $OLDPWD`'
 ```
 ### Known Issues
 * To use an older legacy HDHomeRun on Linux, [hdhomerun-config](https://info.hdhomerun.com/info/hdhomerun_config) is also needed.  E.g. `sudo apt install hdhomerun-config`
 * dtv-scan-tables is needed for scanning; also ensure NextPVRServer is being invoked from inside the NPVR directory
-* ATSC OTA EPG is not currently working in Linux, see [here](https://forums.nextpvr.com/showthread.php?tid=61596&pid=546667#pid546667).
+* ATSC OTA EPG is not currently working in Linux, see [here](https://forums.nextpvr.com/showthread.php?tid=61596&pid=546667#pid546667)
+* Distributions with a mismatched _icu_ package might error with "Couldn't find a valid ICU package installed on the system."
+Use this (e.g. for icu version 71.1-1 in Arch) to workaround the issue*:
+```
+> CLR_ICU_VERSION_OVERRIDE="71.1" dotnet ~/NextPVR/NextPVRServer.dll
+```
+*Ref: Github [dotnet issue](https://github.com/dotnet/runtime/issues/60439#issuecomment-1100867919) [also see: [NPVR forum post](https://forums.nextpvr.com/showthread.php?tid=63811&pid=574712#pid574712)]
