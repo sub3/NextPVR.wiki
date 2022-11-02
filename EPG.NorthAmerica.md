@@ -18,6 +18,7 @@ Finally be prepared to spend hours *implementing, troubleshooting and maintainin
 
 ### Options
 - [OTA EPG Data](#ota-epg-data)
+- [HDHD RGuide](#hdhrguide)
 - [ZAP2XML](#zap2xml)
 - [GitHub solutions](#github-solutions)
 - [EPG-Buddy](#epg-buddy)
@@ -30,6 +31,10 @@ Finally be prepared to spend hours *implementing, troubleshooting and maintainin
 The OTA EPG data in North America varies city by city and station by station, but often it is poor or data is missing so it is not really suited for PVR use.  The metadata is also incomplete, it is slow to scan and users often find they need to run the process more than once a day.
 
 Of note in North America this is only supported for Windows and with SAT>IP users.  It is also not an option for cablecard users.
+
+#### _HDHRGuide_
+
+If you have a Silicon Dust HDHR there is a utility available called HDHRGuide to [download](utilities/downloads/HDHRGuide-1.0.0.zip) a 24 XMLTV file for users and a 2 week end file if you have a SiliconDust DVR subscription.  Documentation is work-in-progress so post on the NextPVR forum if you need more information.
 
 #### _ZAP2XML_
 
