@@ -11,9 +11,9 @@ or https://github.com/LibreELEC/dvb-firmware/tree/master/firmware
 
 ## Linux Limitations
 
-NextPVR is available for many operating systems (Windows, Linux, MacOS and Docker) through the use of Microsoft .Net. Whilst most application functions are available in all O/S implementations there are some limitations to the Linux implementation:
+NextPVR is available for many operating systems (Windows, Linux, MacOS and Docker) through the use of Microsoft .Net. Whilst most application functions are available in all OS implementations, there are some limitations to the Linux implementation:
 
-* ATSC Over The Air Electronic Program Guide (OTA EPG), is not currently available. The Schedules Direct OTA EPG (see [here](https://schedulesdirect.org/)) is recommended and provides much fuller, feature rich content.
+* ATSC Over The Air (OTA) Electronic Program Guide (EPG) is [not yet available](https://forums.nextpvr.com/showthread.php?tid=61596&pid=546667#pid546667). The [Schedules Direct OTA EPG](https://schedulesdirect.org/) is recommended (subscription required after free trial) and provides much fuller, feature rich content.
 
 ## Installation from Debian based systems (Ubuntu, Debian, Mint, MX, Raspbery OS, Armbian)
 
@@ -21,7 +21,7 @@ The easiest way to install NextPVR is using the .deb file (thanks Martin for cre
 
 ## Manual Installation
 
-If running a platform that does not support .deb files, like Arch or Fedora or to manually install on linux follow this [Manual install](Linux.manual.install).
+For Linux platforms without native .deb file support (like Arch or Fedora) or to manually install use [Manual install](Linux.manual.install).
 
 ## Installing on LibreElec or CoreElec
 
