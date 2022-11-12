@@ -1,8 +1,8 @@
-#Linux manual installation
+# Linux manual installation
 
 If running a platform that does not support .deb files, or to manually install, the application can be installed using the following steps.
 
-The latest version can be downloaded from: http://nextpvr.com/beta/linux/NPVR.zip
+The latest version can be downloaded from: http://nextpvr.com/stable/linux/NPVR.zip
 Then extract to e.g. ~/NPVR/
 
 NextPVR v5 needs a current .NET Core 3.1 runtime installation: https://dotnet.microsoft.com/download/dotnet-core/3.1<br>
