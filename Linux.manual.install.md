@@ -2,14 +2,14 @@
 
 If running a platform that does not support .deb files, or to manually install, the application can be installed using the following steps.
 
-The latest version can be downloaded from: http://nextpvr.com/stable/linux/NPVR.zip
-Then extract to e.g. ~/NPVR/
+The latest version can be downloaded [here](http://nextpvr.com/stable/linux/NPVR.zip) then extract to e.g. ~/NPVR/
 
-NextPVR v5 needs a current .NET Core 3.1 runtime installation: https://dotnet.microsoft.com/download/dotnet-core/3.1<br>
-NextPVR v6 needs a current .NET Core 6.0 runtime installation: https://dotnet.microsoft.com/download/dotnet-core/6.0
+NextPVR v5 needs a current [.NET Core 3.1 runtime installation](https://dotnet.microsoft.com/download/dotnet-core/3.1)<br>
+NextPVR v6 needs a current [.NET Core 6.0 runtime installation](https://dotnet.microsoft.com/download/dotnet-core/6.0)
 
-The *ASP.NET Core Runtime* and *.NET Core Runtime* are both required. See the [overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for listed distributions or use the [manual install](https://docs.microsoft.com/en-us/dotnet/core/install/linux-alpine#manual-install).<br>
-E.g. unless running from an alias:
+The *ASP.NET Core Runtime* and *.NET Core Runtime* are both required. See the [overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for distribution packages or use the [manual install](https://docs.microsoft.com/en-us/dotnet/core/install/linux-alpine#manual-install).
+
+To setup the environment (unless running NPVR from an alias*):
 ```
 > export DOTNET_ROOT=$HOME/.dotnet
 > export PATH=$PATH:$HOME/.dotnet:$HOME/.dotnet/tools
@@ -40,7 +40,7 @@ Go into the install directory and fix ownership of NPVR's *DeviceHostLinux* file
 > cd ~/NPVR; dotnet ./NextPVRServer.dll
 ```
 
-**_Run NPVR from an alias_** (in this example, the dotnet export is only done per session)
+\* **Run NPVR from an alias** (in this example, the dotnet export is only done per session)
 
 With NPVR and dotnet installed under the user account, use this alias (e.g. in ~/.bashrc):
 ```
