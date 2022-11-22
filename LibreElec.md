@@ -21,7 +21,7 @@ That's it for the LibreElec server installation.  Now Make note of your device's
 - Encrypted broadcasts are not supported but you can install and configure the minisatip server in LibreElec common decryption features
 - It is recommended that you configure a static IP for your device in LibreElec or your router if you plan on accessing the remove from other clients
 - Consider using some other storage device (rather than an SD card) for NextPVR Recordings and Live TV directories.
-- If you use a PVR client on the same box, you would usually configure LibreElec to start Kodi after network startup in the network settings.  The backend service will start independently but this will help keep thme in sync.
+- If you use a PVR client on the same box, you would usually configure LibreElec to start Kodi after network startup in the network settings.  The backend service will start independently but this will help keep them in sync.
 
 ### Addon Settings
 

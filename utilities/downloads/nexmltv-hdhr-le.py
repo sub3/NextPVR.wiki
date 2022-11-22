@@ -41,16 +41,19 @@ tree = ET.parse(config, parser=parser)
 root = tree.getroot()
 parent = root.find("General")
 child = parent.find('XmltvSources')
-sources = child.text.split('~')
-for source in sources:
-    if source == xmltv:
-        print ('Source already in NextPVR')
-        xmltv = None
-        break
+if child.text != None:
+    child.text = child.text.strip()
+    sources = child.text.split('~')
+    for source in sources:
+        if source == xmltv:
+            print ('Source already in NextPVR')
+            xmltv = None
+            break
 
 if xmltv != None:
-    if child.text != None:
-        child.text += '~'
-    child.text += xmltv
+    if child.text != None and len(child.text) > 0:
+        child.text += '~' + xmltv
+    else:
+        child.text = xmltv
     if os.path.exists(xmltv):
         tree.write(config, encoding='utf-8')

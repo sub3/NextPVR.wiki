@@ -7,9 +7,9 @@ NextTool is a command line utility designed to allow a user to:
 - clean up media/shows art folder
 
 ## Where to get NextTool
-The current version of NextTool is 2.1.8
+The current version of NextTool is 2.2.1
 
-[Download NextTool](utilities/downloads/NextTool-2.1.8.zip)
+[Download NextTool](utilities/downloads/NextTool-2.2.1.zip)
 
 Older versions can be downloaded in Change History
 
@@ -177,10 +177,12 @@ If the file exists but the file has a different extention, ie .wtv to .mp4, the 
 
 It can used for moving between operating system platforms or to a new PC. Matches are based on the recording filename without a path. So, for example, if you have a recording "oldpath/Cruella (2021).ts" in the {old database filespec} all the metadata for this recording in the old database will be added to "newpath/Cruella (2021).ts" entry in the current version database. There is no need for the XML files or other metadata files to be present.
 
-**--copy**      Specifically used to help **WINDOWS users only** migrate from NextPVR v4 to v5 and will copy all file rows with metadata from the v4 database to the new v5 database as is. This provided to help users upgrading from v4 to v5. The following database locations are hardcoded into this option so {filespec} is NOT needed.
+**--copy**      Specifically used to help **WINDOWS users only** migrate from NextPVR v4 to v5/v6 and will copy all file rows with metadata from the v4 database to the new v5/v6 database as is. This provided to help users upgrading from v4. The following database locations are hardcoded into this option so {filespec} is NOT needed.
 
 > Old v4 database resides in:    C:/Users/Public/NPVR/npvr.db3 \
-> New v5 database resides in:    C:/Users/Public/NPVR-data/npvr.db3
+> New v5/v6 database resides in:    C:/Users/Public/NPVR-data/npvr.db3
+
+An optional database name can be provided as the filespec.
 
 **Linux users:** whilst this options is specifically for Windows users, a similar  result could be obtained by using the merge command above.
 
@@ -264,6 +266,10 @@ Authors: Martin Vallevand, Chris Metcalfe   \
 Publication Date: 5 May 2022
 
 #### Change History
+
+v.2.2.1   2022-11-22 [Download](utilities/downloads/NextTool-2.2.1.zip)
+- Fixed --copy function
+- Added optional filespec to -c-opy
 
 v.2.1.8   2022-09-01 [Download](utilities/downloads/NextTool-2.1.8.zip)
 - NextPVR v6 compatible
