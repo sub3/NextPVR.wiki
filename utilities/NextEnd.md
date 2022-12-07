@@ -6,9 +6,9 @@ NextEnd is a command line tool designed to monitor sports recordings and extend 
 
 ## Downloading and Installing
 
-The latest version of the NextEnd utility is v4.0.8
+The latest version of the NextEnd utility is v4.0.9
 
-[Download Current Version](utilities/downloads/NextEnd-4.0.8.zip)
+[Download Current Version](utilities/downloads/NextEnd-4.0.9.zip)
 
 ### Installing
 
@@ -69,6 +69,8 @@ netcore update.  Thanks also to [VCR58](https://forums.nextpvr.com/member.php?ac
 
 ## History
 
+v4.0.8 (7 Dec 2022 ) Update for V6 [Download](utilities/downloads/NextEnd-4.0.9.zip)
+*  add FIFA World Cup
 
 v4.0.8 (1 Sept 2022 ) Update for V6 [Download](utilities/downloads/NextEnd-4.0.8.zip)
 *   netcore 6 compatibility
