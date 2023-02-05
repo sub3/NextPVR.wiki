@@ -1,6 +1,6 @@
 # Linux manual installation
 
-If running a platform that does not support .deb files, or to manually install, the application can be installed using the following steps.
+If running a platform without .deb file support, or to manually install, use the following guide.
 
 The latest version can be downloaded [here](http://nextpvr.com/stable/linux/NPVR.zip) then extract to e.g. ~/NPVR/
 
