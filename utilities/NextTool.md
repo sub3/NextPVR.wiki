@@ -5,6 +5,7 @@ NextTool is a command line utility designed to allow a user to:
 - export recording and metadata information
 - import external recordings and/or metadata into NextPVR.
 - clean up media/shows art folder
+- queue processing of recordings
 
 ## Where to get NextTool
 The current version of NextTool is 2.2.1
@@ -188,6 +189,8 @@ An optional database name can be provided as the filespec.
 
 #### Import from other PVR programs
 
+**--beyondtv** {xml filespcedatabase}  Copies recording and metadata, where possible, from the provided location to the current NextPVR database.  Information on creating this file can be found at [BeyondTV Export](http://www.geektonic.com/2008/01/how-to-convert-beyond-tv-shows-into.html).  The Negotiator can be downloaded from [Snapstream Download](http://forums.snapstream.com/vb/showthread.php?t=25620&highlight=negotiator)  The tool may have been updated, so you might need to export from the "Recording jobs" tab.
+
 **--emby** {Emby library database}  Copies recording and metadata, where possible, from the provided {Emby library database} location to the current NextPVR database
 
 **--hddvr** {filespec}  Use this option to import metadata from HDHomerun DVR mpeg recording files. In this case, {filespec} is the path to the HDHomerun DVR recording source.
@@ -230,11 +233,49 @@ You must specifically enter the word 'Yes' (without quotes and in mixed case) to
 
 --media purge {update}   Remove all catalogs and art not in recordings and recurring
 
---media covers {update}  Create posters and import existing art not in a catalog. If you create the folder /media/dryrun, then when using the update suboption you can see the new artworks and catalogs that will be created when the command is run without the update suboption.
+--media covers {update}  Create posters and import existing art not in a catalog. If you create the folder /media/dryrun, then when using the update suboption you can see the new artworks and catalogs that will be created when the command is run without the update sub-option.
 
  **Exception:** empty ScheduleDirect catalogs will be deleted.
 
 --media uncover {update} Remove all generic art created using the --media covers option.
+
+#### Queue recording processing.
+
+NextPVR can be easily customized to provide both parallel processing and post processing of recording to meet individual needs. More information on script usage can be found here [Script files](Scripts)
+
+One issue with this is these processes can be CPU intensive and could interfere with other operations when usage is heavy.  This function allows you to defer these process to a different time, typically after an EPG update.
+
+**--queue {recording_id}**  The recording_id from NextPVR
+
+**--process**  run QueuedProcessing.bat or QueuedProcessing.sh from the NextPVR Data/scripts folder.  The parameters passed are the same as Parallel and Post Processing with an additional 6th parameter for the folder of the recording.
+
+Example usage would be
+
+- rename your ParallelProcessing script to QueuedProcessing
+- create a new ParallelProcessing script with one line entry to call NextTool
+
+    Windows
+    ```
+    "C:\Program Files\NextPVR\NextTool" -queue %3
+    ```
+
+    Linux (deb installer)
+    ```
+    #!/bin/bash
+    /opt/dotnet/dotnet /opt/nextpvr/system/NextTool.dll --queue $3
+    ```
+- create or update you PostUpdateEPG script to call the Queued Processing script
+
+    Windows
+    ```
+    "C:\Program Files\NextPVR\NextTool" -queue process
+    ```
+
+    Linux (deb installer)
+    ```
+    #!/bin/bash
+    /opt/dotnet/dotnet /opt/nextpvr/system/NextTool.dll --queue process
+    ```
 
 #### Miscellaneous functions
 
@@ -266,6 +307,10 @@ Authors: Martin Vallevand, Chris Metcalfe   \
 Publication Date: 5 May 2022
 
 #### Change History
+v.2.3.0   2023-06-25 [Download](utilities/downloads/NextTool-2.3.0.zip)
+- Added queued processing
+- Added BeyondTV importing
+- Miscellaneous changes
 
 v.2.2.1   2022-11-22 [Download](utilities/downloads/NextTool-2.2.1.zip)
 - Fixed --copy function
