@@ -42,6 +42,7 @@
   <Translation original="Filtering to:" translated="Filtering to:"/>
   <Translation original="Find All" translated="Find All"/>
   <Translation original="Forget" translated="Forget"/>
+  <Translation original="Generate Thumbnails" translated="Generate Thumbnails"/>
   <Translation original="Group" translated="Group"/>
   <Translation original="Keep:" translated="Keep:"/>
   <Translation original="Keyword Recording" translated="Keyword Recording"/>
@@ -51,7 +52,10 @@
   <Translation original="Listen" translated="Listen"/>
   <Translation original="Live TV" translated="Live TV"/>
   <Translation original="Man-Rec" translated="Man-Rec"/>
+  <Translation original="Manage" translated="Manage"/>
   <Translation original="Manual Recording" translated="Manual Recording"/>
+  <Translation original="Mark as not Watched" translated="Mark as not Watched"/>
+  <Translation original="Mark as Watched" translated="Mark as Watched"/>
   <Translation original="Menu" translated="Menu"/>
   <Translation original="MetaData" translated="MetaData"/>
   <Translation original="min" translated="min"/>
