@@ -6,21 +6,40 @@ NextEnd is a command line tool designed to monitor sports recordings and extend 
 
 ## Downloading and Installing
 
-The latest version of the NextEnd utility is v4.0.9
+The latest version of the NextEnd utility is v4.1.0
 
-[Download Current Version](utilities/downloads/NextEnd-4.0.9.zip)
+[Download Current Version](utilities/downloads/NextEnd-4.1.0.zip)
 
 ### Installing
 
-Follow the instructions here https://forums.nextpvr.com/showthread.php?tid=59658&pid=525738#pid525738
+NextEnd can be installed to either the NextPVR program folder or a sub folder in the user folder [Folder Locations](Components)
+
+These instructions use a sub folder in the user folder called Plugins/NextEnd, the recommended folders are shown below.
+
+Unzip the file you download to this folder
 
 #### Windows
 
-#### Linux and macOS
+- Recommended folder "C:\Users\Public\NPVR-data\Plugins\NextEnd\"
+
+#### Linux (deb installer)
+
+- Recommended folder "/var/opt/nextpvr/Plugins/NextEnd/"
+
+- Modify NextEnd.deps.json using sed
+    ```sed -i 's/\"\/\"/\"\/opt\/nextpvr\/system\/\"/g' NextEnd.deps.json```
+
+- Create a symbolic link  (use the appropriate platform)
+    ```cd /opt/nextpvr/system && sudo ln -s  ln -s runtimes/linux-x64/native/libe_sqlite3.so```
 
 #### Docker
+- Recommended folder "/config/Plugins/NextEnd/"
+- Modify NextEnd.deps.json using sed
+    ```sed -i 's/\"\/\"/\"\/app\/\"/g' NextEnd.deps.json```
+- Create symbolic link (need to repeat on a new version)
+    ```cd /app && sudo ln -s  ln -s runtimes/linux-x64/native/libe_sqlite3.so```
 
-## Un-Installing
+## Un-install
 
 To uninstall remove the following folder Plugins/NextEnd and modify your your sripts
 
@@ -28,21 +47,38 @@ To uninstall remove the following folder Plugins/NextEnd and modify your your sr
 
 #### Windows
 
-To use NextEnd add the follow to your ParallelProcessing.bat file
+1. To extend sports and the shows that follow the sport add the follow to your ParallelProcessing.bat file.
 
-start /b "" "C:\Users\Public\NPVR-data\Plugins\NextEnd\NextEnd.exe" --oid %3
+    ```start /b "" "C:\Users\Public\NPVR-data\Plugins\NextEnd\NextEnd.exe" --oid %3```
 
-This option will extend sports and the shows that follow sport.
+2. To extend shows on Sunday nights or in primetime add the following to your PostUpdateEPG.bat
 
-To extend shows on Sunday nights in primetime add the following to your PostUpdateEPG.bat
+    ```start /b "" "C:\Users\Public\NPVR-data\Plugins\NextEnd\\NextEnd.exe" --sunday```
 
-start /b "" "C:\Users\Public\NPVR-data\Plugins\NextEnd\\NextEnd.exe" --sunday
+#### Linux
 
-Note if you stop the recording service on Sunday this process will stop.
+1. To extend sports and the shows that follow the sport add the follow to your ParallelProcessing.sh file. Make sure the the sh file is executable chmod +x
 
-#### Other Platforms
+    ```/opt/dotnet/dotnet /var/opt/nextpvr/Plugins/NextEnd/NextEnd.dll --oid $3```
 
-## Other Options
+2. To extend shows on Sunday nights or in primetime add the following to your PostUpdateEPG.sh   Make sure the the sh file is executable chmod +x
+
+    ```/opt/dotnet/dotnet /var/opt/nextpvr/Plugins/NextEnd/NextEnd.dll --sunday```
+
+#### Docker
+
+1. To extend sports and the shows that follow the sport add the follow to your ParallelProcessing.sh file. Make sure the the sh file is executable chmod +x
+
+    ```dotnet /config/Plugins/NextEnd/NextEnd.dll --oid $3```
+
+2. To extend shows on Sunday nights or in primetime add the following to your PostUpdateEPG.sh   Make sure the the sh file is executable chmod +x
+
+    ```dotnet /config/Plugins/NextEnd/NextEnd.dll --sunday```
+
+
+Note if you stop the recording service on Sunday the monitor process will stop.
+
+## Other Command line options
 
 --cancel cancel recording when sports stop (stop padding)
 
@@ -52,7 +88,7 @@ Note if you stop the recording service on Sunday this process will stop.
 
 --preempt if sports overrun end of next show skip it
 
---resume ad a resume point to the actual game stop time
+--resume add a resume point to the actual game stop time
 
 ## Support
 
@@ -68,6 +104,9 @@ Thanks to [greg_in_kansas](https://forums.nextpvr.com/member.php?action=profile&
 netcore update.  Thanks also to [VCR58](https://forums.nextpvr.com/member.php?action=profile&uid=19903) for ongoing testing.
 
 ## History
+
+v4.1.0 (28 Aug 2023 )
+* Update for Formula 1 [Download](utilities/downloads/NextEnd-4.1.0.zip)
 
 v4.0.8 (7 Dec 2022 ) Update for V6 [Download](utilities/downloads/NextEnd-4.0.9.zip)
 *  add FIFA World Cup
