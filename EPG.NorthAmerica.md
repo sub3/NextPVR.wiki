@@ -40,9 +40,9 @@ If you have a Silicon Dust HDHR there is a utility available called HDHRGuide to
 
 This also was a donationware program that is now abandonware but some users are still using it successfully.  Here is a link to to an archive of the original website
 
-https://web.archive.org/web/20200423221225/http://zap2xml.awardspace.info/
+https://web.archive.org/web/20200426004001/zap2xml.awardspace.info/
 
-There have been attempts to document this for NextPVR this forum link seems the best https://forums.nextpvr.com/showthread.php?tid=55641&highlight=zap2xml but this has not been updated for V5 and instructions were Windows only.  There is recent activity on the forum for user to user support.
+There have been attempts to document this for NextPVR this forum link seems the best https://forums.nextpvr.com/showthread.php?tid=55641&highlight=zap2xml but this has not been updated for V5 and instructions were Windows only.  There may be recent activity on the forum for user to user support.
 
 #### _GitHub solutions_
 If you are reading this far rest assured you are not alone in wanting a no cost solution and there are several options available on GitHub, this is not an exhaustive list.  I have no idea where you would get support for these.
