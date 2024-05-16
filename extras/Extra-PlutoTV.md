@@ -27,7 +27,7 @@ Note: After installing applications will need to restart the NextPVR server to g
 ### Install the PlutoTV Extra
 
 Download the following into the scripts sub-folder of the NextPVR data directory.
-- [Download: Pluto Extra](extras/downloads/plutotv-withvod.zip)
+- [Download: Pluto Extra](extras/downloads/plutotv-withvod-2.zip)
 
 From there unzip the file which should create a new folder in scripts called plutotv.
 
@@ -46,6 +46,16 @@ The Pluto TV VOD extra requires an addition python module
 - other platforms
 
         sudo pip3 install beautifulsoup4
+
+The delayed Pluto TV xmltv-update [minutes] option requires
+
+- Windows as Administrator run
+
+        pip install psutil
+
+- other platforms
+
+        sudo pip3 install psutil
 
 
 1. Install and clean cached information
@@ -121,7 +131,7 @@ If you followed you will have lots of channels.  I would review the channels in 
 
 #### Configure incremental EPG update
 
-Starting in NextPVR 5.1.1 sub added a feature to allow incremental updates to the EPG so only the Pluto EPG gets updated.  This is important because there are only 4-6 hours of EPG updates and
+Starting in NextPVR 5.1.1 sub added a feature to allow incremental updates to the EPG so only the Pluto EPG gets updated.  This is important because there are only 4-6 hours of EPG updates so it needs to run more frequently
 
 - For manual updates the new parameter is xmltv_update
 
@@ -129,17 +139,28 @@ Using this options the script downloads a new XMLTV file and then updates NextPV
 
 Additionally there a is on optional second parameter xmltv-update ### where ### is the minutes to wait for the update. This will automate the upload process.  The following example does an update every 3 hours.
 
-- In Windows in PostLoadEPG.bat add
+
+In PostLoadEPG add PostStartUp add the following
+
+- In Windows (.bat)
 
         start /b "" python C:\Users\Public\NPVR-data\scripts\plutotv\pluto.py xmltv-update 180
-- For linux deb installer
+
+- For linux deb installer (.sh)
 
         nohup python3 /var/opt/nextpvr/scripts/plutotv/pluto.py xmltv-update 180 &
 
 Notes:
 
-- This option does not survive a manual PC reboot but it does works with sleep.
 - No updates will be scheduled over night (after 11pm or before 8am)
 
 
 3. After unzipping this file on Linux you likely will need to change the file permission of the folder eg. with the Debian installer
+
+History
+
+2024-05-16 Streamlink 6.7 [zip](extras/downloads/plutotv-withvod-2.zip))
+
+2021-12-11 Added VOD [zip](extras/downloads/plutotv-withvod.zip))
+
+2021-04-29 Initital release [zip](extras/downloads/plutotv.zip))
