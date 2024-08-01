@@ -159,6 +159,8 @@ Notes:
 
 History
 
+2024-08-01 Removed extra because of misuse
+
 2024-05-16 Streamlink 6.7 [zip](extras/downloads/plutotv-withvod-2.zip))
 
 2021-12-11 Added VOD [zip](extras/downloads/plutotv-withvod.zip))
