@@ -2,12 +2,14 @@
 
 If running a platform without .deb file support, or to manually install, use the following guide.
 
-The latest version can be downloaded [here](http://nextpvr.com/stable/linux/NPVR.zip) then extract to e.g. ~/NPVR/
+Download the [latest NextPVR version](http://nextpvr.com/stable/linux/NPVR.zip) then extract to e.g. ~/NPVR/
 
-NextPVR v5 needs a current [.NET Core 3.1 runtime installation](https://dotnet.microsoft.com/download/dotnet-core/3.1)<br>
-NextPVR v6 needs a current [.NET Core 6.0 runtime installation](https://dotnet.microsoft.com/download/dotnet-core/6.0)
+.NET is required: both the *ASP.NET Core Runtime* and *.NET Core Runtime*
+* NextPVR v5: [.NET Core 3.1 runtime installation](https://dotnet.microsoft.com/download/dotnet-core/3.1)
+* NextPVR v6: [.NET Core 6.0 runtime installation](https://dotnet.microsoft.com/download/dotnet-core/6.0)
+* NextPVR v7: [.NET Core 8.0 runtime installation](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
-The *ASP.NET Core Runtime* and *.NET Core Runtime* are both required. See the [overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for distribution packages or use the [manual install](https://docs.microsoft.com/en-us/dotnet/core/install/linux-alpine#manual-install).
+See the [Linux .NET install overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for various distribution packages or check for [scripted or manual install](https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) (and dependencies).
 
 To setup the environment (unless running NPVR from an alias*):
 ```
