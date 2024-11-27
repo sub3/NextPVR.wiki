@@ -8,9 +8,9 @@ NextTool is a command line utility designed to allow a user to:
 - queue processing of recordings
 
 ## Where to get NextTool
-The current version of NextTool is 2.2.1
+The current version of NextTool is 2.5.0
 
-[Download NextTool](utilities/downloads/NextTool-2.2.1.zip)
+[Download NextTool](utilities/downloads/NextTool-2.5.0.zip)
 
 Older versions can be downloaded in Change History
 
@@ -212,8 +212,9 @@ To get the TVHeadend recording JSON file use:
 
 `curl http://user:password@tvh:9981/api/dvr/entry/grid_finished?limit=10000 -o filename`
 
-**--wmc**  There is no specific option for Windows Media Centre but importing files will read .wtv files with embedded meta data
+**--vdr** {filespec} Use this option to import VDR info files.  The filespec will be the full path the source folder, at any level. It recursively looks for ts files that have a .rec folder above it.  If there are .rec folders with more than a single 00001.ts the 00002 etc will be added as the subtitle.
 
+**--wmc**  There is no specific option for Windows Media Centre but importing files will read .wtv files with embedded meta data
 
 #### Media art management
 
@@ -307,6 +308,14 @@ Authors: Martin Vallevand, Chris Metcalfe   \
 Publication Date: 5 May 2022
 
 #### Change History
+v.2.5.0   2023-10-04 [Download](utilities/downloads/NextTool-2.5.0.zip)
+- add old Beyond TV naming scheme
+- update for .netcore 8
+- remove MediaInfoWraapper and NewtonsoftJson
+
+v.2.4.0   2023-10-04 [Download](utilities/downloads/NextTool-2.4.0.zip)
+- Added VDR importing
+
 v.2.3.0   2023-06-25 [Download](utilities/downloads/NextTool-2.3.0.zip)
 - Added queued processing
 - Added BeyondTV importing

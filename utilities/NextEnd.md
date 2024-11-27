@@ -6,9 +6,9 @@ NextEnd is a command line tool designed to monitor sports recordings and extend 
 
 ## Downloading and Installing
 
-The latest version of the NextEnd utility is v4.2.0
+The latest version of the NextEnd utility is v5.0.0
 
-[Download Current Version](utilities/downloads/NextEnd-4.2.0.zip)
+[Download Current Version](utilities/downloads/NextEnd-5.0.0.zip)
 
 ### Installing
 
@@ -104,6 +104,10 @@ Thanks to [greg_in_kansas](https://forums.nextpvr.com/member.php?action=profile&
 netcore update.  Thanks also to [VCR58](https://forums.nextpvr.com/member.php?action=profile&uid=19903) for ongoing testing.
 
 ## History
+
+v5.0.0 (27 Nov 2024 )
+* .netcore 8 [Download](utilities/downloads/NextEnd-5.0.0.zip)
+- remove MediaInfoWrapper.
 
 v4.2.0 (1 April 2024 )
 * update for NCAA Tournamment [Download](utilities/downloads/NextEnd-4.2.0.zip)

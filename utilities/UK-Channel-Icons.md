@@ -11,3 +11,5 @@ The pack includes icons for TV and Radio and Local channels
 Un-zip the files and place the **.png image files** in your Media\Channels ... [Folder](Components)
 
 Thanks to Lao Pan for these icons.
+
+Updated 2024-11-27
