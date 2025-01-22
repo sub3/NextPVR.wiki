@@ -4,7 +4,7 @@ Running on a Mac, you have the option of either installing natively, or running 
 
 ### Installing natively on Mac
 
-Before installing NextPVR you need to have the .NET Core 3.1 runtime installed. This can be downloaded from https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.201-macos-x64-installer
+Before installing NextPVR You need to have the ASP.NET 8 runtime installed. See "ASP.NET Core Runtime" section of https://dotnet.microsoft.com/en-us/download/dotnet/8.0.
 
 Download NextPVR from http://nextpvr.com/stable/mac/NPVR.zip. Copy binaries to directory an NPVR directory in your home directory, and execute the following commands from a terminal window. 
 
