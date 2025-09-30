@@ -1,15 +1,17 @@
 # Linux manual installation
 
-If running a platform without .deb file support, or to manually install, use the following guide.
+This guide is for running a platform without .deb file support, or for manual installation.
 
-Download the [latest NextPVR version](http://nextpvr.com/stable/linux/NPVR.zip) then extract to e.g. ~/NPVR/
+Download and extract the [latest NextPVR](http://nextpvr.com/stable/linux/NPVR.zip) (e.g. ~/NPVR/ ).  The previous version directory can be renamed as a backup or for future testing - similarly rename the .dotnet directory if changing major versions.
 
-.NET is required: both the *ASP.NET Core Runtime* and *.NET Core Runtime*
+The *ASP.NET Core Runtime* is required (it includes the *.NET Core Runtime*):
 * NextPVR v5: [.NET Core 3.1 runtime installation](https://dotnet.microsoft.com/download/dotnet-core/3.1)
 * NextPVR v6: [.NET Core 6.0 runtime installation](https://dotnet.microsoft.com/download/dotnet-core/6.0)
 * NextPVR v7: [.NET Core 8.0 runtime installation](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
 See the [Linux .NET install overview](https://docs.microsoft.com/en-us/dotnet/core/install/linux) for various distribution packages or check for [scripted or manual install](https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual) (and dependencies).
+
+To manually install, create a *.dotnet* folder in the user's home directory, download *aspnetcore-runtime-{ver-arch}.tar.gz* to it, ```tar -xvf {file}```, then check the files; delete the download after testing.
 
 To setup the environment (unless running NPVR from an alias*):
 ```
