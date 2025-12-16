@@ -118,6 +118,9 @@ If you read the rules carefully, you will note that you don't necessarily have t
    [How to Automatically Open a File in IE or Edge]:<https://answers.microsoft.com/en-us/windows/forum/all/how-to-auto-open-downloaded-file-in-ie-or-edge/910bc4e6-006b-487e-bb2b-105fd4ce350e>
 
 ### _Change History_
+2.0.10 Dec. 16 2025 [Download](utilities/downloads/NextTVPI-2.0.10.zip)
+- netcore v8 update
+- read padding values from config
 
 2.0.8  Sept. 1 2022 [Download](utilities/downloads/NextTVPI-2.0.8.zip)
 - netcore v6 update
