@@ -37,23 +37,19 @@
 - <Troubleshooting>
 
 
-### Using NextPVR
-
-#### Summary
+### Using Web App
 
 - [Web App](Using-Web-Application)
-- [Other Clients](Other-Clients)
+  * [Channels](Using-Web-Application#channels)
+  * [TV Guide](Using-Web-Application#tv-guide)
+  * [Watch Recordings](Using-Web-Application#watch-recordings)
+  * [Scheduler](Using-Web-Application#scheduler)
+  * [Live TV](Using-Web-Application#live-tv)
+  * [Search](Using-Web-Application#search)
 
 
-#### Detail
+### Using NextPVR UI
 
-- [Web App](web-app)
-  * [Watch](web-app#watch-recordings)
-  * [TV Guide](web-app#tv-guide-and-schedule-recordings)
-  * [Recordings](web-app#tv-guide-and-schedule-recordings)
-  * [Scheduler](web-app#advanced-recording-scheduler)
-  * [Live TV](web-app#live-tv)
-  * [Search](web-app#search)
 - [NextPVR UI](Player-Settings)
   * [TV Guide](TVGuide)
   * [Recordings](Recordings)
@@ -65,6 +61,11 @@
   * [Pictures](Pictures)
   * [Movies](Movies)
   * [Keyboard Reference](Keyboard-Reference)
+
+
+### Using Other Clients
+
+- [Other Clients](Other-Clients)
 - [Windows Tray App](windows-tray-app)
 
 
