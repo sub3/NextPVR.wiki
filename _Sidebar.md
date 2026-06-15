@@ -44,6 +44,7 @@
   * [Live TV](web-app#live-tv)
   * [Search](web-app#search)
 * [NextPVR Player](player-settings)
+* [Movies](movies)
 * [Windows Tray App](windows-tray-app)
 
 ### Advanced Users
