@@ -2,11 +2,14 @@
 # Movies
 
 The **Movies** screen is a movie browser for your movie collection. Instead of a flat list, it presents your films as rows of posters that you scroll through horizontally, with each row grouped by genre (plus a few special rows). It is designed for a 10‑foot / remote‑control experience but works equally well with a mouse.
-![Movies screen](screenshot-placeholder.png)
+![Movies screen](movies.png)
+<img width="636" height="356" alt="movies" src="https://github.com/user-attachments/assets/e79ba871-7c7d-49c8-b81a-a8eebde6a010" />
 
 ## What it shows
 
 The screen is made up of stacked horizontal rows. Each row has a label on the left and a strip of movie posters you can scroll through. The rows are built automatically from the files in your Movies library:
+
+
 
 | Row | What it contains |
 | --- | --- |
