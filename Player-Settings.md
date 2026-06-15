@@ -1,96 +1,94 @@
-### NextPVR Player
+# NextPVR UI
 
-The NextPVR Player is only available for Windows and only runs on the same machine as the NextPVR Service.  For the same look and feel  on other platforms the client is called a [UI Client](https://nextpvr.com/download.html).
+The NextPVR UI is the built-in Windows player (`nextpvr.exe`) that ships with the NextPVR Service and runs on the same machine. It provides a full 10-foot / remote-control interface for watching live TV, managing recordings, and browsing your media.
 
-The NextPVR Player is ... nextpvr.exe ... in the Program Files\NextPVR\Client folder.
+> **On other platforms?** For the same look and feel on Linux, macOS, Android TV, LibreELEC, and Roku, use a [UI Client](https://nextpvr.com/download.html) instead. UI Clients connect to the NextPVR Service over the network and offer the same screens described on this page.
 
-### NextPVR Player Usage
+The NextPVR UI executable is at `Program Files\NextPVR\Client\nextpvr.exe`.
 
-NextPVR Player usage is described at ... [NextPVR](http://www.nextpvr.com/nwiki/pmwiki.php?n=Manual.Manual)
+## Settings
 
-NextPVR Player is primarily the same player in NextPVR V4 updated for multi-platform support.  The NextPVR V4 pages linked to from this page describe an app that has a slightly different appearance.
-
-### Player Settings
-
-NextPVR Player settings are accessed by right clicking anywhere in the NextPVR Player window ...
+Settings are accessed by right-clicking anywhere in the NextPVR UI window and selecting **Settings**.
 
 ![Player Right Click](images/player-right-click.png)
 
-Click on Settings to access the settings.
+The settings include:
 
-The settings for the NextPVR Player include ...
+- [Access the NextPVR Server settings and logs](#nextpvr-server-settings)
+- [User Interface](#user-interface)
+- [Picture and Video Folders](#picture-and-video-folders)
+- [Decoders](#decoders) — **you must configure decoders** before video playback will work
 
-[Access the NextPVR Server settings and logs](#nextpvr-server)
+## NextPVR Server Settings
 
-[User Interface](#user-interface)
-
-[Picture and Video Folders](#picture-and-video-folders)
-
-You **must specify the decoders** that NextPVR Player will use ...
-
-[Decoders](#decoders)
-
-### NextPVR Server Settings
-
-The Settings -> About screen ...
+The **Settings → About** screen lets you access the NextPVR Server settings and logs directly from the UI.
 
 ![Player About](images/player-about.png)
 
-You can access the NextPVR Server settings and logs from the Settings -> About page.
+## User Interface
 
-### User Interface
-
-Click General in the menu on the left ...
+Click **General** in the left-hand menu to access UI settings.
 
 ![Player General](images/player-general.png)
 
-The settings are described at ... [Settings General](http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.General)
+See [Setup Main](Setup-Main) for a description of the general settings.
 
+### Multiple Languages
 
-### [Multiple Languages](#multiple-languages)
+The default language for the NextPVR UI and UI Clients is English. Community-provided translations are also available. (The Kodi add-on supports many languages independently.)
 
-The default language for NextPVR.exe and UI clients is English but it also supports community provideded translations.  The Kodi addon supports many languages if needed.
+To install another language:
 
-To install another language you need to go the [user folder](Components.md) and
+1. Go to the [user data folder](Components).
+2. Create a `languages` sub-folder, e.g. `C:\Users\Public\NPVR-data\languages`.
+3. Download the appropriate XML file into that folder.
+4. Edit `config.xml` to reference the filename (without the `.xml` extension):
 
-- create a sub-folder languages   ie C:\Users\Public\NPVR-data\languages
-- download the appropriate XML file into the languages folder
-- update config.xml to point the XML filename (without the .xml)
+```xml
+<Language>Deutsch</Language>
 ```
-      <Language>Deutsch</Language>
-```
 
-##### Translated files
-* [German](languages/Deutsch.xml)
+**Available translations:**
 
-Incomplete files from version 4 please help complete them
-* [Czech](languages/Czech.xml)
-* [Finnish](languages/Finnish.xml)
-* [Greek](languages/Greek.xml)
-* [Spanish](languages/Spanish.xml)
+- [German](languages/Deutsch.xml) — complete
 
-If you would like to update any of these these file or create a file in another language please a post here
-[NextPVR Documentation](https://forums.nextpvr.com/forumdisplay.php?fid=10)  You can use this as your starting template.
+The following files are incomplete (from version 4 — contributions welcome):
 
-* [Generic](languages/generic.xml)
+- [Czech](languages/Czech.xml)
+- [Finnish](languages/Finnish.xml)
+- [Greek](languages/Greek.xml)
+- [Spanish](languages/Spanish.xml)
 
+To update a file or contribute a new language, post in the [NextPVR Documentation forum](https://forums.nextpvr.com/forumdisplay.php?fid=10). Use [generic.xml](languages/generic.xml) as your starting template.
 
-### Picture and Video Folders
+## Picture and Video Folders
 
-Click Media Folders in the menu on the left ...
+Click **Media Folders** in the left-hand menu to configure local media sources.
 
 ![Player Media Folders](images/player-media-folders.png)
 
-NextPVR player includes a music player, a video player and a picture viewer.
+The NextPVR UI includes a music player, video player, and picture viewer. See [Additional Setup](Additional-Setup) for details on configuring media folders.
 
-The settings are described at ... [Media Folders](http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.MediaFolders)
+## Decoders
 
-### Decoders
+The NextPVR UI does not include video or audio decoder software. You may need to download and install decoders separately — see [Decoder Options](http://www.nextpvr.com/decoders.html) for guidance.
 
-NextPVR Player is not supplied with video and audio decoder software.  You might need to download and install decoders as described at ... [Decoder Options](http://www.nextpvr.com/decoders.html)
-
-Click Decoders in the menu on the left ...
+Click **Decoders** in the left-hand menu to configure which decoders the UI will use.
 
 ![Decoders](images/decoders.png)
 
-The settings are described at ... [Decoders](http://www.nextpvr.com/nwiki/pmwiki.php?n=Configuration.Decoders)
+## Main Menu Screens
+
+The NextPVR UI (and UI Clients) provide the following screens:
+
+- [TV Guide](TVGuide) — browse listings, schedule recordings, watch live TV
+- [Recordings](Recordings) — watch and manage your recordings
+- [Recording Schedule](Recording-Schedule) — view and manage pending, recurring, and conflicting recordings
+- [Search](Search) — search programme listings
+- [Live TV](Live-TV) — watch live TV directly
+- [Music](Music) — browse and play your music library
+- [Video](Video) — browse and play video files
+- [Pictures](Pictures) — browse and view pictures
+- [Movies](Movies) — poster-based browser for your movie collection (requires a Video Library folder named "Movies")
+
+See the [Keyboard Reference](Keyboard-Reference) for a full list of keyboard shortcuts and remote control mappings.
