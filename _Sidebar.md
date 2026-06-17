@@ -46,7 +46,8 @@
   * [Scheduler](Using-Web-Application#scheduler)
   * [Live TV](Using-Web-Application#live-tv)
   * [Search](Using-Web-Application#search)
-
+  * [Keyword Recordings](Keyword)
+  * [Advanced Rules](Advanced)
 
 ### Using NextPVR UI
 
@@ -66,18 +67,15 @@
 ### Using Other Clients
 
 - [Other Clients](Other-Clients)
-- [Windows Tray App](windows-tray-app)
-
 
 ### Advanced Users
 
 - [Custom Scripts](Scripts)
-- [Keyword Recordings](Keyword)
-- [Advanced Rules](Advanced)
-- <Extras>
+- [Extras](Extras)
 - [config.xml](Setup-Main)
 
 
 ### Utilities
 
 - [Utilities](utilities/Utilities)
+- [Windows Tray App](windows-tray-app)
